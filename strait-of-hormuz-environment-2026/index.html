@@ -125,13 +125,15 @@ footer{border-top:1px solid var(--line);padding:1.2rem 0;color:var(--muted);font
 <div class="map-controls" role="group" aria-label="Map evidence layers">
 <label><input type="checkbox" id="layer-swim" checked> Reported swim area</label>
 <label><input type="checkbox" id="layer-incidents" checked> Incident references</label>
-<label><input type="checkbox" id="layer-spills" checked> Satellite spill study sites</label>\n<label><input type="checkbox" id="layer-ecology" checked> Ecological places</label>
+<label><input type="checkbox" id="layer-spills" checked> Satellite spill study sites</label>
+<label><input type="checkbox" id="layer-ecology" checked> Ecological places</label>
 </div>
 <div id="map" role="application" aria-label="Interactive map of the Persian Gulf, Strait of Hormuz, Gulf of Oman, Musandam, Qeshm, Hengam, Hallaniyat, and ecological reference sites"></div>
 <div class="map-key" aria-label="Map legend">
 <span><i class="swatch" style="background:#315d72"></i>Named swim anchor</span>
 <span><i class="swatch" style="background:#b15b36"></i>Satellite study site</span>
-<span><i class="swatch" style="background:#a47b2b"></i>Incident location described relative to Khasab</span>\n<span><i class="swatch" style="background:#527f81"></i>Ecological place reference</span>
+<span><i class="swatch" style="background:#a47b2b"></i>Incident location described relative to Khasab</span>
+<span><i class="swatch" style="background:#527f81"></i>Ecological place reference</span>
 </div>
 <p class="map-description" id="map-status" aria-live="polite">Map layers shown: reported swim area, incident references, satellite spill study sites, and ecological places.</p>
 </div>
@@ -345,7 +347,8 @@ footer{border-top:1px solid var(--line);padding:1.2rem 0;color:var(--muted);font
 
   const swim = L.layerGroup();
   const incidents = L.layerGroup();
-  const spills = L.layerGroup();\n  const ecology = L.layerGroup();
+  const spills = L.layerGroup();
+  const ecology = L.layerGroup();
 
   const musandam = [26.22,56.32];
   const cape = [26.57,56.61];
@@ -385,7 +388,8 @@ footer{border-top:1px solid var(--line);padding:1.2rem 0;color:var(--muted);font
   const checks = [
     ['layer-swim',swim,'reported swim area'],
     ['layer-incidents',incidents,'incident references'],
-    ['layer-spills',spills,'satellite spill study sites'],\n    ['layer-ecology',ecology,'ecological places']
+    ['layer-spills',spills,'satellite spill study sites'],
+    ['layer-ecology',ecology,'ecological places']
   ];
   checks.forEach(([id,layer]) => {
     const box = document.getElementById(id);

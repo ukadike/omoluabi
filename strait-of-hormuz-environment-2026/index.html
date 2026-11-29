@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An Omoluabi evidence case on Lewis Pugh's Strait of Hormuz swim, maritime danger, satellite-observed oil pollution, fragile Gulf ecosystems, and the politics of navigation.">
+<meta name="theme-color" content="#10252b">
+<title>The Sea Is Not a Shipping Lane | Omoluabi</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<style>
+:root{color-scheme:light;--paper:#eeeae0;--card:#faf9f5;--ink:#14272b;--muted:#59686b;--line:#c6cbc5;--sea:#bed4d0;--sea-deep:#527f81;--reef:#6b8875;--signal:#b15b36;--gold:#a47b2b;--blue:#315d72;--violet:#665987;--safe:#315a48}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.62 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:#164c60;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#9b482b}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b15b36;outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem;z-index:2000}.skip:focus{left:.5rem}
+.site-nav{background:#f6f4ee;border-bottom:1px solid var(--line);padding:.65rem max(1rem,calc((100vw - 1180px)/2));font-size:.85rem}.site-nav a{margin-right:1.2rem;white-space:nowrap}
+header{background:#10252b;color:#f5f2e8;padding:3.3rem max(1.1rem,calc((100vw - 1180px)/2)) 2.8rem}
+.eyebrow,.tag,.kicker,.label{font:700 .73rem/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;text-transform:uppercase;letter-spacing:.1em}
+.eyebrow{color:#b8d2cb}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.025em}
+h1{font-size:clamp(2.8rem,7vw,5.5rem);line-height:.99;max-width:920px;margin:.65rem 0 1rem}
+header .lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:800px;color:#e2e7df}
+header .precision{max-width:840px;font-size:.9rem;color:#bfccc7;margin-top:1.25rem;border-left:3px solid #89a99f;padding-left:.8rem}
+main{max-width:1180px;margin:auto;padding:1rem 1.1rem 4rem}
+h2{font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:.2rem 0 .8rem}
+h3{font-size:1.35rem;line-height:1.2;margin:.2rem 0 .55rem}
+p{margin:.4rem 0 .85rem}
+section{margin:2.8rem 0 3.2rem;scroll-margin-top:1rem}
+.section-head{max-width:850px;margin-bottom:1.2rem}
+.section-head .eyebrow{color:#315d72}
+.small,.note,figcaption{font-size:.88rem;color:var(--muted)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;margin-top:1.8rem;max-width:1050px}
+.stat{border-top:2px solid #93b5ab;padding:.65rem .2rem .2rem}
+.stat b{display:block;font:500 clamp(1.75rem,4vw,2.65rem)/1.1 Georgia,serif}
+.stat span{display:block;color:#d1ddd7;font-size:.82rem;max-width:15rem}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
+.s12{grid-column:span 12}.s8{grid-column:span 8}.s7{grid-column:span 7}.s6{grid-column:span 6}.s5{grid-column:span 5}.s4{grid-column:span 4}
+.card{background:var(--card);border:1px solid var(--line);padding:1.1rem 1.2rem}
+.card .tag{color:#315d72;margin:0 0 .35rem}
+.callout{border-left:4px solid var(--gold);background:#f5f0e2;padding:.85rem 1rem;margin:1rem 0}
+.callout.risk{border-color:var(--signal);background:#f6ece5}
+.callout.good{border-color:var(--safe);background:#eaf0e9}
+.list-tight{padding-left:1.15rem;margin:.45rem 0}
+.list-tight li{margin:.25rem 0}
+.pill{display:inline-block;border:1px solid #8d9996;padding:.16rem .42rem;margin:.15rem .2rem .1rem 0;font:700 .68rem ui-monospace,monospace;text-transform:uppercase;letter-spacing:.05em}
+.map-wrap{background:#e8eeea;border:1px solid var(--line);padding:.6rem}
+#map{height:min(62vh,570px);min-height:390px;width:100%;background:#c6d9d5}
+.map-controls{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center;padding:.65rem .3rem;font-size:.9rem}
+.map-controls label{display:inline-flex;gap:.45rem;align-items:center;cursor:pointer}
+.map-controls input{width:1.15rem;height:1.15rem;accent-color:#315d72}
+.map-key{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;padding:.45rem .2rem;font-size:.82rem}
+.swatch{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;margin-right:.35rem;vertical-align:-.05rem;border:1px solid #17292d}
+.map-description{padding:.6rem .2rem;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:.91rem}
+th,td{border:1px solid var(--line);padding:.55rem .6rem;text-align:left;vertical-align:top}
+th{background:#e8e9e2;font-size:.78rem;letter-spacing:.035em}
+.table-scroll{overflow-x:auto}
+figure{margin:0}
+.chart{width:100%;height:auto;display:block;background:#f5f3ec;border:1px solid var(--line)}
+.chart text{font:14px system-ui,Arial,sans-serif;fill:#14272b}
+.chart .axis{stroke:#617173;stroke-width:1}
+.chart .bar1{fill:#587f7b}.chart .bar2{fill:#b15b36}
+.chart .point{fill:#315d72;stroke:#fff;stroke-width:3}
+.chart .point:last-of-type{fill:#b15b36}
+.pathway{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem;align-items:stretch;margin:1rem 0}
+.step{border:1px solid var(--line);background:#f8f7f1;padding:.8rem}
+.step strong{display:block;font-family:Georgia,serif;font-size:1.05rem}
+.step small{display:block;color:var(--muted);margin-top:.35rem}
+.arrow{align-self:center;text-align:center;color:#637b7a;font-size:1.4rem}
+.sources{counter-reset:src;list-style:none;padding:0}
+.sources li{counter-increment:src;margin:0;padding:.8rem 0 .9rem 2.5rem;border-top:1px solid var(--line);position:relative}
+.sources li:before{content:counter(src,decimal-leading-zero);position:absolute;left:0;top:.85rem;color:#315d72;font:700 .75rem ui-monospace,monospace}
+.source-meta{display:block;color:var(--muted);font-size:.83rem;margin-top:.2rem}
+details{border-top:1px solid var(--line);padding:.75rem 0}
+summary{cursor:pointer;font-weight:700}
+footer{border-top:1px solid var(--line);padding:1.2rem 0;color:var(--muted);font-size:.85rem}
+.map-fallback{padding:1rem;background:#fff}
+@media(max-width:760px){.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.s8,.s7,.s6,.s5,.s4{grid-column:span 12}.pathway{grid-template-columns:1fr}.arrow{transform:rotate(90deg);height:1.2rem}.site-nav{display:flex;overflow-x:auto}#map{min-height:330px}.chart{min-width:560px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<nav class="site-nav" aria-label="Small Systems Lab sites">
+<a href="https://ukadike.github.io/">Small Systems Lab</a><a href="https://ukadike.github.io/omoluabi/">Omoluabi</a><a href="https://ukadike.github.io/Umada/">UMADA</a><a href="https://github.com/ukadike/omoluabi">Repository</a>
+</nav>
+<header>
+<p class="eyebrow">OMOLUABI CASE FILE · OCEAN / CONFLICT / EVIDENCE</p>
+<h1>The Sea Is Not a Shipping Lane</h1>
+<p class="lead">An evidence-led investigation of Lewis Pugh’s November 2026 swim near the Strait of Hormuz—and the collision of maritime violence, environmental exposure, and political control around a living sea.</p>
+<p class="precision"><strong>Scope:</strong> The swim is the entry point, not proof of every environmental claim. This case keeps the swimmer’s observations, official incident records, satellite analysis, scientific context, and unresolved questions visibly distinct.</p>
+<div class="hero-stats" aria-label="Key reported figures">
+<div class="stat"><b>15 km</b><span>Reported distance, completed in sections over three days</span></div>
+<div class="stat"><b>145</b><span>IMO confirmed regional incidents logged as of 26 November 2026</span></div>
+<div class="stat"><b>100 km²</b><span>Satellite-mapped slick near Qeshm and Hengam, 10 August</span></div>
+<div class="stat"><b>300 km²</b><span>Separate satellite-mapped slick near Hallaniyat, 7 August</span></div>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<section aria-labelledby="opening">
+<div class="section-head"><p class="eyebrow">01 · THE EVENT</p><h2 id="opening">A swim inside a shipping crisis</h2></div>
+<div class="grid">
+<div class="card s7">
+<p>British endurance swimmer Lewis Pugh, a UN Patron of the Oceans, swam about 15 kilometres in portions of the Strait of Hormuz over three days in November 2026. He began near Oman’s Musandam Peninsula and finished by rounding the Cape of Hormuz. A support boat and kayak accompanied the swim.</p>
+<p>He reported hearing explosions minutes after entering the water, seeing an oil tanker hit nearby, and later encountering a burning gas carrier. He said the first incident forced the team to stop and leave the water. His purpose was to draw attention to the environmental consequences of war.</p>
+<div class="callout"><strong>Map integrity:</strong> Public accounts do not provide a GPS track. This map marks only named geographic anchors and the reported operating area. It does not draw a swim path or imply that Pugh crossed the entire Strait.</div>
+</div>
+<div class="card s5">
+<p class="tag">Reading the three risk layers</p>
+<ul class="list-tight">
+<li><strong>People at sea:</strong> attacks, fire, vessel traffic, mines, and acute danger to crews and support teams.</li>
+<li><strong>Ocean and coast:</strong> oil and chemical pollution, wildlife and habitat exposure, and long-lived contamination pathways.</li>
+<li><strong>Power and passage:</strong> control of routes, military action, maritime rules, and who bears the consequences.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="map-title">
+<div class="section-head"><p class="eyebrow">02 · OMOLUABI MAP-DATA</p><h2 id="map-title">One waterway, several kinds of evidence</h2><p>The map can switch between Pugh’s reported area, selected IMO incident references, and two separate satellite-observed pollution events. Every plotted anchor carries its own location precision.</p></div>
+<div class="map-wrap">
+<div class="map-controls" role="group" aria-label="Map evidence layers">
+<label><input type="checkbox" id="layer-swim" checked> Reported swim area</label>
+<label><input type="checkbox" id="layer-incidents" checked> Incident references</label>
+<label><input type="checkbox" id="layer-spills" checked> Satellite spill study sites</label>
+</div>
+<div id="map" role="application" aria-label="Interactive map of the Persian Gulf, Strait of Hormuz, Gulf of Oman, Musandam, Qeshm, Hengam, and Hallaniyat"></div>
+<div class="map-key" aria-label="Map legend">
+<span><i class="swatch" style="background:#315d72"></i>Named swim anchor</span>
+<span><i class="swatch" style="background:#b15b36"></i>Satellite study site</span>
+<span><i class="swatch" style="background:#a47b2b"></i>Incident location described relative to Khasab</span>
+</div>
+<p class="map-description" id="map-status" aria-live="polite">Map layers shown: reported swim area, incident references, and satellite spill study sites.</p>
+</div>
+<p class="small">Basemap © OpenStreetMap contributors. Geographic markers are approximate reading aids. The spill circles encode the reported areas as equal-area circles centered on approximate study sites; they do not reproduce satellite slick outlines. The IMO points are grouped at Khasab because the source gives distances and directions from the town rather than coordinates for each incident. The swim anchors are not a route.</p>
+<div class="table-scroll">
+<table>
+<caption class="small" style="text-align:left;padding:.5rem 0">Spatial evidence register and location limits</caption>
+<thead><tr><th>Layer</th><th>What is plotted</th><th>Location basis</th><th>What the map cannot establish</th></tr></thead>
+<tbody>
+<tr><td>Swim</td><td>Musandam Peninsula and Cape of Hormuz</td><td>Named endpoints/areas in reporting; approximate coordinates</td><td>Exact route, entry point, track, or distance between individual legs</td></tr>
+<tr><td>Incident references</td><td>Khasab-area incident cluster</td><td>IMO descriptions such as “north of Khasab”; town used as a regional anchor</td><td>Exact attack coordinates, trajectory, or ship position</td></tr>
+<tr><td>Qeshm / Hengam</td><td>One satellite-observed pollution study site</td><td>UNU-INWEH named islands; approximate map anchor</td><td>Slick outline, thickness, mass, toxicity, or source attribution beyond the study’s wording</td></tr>
+<tr><td>Hallaniyat</td><td>A second, geographically separate satellite-observed pollution study site</td><td>UNU-INWEH named island group; approximate map anchor</td><td>Any connection to the Qeshm event or to the specific November swim</td></tr>
+</tbody></table>
+</div>
+</section>
+
+<section aria-labelledby="scientific-title">
+<div class="section-head"><p class="eyebrow">03 · SCIENTIFIC AND ENVIRONMENTAL EVIDENCE</p><h2 id="scientific-title">Why the Gulf can hold onto pollution</h2><p>The Strait is both a narrow gateway and the Persian Gulf’s only exchange with the open ocean. UNEP describes the Gulf as shallow and semi-enclosed, with high temperatures, high evaporation, and extreme salinity. It says hydrocarbons released there can persist for years and move across borders with currents and tidal circulation.</p></div>
+<div class="pathway" aria-label="Environmental exposure pathway">
+<div class="step"><span class="label">01 · Source</span><strong>Vessel damage</strong><small>Oil, gas, cargo, fuel, and hazardous residues may be released after impact or fire.</small></div><div class="arrow" aria-hidden="true">→</div>
+<div class="step"><span class="label">02 · Movement</span><strong>Water + weather</strong><small>Currents, tides, wind, evaporation, and shoreline shape affect where surface pollution goes.</small></div><div class="arrow" aria-hidden="true">→</div>
+<div class="step"><span class="label">03 · Exposure</span><strong>Habitat + food web</strong><small>Coasts, mangroves, wetlands, coral communities, wildlife, and fisheries can be exposed.</small></div>
+</div>
+<div class="callout risk"><strong>Evidence boundary:</strong> This pathway describes a documented risk mechanism, not a measured impact at every habitat shown. The case does not infer fish contamination, human dose, or ecological injury without sampling or monitoring data.</div>
+<div class="grid">
+<div class="card s6">
+<p class="tag">Remote sensing · August 2026</p>
+<h3>Two satellite snapshots, two separate events</h3>
+<p>UNU-INWEH analyzed imagery acquired on 7 and 10 August. It mapped an approximately 300 km² slick off Oman’s Hallaniyat Islands on 7 August and an approximately 100 km² oil-contaminated water area near Qeshm and Hengam on 10 August.</p>
+<p>The researchers described the events as separate. They said the damaged vessel Minoan Pioneer, recorded near the Strait on 3 August, was a likely source of at least part of the Qeshm-area pollution—not a confirmed source for the entire slick.</p>
+</div>
+<div class="card s6">
+<p class="tag">Regional ecology · UNEP</p>
+<h3>Habitats and species in the exposure zone</h3>
+<p>UNEP identifies mangroves, wetlands, coral communities, and habitats for dugongs, dolphins, and humpback whales among the Gulf’s ecologically important systems. Pugh’s account also reports seeing turtles and ospreys. Those are two different evidence types: regional ecological context and a swimmer’s observation.</p>
+<p>Oil and gas activity, transport infrastructure, industry, desalination, spills, heavy marine traffic, and conflict add to pressures already affecting the region.</p>
+</div>
+</div>
+<figure style="margin-top:1rem">
+<svg class="chart" viewBox="0 0 760 310" role="img" aria-labelledby="spill-chart-title spill-chart-desc">
+<title id="spill-chart-title">Reported satellite mapped area of two separate oil pollution events</title>
+<desc id="spill-chart-desc">The Hallaniyat observation on August 7 covered approximately 300 square kilometres. The Qeshm and Hengam observation on August 10 covered approximately 100 square kilometres. These were separate events, not one combined spill.</desc>
+<text x="28" y="30" font-weight="700">SATELLITE-OBSERVED SURFACE AREA · TWO SEPARATE EVENTS</text>
+<line x1="240" y1="78" x2="700" y2="78" class="axis"/><line x1="240" y1="77" x2="240" y2="235" class="axis"/>
+<text x="240" y="264">0</text><text x="382" y="264">100</text><text x="530" y="264">200</text><text x="675" y="264">300 km²</text>
+<text x="28" y="125">Hallaniyat · 7 Aug</text><rect class="bar2" x="240" y="96" width="435" height="42"/><text x="685" y="124" font-weight="700">≈300</text>
+<text x="28" y="204">Qeshm/Hengam · 10 Aug</text><rect class="bar1" x="240" y="175" width="145" height="42"/><text x="395" y="204" font-weight="700">≈100</text>
+<text x="28" y="294" fill="#59686b">Mapped from satellite imagery; area is not oil volume, thickness, toxicity, or cleanup burden.</text>
+</svg>
+<figcaption>Area figures from UNU-INWEH’s analysis of satellite imagery acquired 7 and 10 August 2026. Horizontal bars share a linear scale.</figcaption>
+</figure>
+</section>
+
+<section aria-labelledby="political-title">
+<div class="section-head"><p class="eyebrow">04 · POLITICAL AND MARITIME EVIDENCE</p><h2 id="political-title">Navigation is governed—and contested</h2><p>The danger is not only open water. It is a strategic passage where commercial shipping, military action, national authorities, and environmental risk meet.</p></div>
+<div class="grid">
+<div class="card s4"><p class="tag">IMO · 11 Nov 2026</p><p style="font:500 2rem/1.1 Georgia,serif;margin:.2rem 0">130+</p><p>attacks on internationally trading commercial vessels verified since 28 February; at least 25 seafarers reported dead at that update.</p></div>
+<div class="card s4"><p class="tag">IMO incident list · 26 Nov 2026</p><p style="font:500 2rem/1.1 Georgia,serif;margin:.2rem 0">145</p><p>confirmed regional incidents listed by IMO. The log spans the Persian Gulf, Strait of Hormuz, and Gulf of Oman, not only the Strait itself.</p></div>
+<div class="card s4"><p class="tag">Greenpeace map · 19 Nov 2026</p><p style="font:500 2rem/1.1 Georgia,serif;margin:.2rem 0">161 / 646</p><p>attacked vessels / analyzed oil slicks shown by a separate investigation using news reports, Lloyd’s List Intelligence, AIS, and satellite imagery.</p></div>
+</div>
+<div class="callout"><strong>These counts are not interchangeable.</strong> IMO’s validated regional incident list, IMO’s statement count of attacks, and Greenpeace’s manually compiled attacked-vessel count differ in scope, event unit, and update date. They should not be added, subtracted, or presented as a direct disagreement.</div>
+<figure>
+<svg class="chart" viewBox="0 0 760 330" role="img" aria-labelledby="timeline-title timeline-desc">
+<title id="timeline-title">Dated maritime-risk reporting milestones</title>
+<desc id="timeline-desc">IMO reported at least 70 attacks by August 28, more than 130 verified attacks by November 11, and 145 confirmed regional incidents in the incident list as of November 26. Wording and scope differ across snapshots.</desc>
+<text x="28" y="30" font-weight="700">DATED REPORTING CHECKPOINTS · NOT A HARMONIZED TIME SERIES</text>
+<line x1="95" y1="185" x2="680" y2="185" class="axis"/>
+<circle cx="140" cy="185" r="10" class="point"/><line x1="140" y1="177" x2="140" y2="92" class="axis"/><text x="82" y="70" font-weight="700">≥70 attacks</text><text x="92" y="235">28 Aug</text>
+<circle cx="410" cy="185" r="10" class="point"/><line x1="410" y1="177" x2="410" y2="92" class="axis"/><text x="338" y="70" font-weight="700">&gt;130 attacks</text><text x="362" y="235">11 Nov</text>
+<circle cx="650" cy="185" r="10" class="point"/><line x1="650" y1="177" x2="650" y2="92" class="axis"/><text x="565" y="70" font-weight="700">145 incidents</text><text x="597" y="235">26 Nov</text>
+<text x="28" y="290">IMO snapshots use different wording: reported attacks versus a confirmed regional incident list.</text>
+</svg>
+<figcaption>These are dated source statements, not a reconstructed incident-by-incident trend. No values between checkpoints are inferred.</figcaption>
+</figure>
+<div class="grid" style="margin-top:1rem">
+<div class="card s6">
+<p class="tag">Routing constraints</p>
+<h3>Mines and traffic concentration</h3>
+<p>During its Strait evacuation-plan guidance, IMO said the existing Traffic Separation Scheme should not be used because of reported mines. It identified mines, navigational constraints, and high traffic density as key risks, and said coastal states manage routing and collision avoidance.</p>
+<p class="small">This is dated operational guidance, not advice for present-day navigation. Mariners must follow current official notices.</p>
+</div>
+<div class="card s6">
+<p class="tag">Environmental law and response</p>
+<h3>Pollution is part of maritime safety</h3>
+<p>In May, IMO’s Marine Environment Protection Committee condemned attacks on commercial shipping in the region and warned that oil, hazardous and noxious substances, and residues from missiles, drones, fires, and explosions could cause large-scale marine pollution. It asked the Secretary-General to monitor impacts and report to the IMO Council.</p>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="case-title">
+<div class="section-head"><p class="eyebrow">05 · THE CASE</p><h2 id="case-title">What the evidence supports—and what remains open</h2></div>
+<div class="grid">
+<div class="card s6"><p class="tag">Supported by sources</p><ul class="list-tight">
+<li>Pugh completed a reported 15 km of swimming in sections over three days, with support craft nearby.</li>
+<li>He reported explosions and attacks on vessels close to his swim activity.</li>
+<li>IMO documented a high volume of regional incidents and identified mines, routing constraints, and traffic density as safety risks in its dated guidance.</li>
+<li>Satellite analysis measured two separate surface pollution areas near Qeshm/Hengam and Hallaniyat in August.</li>
+<li>UNEP explains why Gulf geography and water circulation create persistent, cross-border pollution risks.</li>
+</ul></div>
+<div class="card s6"><p class="tag">Not established by this record</p><ul class="list-tight">
+<li>The exact route or GPS position of each swim segment.</li>
+<li>The exact footprint, depth, mass, or chemical composition of either August slick from the published area figures alone.</li>
+<li>That either August slick was caused by a particular attack. Minoan Pioneer is described as a likely source of at least part of one event.</li>
+<li>Measured wildlife mortality, seafood contamination, human exposure, or long-term ecological injury attributable to a specific incident.</li>
+<li>One unified attack count that reconciles all incident trackers.</li>
+</ul></div>
+</div>
+<div class="callout good"><strong>Omoluabi finding:</strong> The case demonstrates why a map must preserve provenance, time, uncertainty, and scale. A named place is not an exact coordinate; an observed slick is not a toxicity measurement; a reported attack is not automatically an ecological impact measurement.</div>
+</section>
+
+<section aria-labelledby="sources-title">
+<div class="section-head"><p class="eyebrow">06 · SOURCE REGISTER</p><h2 id="sources-title">Evidence, provenance, and limits</h2><p>Primary and institutional records anchor the case. Journalism is used for the swimmer’s account and route description, with later corrections retained.</p></div>
+<ol class="sources">
+<li><strong>International Maritime Organization, confirmed incident list.</strong> Current page lists 145 confirmed regional incidents as at 26 November 2026 and provides vessel, date, location description, and reported effects.
+<span class="source-meta"><a href="https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx">Open IMO incident list</a> · Official incident register · Location precision varies by row; regional scope extends beyond the Strait.</span></li>
+<li><strong>IMO, “calls on States to enforce maritime rules,” 11 November 2026.</strong> Reports more than 130 verified attacks on internationally trading vessels since 28 February and at least 25 seafarer deaths at that update.
+<span class="source-meta"><a href="https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-secretary-general-calls-for-enforcement-of-maritime-rules.aspx">Open IMO statement</a> · Official institutional statement.</span></li>
+<li><strong>IMO, Strait of Hormuz evacuation-plan FAQs.</strong> Describes reported mines, the traffic separation scheme restriction, navigational constraints, traffic density, and coastal-state route responsibilities.
+<span class="source-meta"><a href="https://www.imo.org/en/mediacentre/hottopics/pages/faqs-strait-of-hormuz-evacuation-plan.aspx">Open IMO operational FAQs</a> · Guidance is time-sensitive; this case preserves it as a dated source, not navigational advice.</span></li>
+<li><strong>IMO Marine Environment Protection Committee, May 2026.</strong> Warns of potential large-scale pollution from attacks, including oil, hazardous and noxious substances, and hazardous residues from weapons and fires.
+<span class="source-meta"><a href="https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-progresses-work-on-ship-emissions-pollution-and-ocean-protection.aspx">Open IMO environmental statement</a> · Describes hazard potential, not measured impacts for every event.</span></li>
+<li><strong>UNU Institute for Water, Environment and Health (UNU-INWEH), 14 August 2026.</strong> Reports satellite imagery analysis for the 7 August Hallaniyat and 10 August Qeshm/Hengam events, with approximate mapped areas and qualified source attribution.
+<span class="source-meta"><a href="https://unu.edu/inweh/news/satellite-observations-reveal-extent-major-oil-slicks-near-iran-and-oman">Open the research release</a> · Satellite surface extent; not a substitute for chemical sampling or toxicity testing.</span></li>
+<li><strong>UN Environment Programme, Lewis Pugh interview and Gulf ecosystem context.</strong> Describes the Gulf’s physical characteristics, circulation, pollution persistence, affected habitats and species, and reported conditions during the swim.
+<span class="source-meta"><a href="https://www.unep.org/en/news-and-stories/story/lewis-pugh-un-patron-oceans-swims-through-strait-hormuz-highlight">Open UNEP account</a> · Combines institutional ecological context with Pugh’s first-person testimony; those evidence types are separated in this case.</span></li>
+<li><strong>Associated Press, 21 November 2026.</strong> Reports the 15 km total, three-day staging, support context, nearby attacks, and Pugh’s account.
+<span class="source-meta"><a href="https://apnews.com/article/e772be52a06d75699594a7396ec78f25">Open AP report</a> · Eyewitness account attributed to Pugh and the expedition.</span></li>
+<li><strong>The Guardian, 22–23 November 2026.</strong> Reports the route description and identifies the burning LPG carrier as Tara Gas; the article was amended to clarify that Pugh did not swim the Strait’s full length.
+<span class="source-meta"><a href="https://www.theguardian.com/world/2026/nov/22/briton-lewis-pugh-swims-strait-of-hormuz-environment-war">Open corrected report</a> · Journalism; correction is part of the evidence history.</span></li>
+<li><strong>Greenpeace, environmental threats map, snapshot as at 19 November 2026.</strong> Reports 161 attacked vessels and 646 analyzed slicks and documents its use of manual reporting, casualty reports, AIS, and satellite imagery.
+<span class="source-meta"><a href="https://maps.greenpeace.org/maps/gpde/hormuz-strait-2026/?lang=en">Open Greenpeace map</a> · Independent compilation; methods and event units differ from IMO counts.</span></li>
+</ol>
+</section>
+
+<section aria-labelledby="questions-title">
+<div class="section-head"><p class="eyebrow">07 · NEXT RESEARCH</p><h2 id="questions-title">What we need to measure next</h2></div>
+<div class="grid">
+<div class="card s4"><h3>Water and sediment</h3><p>Find public sampling locations, lab methods, contaminant panels, detection limits, and collection dates. Separate measured concentration from modelled or reported exposure.</p></div>
+<div class="card s4"><h3>Ocean movement</h3><p>Acquire time-matched current, tide, wind, and satellite data before drawing any pollution corridor. Preserve each layer’s resolution and time window.</p></div>
+<div class="card s4"><h3>People and ecology</h3><p>Seek fisheries, desalination, shoreline, protected-area, wildlife-stranding, and community-health evidence. Record missing observations rather than filling them with inference.</p></div>
+</div>
+</section>
+<footer><p><strong>Omoluabi · Evidence before certainty.</strong> Case file compiled 29 November 2026. This page is a research demonstration, not operational maritime guidance, a health assessment, or a navigation chart.</p><p><a href="../">Return to Omoluabi</a> · <a href="README.md">Case method and data notes</a></p></footer>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+(() => {
+  const mapNode = document.getElementById('map');
+  if (!window.L) {
+    mapNode.innerHTML = '<div class="map-fallback"><strong>The interactive basemap could not load.</strong><p>The evidence register below remains available. Open the <a href="https://www.openstreetmap.org/#map=5/24.7/55.7">regional OpenStreetMap view</a>.</p></div>';
+    return;
+  }
+  const map = L.map(mapNode, {scrollWheelZoom:false, zoomControl:true}).setView([24.8,55.6],5);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 12,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+  }).addTo(map);
+
+  const swim = L.layerGroup();
+  const incidents = L.layerGroup();
+  const spills = L.layerGroup();
+
+  const musandam = [26.22,56.32];
+  const cape = [26.57,56.61];
+  L.marker(musandam).bindPopup('<strong>Musandam Peninsula, Oman</strong><br>Approximate named swim-area anchor. Not an exact entry coordinate.').addTo(swim);
+  L.marker(cape).bindPopup('<strong>Cape of Hormuz</strong><br>Approximate named finish-area anchor from reporting. No route is drawn.').addTo(swim);
+  L.polygon([[26.05,56.02],[26.68,56.02],[26.75,56.65],[26.12,56.72]], {
+    color:'#315d72',weight:2,dashArray:'7 7',fillColor:'#bed4d0',fillOpacity:.24
+  }).bindPopup('<strong>Reported swim area</strong><br>Broad contextual envelope around named places, not a measured route or survey boundary.').addTo(swim);
+
+  const khasab = [26.18,56.25];
+  L.circleMarker(khasab,{radius:8,color:'#6b521b',weight:2,fillColor:'#caa54b',fillOpacity:.9})
+    .bindPopup('<strong>Khasab, Oman · regional incident reference</strong><br>The IMO log describes several incidents by distance and direction from Khasab. This marker identifies the reference town; it is not an attack coordinate.')
+    .addTo(incidents);
+
+  const qeshm = [26.68,55.93];
+  L.circle(qeshm,{radius:Math.sqrt(100/Math.PI)*1000,color:'#b15b36',weight:2,fillColor:'#c97954',fillOpacity:.42})
+    .bindPopup('<strong>Qeshm / Hengam study area · approximate anchor</strong><br>UNU-INWEH mapped ≈100 km² of oil-contaminated water in imagery acquired 10 August 2026. Circle is an equal-area encoding only; the observed outline and centroid are not reproduced.')
+    .addTo(spills);
+  L.circle([17.45,56.0],{radius:Math.sqrt(300/Math.PI)*1000,color:'#b15b36',weight:2,fillColor:'#c97954',fillOpacity:.42})
+    .bindPopup('<strong>Hallaniyat Islands study area · approximate anchor</strong><br>UNU-INWEH mapped ≈300 km² of slick in imagery acquired 7 August 2026. A separate event from Qeshm/Hengam. Circle is an equal-area encoding only; the observed outline and centroid are not reproduced.')
+    .addTo(spills);
+
+  const layers = {swim,incidents,spills};
+  const checks = [
+    ['layer-swim',swim,'reported swim area'],
+    ['layer-incidents',incidents,'incident references'],
+    ['layer-spills',spills,'satellite spill study sites']
+  ];
+  checks.forEach(([id,layer]) => {
+    const box = document.getElementById(id);
+    layer.addTo(map);
+    box.addEventListener('change', () => {
+      box.checked ? map.addLayer(layer) : map.removeLayer(layer);
+      const active = checks.filter(([key]) => document.getElementById(key).checked).map(([, ,label]) => label);
+      document.getElementById('map-status').textContent = active.length
+        ? 'Map layers shown: ' + active.join(', ') + '.'
+        : 'No evidence overlays are shown. The basemap remains available.';
+    });
+  });
+})();
+</script>
+</body>
+</html>

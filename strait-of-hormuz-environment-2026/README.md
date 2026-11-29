@@ -51,6 +51,45 @@ Open [the interactive case page](./index.html). Its map separates three overlays
 - Guardian report and correction: https://www.theguardian.com/world/2026/nov/22/briton-lewis-pugh-swims-strait-of-hormuz-environment-war
 - Greenpeace environmental threats map, snapshot 19 November: https://maps.greenpeace.org/maps/gpde/hormuz-strait-2026/?lang=en
 
+## Expanded ecology and shipping evidence
+
+### Habitats and animals
+
+Regional records describe seagrass meadows, mangroves, coral reefs, tidal flats, wetlands, sheltered lagoons, rocky islands, and coastal inlets. They support dugongs; dolphins and porpoises; whales; sea turtles; fish, sharks, and rays; seabirds; and benthic invertebrates.
+
+- **Dugongs and seagrass:** A 2025 Bahrain field study linked year-round dugong aggregations at Hawar Island to extensive seagrass meadows (>400 km² around the study area) and documented boat traffic and fishing pressure. Hawar is a regional comparison site, not the Strait swim location.
+- **Musandam dolphins:** The International Whaling Commission describes Indo-Pacific humpback dolphins and Indo-Pacific bottlenose dolphins as year-round targets in shallow Musandam inlets. Vessel noise, disturbance, strike risk, fishing gear, and habitat degradation are recognized pressures; local monitoring remains limited.
+- **Sea turtles:** ROPME records five regional species: green, hawksbill, loggerhead, olive ridley, and leatherback. Regional assessments identify hawksbill nesting records on Qeshm, Larak, and Hormuz islands.
+- **Fish:** A Persian Gulf checklist reported 743 confirmed species. Counts vary with taxonomic revisions and survey coverage.
+- **Knowledge gap:** A 2024 review assessed 52 selected habitats and organisms across six Gulf countries, excluding Iraq and Oman. It classified 63.5% as data-deficient, 21.2% as declining, and 15.4% as stable or increasing. These percentages are not a Strait-specific ecological condition score.
+
+### Chronic ship-traffic pressures
+
+A 2020 regional risk-screening paper cited about 53,000 annual ship visits associated with oil transportation and reported 146,671 AIS-derived port voyages in 2017 across ports in the Inner and Middle ROPME Sea Area. These measures differ by year and unit. They are not a current Strait-only count or a count of unique ships.
+
+Relevant mechanisms include underwater noise and disturbance, ship-strike risk, grounding and propeller damage to shallow habitats, wake-driven turbidity or erosion, routine chemical releases, and species transfer in ballast water or hull fouling. A regional non-native-species assessment screened 136 entries: 56 non-native species already recorded and 80 horizon candidates assessed as likely future arrivals. The latter are not confirmed arrivals. Ballast water and hull fouling were leading suspected pathways in the assessment.
+
+### Spill damage, measurement, and recovery
+
+Local Persian Gulf studies have measured PAHs in coral tissues, sediments, and seawater; used live-coral cover and benthic indicators to assess pollution; and explored environmental DNA as a monitoring tool. These studies establish regional measurement approaches and contamination evidence at their study sites. They do not attribute damage to the August 2026 satellite observations.
+
+Historical post-spill monitoring illustrates how damage and recovery vary by habitat and time. Following the 1991 Gulf War spill, a Saudi Arabian intertidal monitoring study reported 50–100% mortality of upper-shore biota by December 1991. By 1995, lower-shore species diversity was similar to clean reference shores, while upper-eulittoral diversity ranged from normal to 71% of control levels. A separate benthic study later reported incomplete recovery in some sheltered bays 14 years after the spill. Different habitats, sites, and endpoints mean these results should not be presented as a single recovery curve or as a forecast for 2026.
+
+The August 2026 satellite areas are surface observations. They do not reveal oil volume, thickness, chemical composition, concentration in water or sediment, biological dose, or health outcome. Those require site-specific sampling and monitoring.
+
+### Added scientific and regional sources
+
+- 2024 habitat and organism status review (DOI 10.1016/j.marenvres.2024.106556): https://www.sciencedirect.com/science/article/pii/S0141113624002174
+- CMS/ROPME dugong conservation agreement: https://dugong.cms.int/ropme-agreement
+- Musandam and Oman marine mammal records, International Whaling Commission: https://wwhandbook.iwc.int/en/country-profiles/sultanate-of-oman
+- ROPME marine biodiversity and turtle records: https://ropme.org/programs/marine-biodiversity/
+- Hawar Island dugong and seagrass study (DOI 10.1002/aqc.70157): https://onlinelibrary.wiley.com/doi/10.1002/aqc.70157
+- Regional non-native species screening (DOI 10.1111/gcb.14964): https://pmc.ncbi.nlm.nih.gov/articles/PMC7154788/
+- Persian Gulf fish checklist: https://ijichthyol.org/index.php/iji/article/view/6-S1-1
+- Coral and petroleum-hydrocarbon indicators (PubMed 33482480): https://pubmed.ncbi.nlm.nih.gov/33482480/
+- Long-term intertidal monitoring after 1991 spill: https://www.sciencedirect.com/science/article/pii/S0025326X98000095
+- Benthic communities 14 years after the 1991 spill (PubMed 22136761): https://pubmed.ncbi.nlm.nih.gov/22136761/
+
 ## Next research phase
 
 - Locate original satellite scenes and obtain the actual mapped polygons, acquisition metadata, processing description, and uncertainty.

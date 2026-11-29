@@ -182,6 +182,157 @@
       "limitations": [
         "Absence in this case's source set is not proof that no monitoring exists."
       ]
+    },
+    {
+      "id": "claim-species-status-gap",
+      "kind": "peer_reviewed_regional_assessment",
+      "statement": "A 2024 review assessed 52 selected habitats and organisms across six Gulf countries, excluding Iraq and Oman. It classified 63.5% as data-deficient, 21.2% as declining, and 15.4% as stable or increasing.",
+      "time": "Published 2024",
+      "place": "Arabian/Persian Gulf; six-country subset",
+      "location_precision": "Regional assessment; not Strait-specific",
+      "source_ids": [
+        "gulf-status-review-2024"
+      ],
+      "limitations": [
+        "Iraq and Oman excluded.",
+        "Selected set of 52 entries, not all biodiversity.",
+        "Percentages are not a condition score for the Strait."
+      ]
+    },
+    {
+      "id": "claim-musandam-cetaceans",
+      "kind": "institutional_species_record",
+      "statement": "Indo-Pacific humpback dolphins and Indo-Pacific bottlenose dolphins are year-round targets in shallow inlets of Oman's Musandam Peninsula; vessel strike risk, shipping noise, and habitat degradation are recognized pressures.",
+      "time": "Regional literature summarized by IWC",
+      "place": "Musandam Peninsula, Oman",
+      "location_precision": "Named inlets/region; no habitat polygons in this case",
+      "source_ids": [
+        "iwc-oman-mammals"
+      ],
+      "limitations": [
+        "Species occurrence and pressure pathways do not establish a specific injury or local population trend."
+      ]
+    },
+    {
+      "id": "claim-hawar-dugong-seagrass",
+      "kind": "field_ecology_study",
+      "statement": "A Bahrain field study identified two year-round dugong aggregation sites around Hawar Island associated with seagrass meadow habitat; the study describes extensive meadows exceeding 400 km2 and constant boat traffic in important feeding areas.",
+      "time": "Study published 2025",
+      "place": "Hawar Island, Bahrain",
+      "location_precision": "Study sites mapped in source; this case shows only a regional reference marker",
+      "source_ids": [
+        "hawar-dugong-study"
+      ],
+      "limitations": [
+        "Regional comparison site, not the Strait of Hormuz.",
+        "Do not infer that shipping caused a measured decline from presence of traffic alone."
+      ]
+    },
+    {
+      "id": "claim-turtle-species",
+      "kind": "institutional_regional_species_record",
+      "statement": "ROPME records five sea turtle species in the region: green, hawksbill, leatherback, loggerhead, and olive ridley. Regional hawksbill nesting records include islands around the Strait, including Qeshm, Larak, and Hormuz.",
+      "time": "Regional records; source page accessed 2026-11-29",
+      "place": "ROPME Sea Area and Strait islands",
+      "location_precision": "Regional species list and named nesting islands",
+      "source_ids": [
+        "ropme-biodiversity",
+        "cms-hawksbill-assessment"
+      ],
+      "limitations": [
+        "Regional presence is not a sighting at the swim location or evidence of exposure to a specific slick."
+      ]
+    },
+    {
+      "id": "claim-fish-checklist",
+      "kind": "peer_reviewed_species_checklist",
+      "statement": "A published Persian Gulf checklist reported 743 confirmed fish species.",
+      "time": "Checklist published 2018",
+      "place": "Persian Gulf",
+      "location_precision": "Basin-wide checklist",
+      "source_ids": [
+        "persian-gulf-fish-checklist"
+      ],
+      "limitations": [
+        "Taxonomy and survey coverage change; not a fish abundance estimate."
+      ]
+    },
+    {
+      "id": "claim-regional-shipping-volume",
+      "kind": "secondary_regional_shipping_estimate",
+      "statement": "A 2020 regional risk-screening paper cited about 53,000 annual ship visits associated with oil transportation and reported 146,671 AIS-derived port voyages in 2017 across ports of the Inner and Middle ROPME Sea Area.",
+      "time": "Estimate cited from 2015; port voyage data for 2017; paper published 2020",
+      "place": "Arabian Gulf / Inner and Middle ROPME Sea Area",
+      "location_precision": "Regional port data, not Strait-only",
+      "source_ids": [
+        "non-native-species-screening"
+      ],
+      "limitations": [
+        "Different units and years; not directly comparable.",
+        "A voyage is not a unique vessel.",
+        "Not current traffic volume."
+      ]
+    },
+    {
+      "id": "claim-nonnative-screening",
+      "kind": "peer_reviewed_horizon_screening",
+      "statement": "A 2020 screening study identified 56 non-native marine/brackish species already present in the Arabian Gulf and Sea of Oman assessment region and 80 additional horizon species considered likely to arrive; ballast water and vessel hull fouling were prominent suspected pathways.",
+      "time": "Published 2019/2020",
+      "place": "Arabian Gulf and Sea of Oman assessment area",
+      "location_precision": "Regional screening, not all species tied to one port",
+      "source_ids": [
+        "non-native-species-screening"
+      ],
+      "limitations": [
+        "Horizon candidates are not confirmed arrivals.",
+        "Pathway attributions include expert screening and varying confidence."
+      ]
+    },
+    {
+      "id": "claim-corals-pah",
+      "kind": "peer_reviewed_field_measurement",
+      "statement": "Persian Gulf reef studies have measured petroleum-related PAHs in coral tissues, sediment, and seawater; one study found coral-tissue PAHs and identified live coral cover and sediment indicators among useful pollution-health measures.",
+      "time": "Studies published 2021 and earlier",
+      "place": "Study reefs in the Persian Gulf, including Iranian islands",
+      "location_precision": "Specific study sites; not August 2026 spill locations",
+      "source_ids": [
+        "coral-oil-indicators"
+      ],
+      "limitations": [
+        "Does not establish impact from the August 2026 satellite events.",
+        "Site-specific findings must not be generalized to all reefs."
+      ]
+    },
+    {
+      "id": "claim-1991-spill-recovery",
+      "kind": "historical_field_monitoring",
+      "statement": "After the 1991 Gulf War oil spill, Saudi Arabian intertidal monitoring reported 50–100% upper-shore biota mortality by December 1991. By 1995 lower-shore diversity was similar to clean reference shores while upper-eulittoral diversity ranged from normal to 71% of control levels. A separate study found incomplete recovery at some sheltered bays 14 years later.",
+      "time": "1991–1995 monitoring; later benthic study",
+      "place": "Saudi Arabian coast, northern Gulf",
+      "location_precision": "Shore-zone and site-specific",
+      "source_ids": [
+        "1991-intertidal-monitoring",
+        "1991-benthic-recovery"
+      ],
+      "limitations": [
+        "Different sites, habitats, and endpoints; not one recovery curve.",
+        "Historical analog, not a forecast for 2026."
+      ]
+    },
+    {
+      "id": "claim-pugh-wildlife-observation",
+      "kind": "eyewitness_observation",
+      "statement": "Pugh reported seeing dolphins, turtles, and ospreys during visits and the swim-area expedition.",
+      "time": "November 2026",
+      "place": "Musandam coast and Strait area",
+      "location_precision": "Attributed observations; no systematic wildlife survey or complete coordinates",
+      "source_ids": [
+        "unep-2026-pugh",
+        "ap-2026-swim"
+      ],
+      "limitations": [
+        "Eyewitness reporting is not a population estimate or proof of spill exposure."
+      ]
     }
   ],
   "sources": [
@@ -257,6 +408,90 @@
       "publisher": "Greenpeace",
       "source_class": "independent compilation with AIS and satellite imagery",
       "snapshot": "2026-11-19"
+    },
+    {
+      "id": "gulf-status-review-2024",
+      "name": "Status, threats, and conservation considerations of selected marine habitats and organisms in the Arabian/Persian Gulf",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0141113624002174",
+      "publisher": "Marine Environmental Research",
+      "source_class": "peer-reviewed regional review",
+      "published": "2024",
+      "doi": "10.1016/j.marenvres.2024.106556",
+      "note": "Assessment includes six Gulf countries and excludes Iraq and Oman."
+    },
+    {
+      "id": "iwc-oman-mammals",
+      "name": "Sultanate of Oman marine mammal profile",
+      "url": "https://wwhandbook.iwc.int/en/country-profiles/sultanate-of-oman",
+      "publisher": "International Whaling Commission",
+      "source_class": "institutional species and pressure summary",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "ropme-biodiversity",
+      "name": "Protection of Marine Biodiversity in the ROPME Sea Area",
+      "url": "https://ropme.org/programs/marine-biodiversity/",
+      "publisher": "Regional Organization for the Protection of the Marine Environment",
+      "source_class": "regional institutional biodiversity summary",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "cms-hawksbill-assessment",
+      "name": "Assessment of the Conservation Status of the Hawksbill Turtle in the Indian Ocean and South-East Asia Region",
+      "url": "https://iosea-turtles.cms.int/sites/default/files/publication/iosea_hawksbill_assessment_2022.pdf",
+      "publisher": "Convention on Migratory Species / IOSEA",
+      "source_class": "regional conservation assessment",
+      "published": "2022"
+    },
+    {
+      "id": "hawar-dugong-study",
+      "name": "Why Do Large Dugong Aggregations Persist in Continuous Seagrass Meadows Despite Anthropogenic Disturbances Around Hawar Island, Bahrain",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/aqc.70157",
+      "publisher": "Aquatic Conservation: Marine and Freshwater Ecosystems",
+      "source_class": "peer-reviewed field study",
+      "published": "2025",
+      "doi": "10.1002/aqc.70157"
+    },
+    {
+      "id": "persian-gulf-fish-checklist",
+      "name": "Annotated checklist of the fishes of the Persian Gulf: Diversity and conservation status",
+      "url": "https://ijichthyol.org/index.php/iji/article/view/6-S1-1",
+      "publisher": "Iranian Journal of Ichthyology",
+      "source_class": "peer-reviewed species checklist",
+      "published": "2018"
+    },
+    {
+      "id": "non-native-species-screening",
+      "name": "Identifying potentially invasive non-native marine and brackish water species for the Arabian Gulf and Sea of Oman",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154788/",
+      "publisher": "Global Change Biology",
+      "source_class": "peer-reviewed risk screening",
+      "published": "2020",
+      "doi": "10.1111/gcb.14964"
+    },
+    {
+      "id": "coral-oil-indicators",
+      "name": "Multiple benthic indicators are efficient for health assessment of coral reefs subjected to petroleum hydrocarbons contamination: A case study in the Persian Gulf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33482480/",
+      "publisher": "Journal of Hazardous Materials",
+      "source_class": "peer-reviewed field study",
+      "published": "2021"
+    },
+    {
+      "id": "1991-intertidal-monitoring",
+      "name": "Long-term (1991–1995) monitoring of the intertidal biota of Saudi Arabia after the 1991 Gulf War oil spill",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0025326X98000095",
+      "publisher": "Marine Pollution Bulletin",
+      "source_class": "peer-reviewed long-term field monitoring",
+      "published": "1998"
+    },
+    {
+      "id": "1991-benthic-recovery",
+      "name": "Macrobenthic community structure in the northern Saudi waters of the Gulf, 14 years after the 1991 oil spill",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22136761/",
+      "publisher": "Marine Pollution Bulletin",
+      "source_class": "peer-reviewed field study",
+      "published": "2011"
     }
   ]
 }

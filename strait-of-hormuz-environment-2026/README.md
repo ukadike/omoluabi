@@ -51,6 +51,29 @@ Open [the interactive case page](./index.html). Its map separates three overlays
 - Guardian report and correction: https://www.theguardian.com/world/2026/nov/22/briton-lewis-pugh-swims-strait-of-hormuz-environment-war
 - Greenpeace environmental threats map, snapshot 19 November: https://maps.greenpeace.org/maps/gpde/hormuz-strait-2026/?lang=en
 
+## Species images and people-impact evidence
+
+The live page now includes an accessible photo gallery for dugongs, two coastal dolphin species, hawksbill and green turtles, a Gulf reef fish, an osprey, and a satellite view of Gulf reef habitat. Each caption names the photo location, creator, and reuse terms; non-Gulf images are labeled as species references. The gallery does not treat a wildlife photograph as a record of presence at a spill site.
+
+A people-impact matrix distinguishes documented regional seafarer deaths and injuries from exposure pathways identified by UNEP and from impacts that remain unmeasured at the two August slick sites. Priority field data include air and water samples, shoreline and sediment chemistry, wildlife surveys, seafood testing, desalination intake monitoring, public health outcomes, and livelihood/closure records.
+
+### Image sources and reuse notes
+
+- Dugong, Vardhanjp, Andaman Islands, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Dugong_in_Ritchies_archipelago_Neil_Island_Andaman.jpg
+- Indo-Pacific humpback dolphin, Mike Prince, Kerala, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Indo-Pacific_Hump-backed_Dolphin_(5868854015).jpg
+- Indo-Pacific bottlenose dolphin, Mike Prince, Kerala, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Indo-Pacific_Bottlenose_Dolphin_(5799715419).jpg
+- Hawksbill turtle, NOAA, U.S. public domain: https://commons.wikimedia.org/wiki/File:Hawksbill_sea_turtle_-_NOAA.jpg
+- Green turtle, Ralph Pace / NOAA Fisheries, San Diego Bay: https://www.fisheries.noaa.gov/west-coast/science-data/green-turtle-research-and-conservation-southern-california
+- Double-bar bream, Abdullah Raji, Abu Dhabi, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Acanthopagrus_bifasciatus_UAE_Arabian_gulf.png
+- Osprey, Charlie Lister / USFWS, U.S. public domain: https://www.fws.gov/media/osprey
+- Persian Gulf coral-reef satellite image, Landsat 7 / USGS; NASA Earth Observatory, public domain: https://commons.wikimedia.org/wiki/File:Coral_Reefs_in_the_Persian_Gulf.jpg
+
+### People and environmental-impact sources
+
+- IMO confirmed regional incident list: https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx
+- IMO 11 November 2026 update (>130 attacks; at least 25 seafarers dead): https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-secretary-general-calls-for-enforcement-of-maritime-rules.aspx
+- UNEP statement on conflict-related environmental damage, air pollution, water/soil/crop contamination, marine spills, and desalination risks: https://www.unep.org/en/news-and-stories/statements/unep-statement-environmental-damage-arising-conflict-middle-east
+
 ## Expanded ecology and shipping evidence
 
 ### Habitats and animals

@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "case_id": "omoluabi-strait-hormuz-ocean-risk-2026",
+  "title": "The Sea Is Not a Shipping Lane",
+  "compiled_at": "2026-11-29",
+  "records": [
+    {
+      "id": "claim-swim-distance",
+      "kind": "witnessed_event_report",
+      "statement": "Lewis Pugh reported about 15 km of swimming in portions of the Strait of Hormuz over three days, with support craft. Public sources do not provide an exact GPS track; the reported swim was not the full length of the Strait.",
+      "time": "November 2026",
+      "place": "Musandam Peninsula and Cape of Hormuz, Oman",
+      "location_precision": "Named areas only; route withheld/unspecified",
+      "source_ids": [
+        "ap-2026-swim",
+        "guardian-2026-correction",
+        "unep-2026-pugh"
+      ],
+      "limitations": [
+        "Reported distance is not a route geometry.",
+        "Do not infer exact entry, exit, or waypoint coordinates."
+      ]
+    },
+    {
+      "id": "claim-imo-incidents",
+      "kind": "official_incident_count",
+      "statement": "IMO listed 145 confirmed incidents in the Persian Gulf, Strait of Hormuz, and Gulf of Oman as of 26 November 2026.",
+      "time": "Snapshot: 2026-11-26",
+      "place": "Persian Gulf, Strait of Hormuz, Gulf of Oman",
+      "location_precision": "Regional count; source rows vary from named strait to distance-bearing locations",
+      "source_ids": [
+        "imo-incidents"
+      ],
+      "limitations": [
+        "Not restricted to the Strait itself.",
+        "A source snapshot, not a live count.",
+        "Incident is not always equivalent to unique vessel or attack."
+      ]
+    },
+    {
+      "id": "claim-imo-attacks-nov",
+      "kind": "official_statement",
+      "statement": "IMO stated on 11 November that it had verified more than 130 attacks on internationally trading commercial vessels since 28 February 2026 and that at least 25 seafarers had died.",
+      "time": "Snapshot: 2026-11-11; period begins 2026-02-28",
+      "place": "Strait of Hormuz region",
+      "location_precision": "Regional statement; no event coordinates in this claim",
+      "source_ids": [
+        "imo-11-nov"
+      ],
+      "limitations": [
+        "Use the date and wording of the statement.",
+        "Do not directly equate with later incident-list total."
+      ]
+    },
+    {
+      "id": "claim-imo-evacuation-risk",
+      "kind": "official_operational_guidance",
+      "statement": "During IMO's Strait evacuation-plan guidance, the organization said the existing Traffic Separation Scheme should not be used due to reported mines and identified mines, navigational constraints, and high traffic density as key risks.",
+      "time": "Guidance page consulted 2026-11-29",
+      "place": "Strait of Hormuz",
+      "location_precision": "Waterway-level guidance",
+      "source_ids": [
+        "imo-evac-faq"
+      ],
+      "limitations": [
+        "Operational situation is time-sensitive.",
+        "This case is not navigational advice."
+      ]
+    },
+    {
+      "id": "claim-unuweih-hallaniyat",
+      "kind": "remote_sensing_result",
+      "statement": "UNU-INWEH analyzed satellite imagery acquired 7 August 2026 and mapped an approximately 300 km2 oil slick near Oman's Hallaniyat Islands.",
+      "time": "Imagery: 2026-08-07; research release: 2026-08-14",
+      "place": "Hallaniyat Islands, Oman",
+      "location_precision": "Named study site; published area, no georeferenced slick geometry embedded here",
+      "source_ids": [
+        "unu-inweh-2026"
+      ],
+      "limitations": [
+        "Surface area is not volume, thickness, or concentration.",
+        "Do not infer a link to the Qeshm/Hengam event or November swim."
+      ]
+    },
+    {
+      "id": "claim-unuweih-qeshm",
+      "kind": "remote_sensing_result",
+      "statement": "UNU-INWEH analyzed satellite imagery acquired 10 August 2026 and mapped approximately 100 km2 of oil-contaminated water near Qeshm and Hengam. Minoan Pioneer was described as a likely source of at least part of the pollution.",
+      "time": "Imagery: 2026-08-10; research release: 2026-08-14",
+      "place": "Qeshm and Hengam islands, Iran",
+      "location_precision": "Named study site; published area, no georeferenced slick geometry embedded here",
+      "source_ids": [
+        "unu-inweh-2026",
+        "imo-incidents"
+      ],
+      "limitations": [
+        "Likely source is qualified attribution, not proof for the whole slick.",
+        "No chemical concentration, toxicity, or health outcome is established by area alone."
+      ]
+    },
+    {
+      "id": "claim-gulf-vulnerability",
+      "kind": "institutional_scientific_context",
+      "statement": "UNEP describes the Persian Gulf as shallow and semi-enclosed, with high temperature, high evaporation, and extreme salinity; exchange with the open ocean occurs through the Strait of Hormuz. UNEP says hydrocarbons may persist for years and pollution may spread across borders through currents and tidal circulation.",
+      "time": "Published 2026",
+      "place": "Persian Gulf and Strait of Hormuz",
+      "location_precision": "Regional environmental context",
+      "source_ids": [
+        "unep-2026-pugh"
+      ],
+      "limitations": [
+        "General vulnerability context; does not measure a specific event's concentration or impact."
+      ]
+    },
+    {
+      "id": "claim-imo-environment-risk",
+      "kind": "official_environmental_assessment",
+      "statement": "IMO's May 2026 committee warned attacks could cause large-scale marine pollution involving oil, hazardous and noxious substances, and hazardous residues from missiles, drones, fires, and explosions.",
+      "time": "2026-04-27 to 2026-05-01 meeting",
+      "place": "Persian Gulf and adjacent waters",
+      "location_precision": "Regional risk assessment",
+      "source_ids": [
+        "imo-mepc-may"
+      ],
+      "limitations": [
+        "Potential risk identified; not proof each substance was detected in a particular sample."
+      ]
+    },
+    {
+      "id": "claim-greenpeace-counts",
+      "kind": "independent_compilation",
+      "statement": "Greenpeace's map snapshot dated 19 November reports 161 attacked vessels and 646 analyzed oil slicks, drawing on manual research, reporting, casualty information, AIS, and satellite images.",
+      "time": "Snapshot: 2026-11-19",
+      "place": "Persian Gulf and Strait region",
+      "location_precision": "Map layers with event-specific precision; source methods differ",
+      "source_ids": [
+        "greenpeace-map"
+      ],
+      "limitations": [
+        "Do not compare as an identical event unit or coverage to IMO's count.",
+        "Dynamic slicks and changing AIS positions."
+      ]
+    },
+    {
+      "id": "map-swim-area",
+      "kind": "derived_visualization",
+      "statement": "Map shows approximate named swim-area anchors and a broad contextual envelope; it does not render a route.",
+      "time": "November 2026",
+      "place": "Musandam and Cape of Hormuz",
+      "location_precision": "Approximate anchors",
+      "source_ids": [
+        "ap-2026-swim",
+        "guardian-2026-correction"
+      ],
+      "limitations": [
+        "Coordinates are map anchors for orientation only.",
+        "No path line or total-length reconstruction."
+      ]
+    },
+    {
+      "id": "map-slick-area",
+      "kind": "derived_visualization",
+      "statement": "Equal-area circles encode reported slick areas at approximate study-site anchors; circle shapes do not reproduce observed slick outlines.",
+      "time": "August 2026",
+      "place": "Hallaniyat; Qeshm/Hengam",
+      "location_precision": "Approximate site anchors; not polygon geometry",
+      "source_ids": [
+        "unu-inweh-2026"
+      ],
+      "limitations": [
+        "Area symbols only; not plume boundaries, hazard zones, or measured spread."
+      ]
+    },
+    {
+      "id": "data-gap-sampling",
+      "kind": "missing_evidence",
+      "statement": "This case does not establish contaminant concentrations, wildlife mortality, seafood contamination, human dose, or attributable health outcomes because those measurements were not located in the sources used.",
+      "time": "Review snapshot: 2026-11-29",
+      "place": "Case region",
+      "location_precision": "Missing",
+      "source_ids": [],
+      "limitations": [
+        "Absence in this case's source set is not proof that no monitoring exists."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "imo-incidents",
+      "name": "IMO confirmed incidents list",
+      "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+      "publisher": "International Maritime Organization",
+      "source_class": "official incident register",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "imo-11-nov",
+      "name": "IMO Secretary-General calls on States to enforce maritime rules",
+      "url": "https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-secretary-general-calls-for-enforcement-of-maritime-rules.aspx",
+      "publisher": "International Maritime Organization",
+      "source_class": "official statement",
+      "published": "2026-11-11"
+    },
+    {
+      "id": "imo-evac-faq",
+      "name": "Operational FAQs – IMO Strait of Hormuz Evacuation Plan",
+      "url": "https://www.imo.org/en/mediacentre/hottopics/pages/faqs-strait-of-hormuz-evacuation-plan.aspx",
+      "publisher": "International Maritime Organization",
+      "source_class": "official operational guidance",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "imo-mepc-may",
+      "name": "IMO progresses work on ship emissions, pollution and ocean protection",
+      "url": "https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-progresses-work-on-ship-emissions-pollution-and-ocean-protection.aspx",
+      "publisher": "International Maritime Organization",
+      "source_class": "official environmental committee summary",
+      "published": "2026-05-01"
+    },
+    {
+      "id": "unu-inweh-2026",
+      "name": "Satellite Observations Reveal Extent of Major Oil Slicks Near Iran and Oman",
+      "url": "https://unu.edu/inweh/news/satellite-observations-reveal-extent-major-oil-slicks-near-iran-and-oman",
+      "publisher": "United Nations University Institute for Water, Environment and Health",
+      "source_class": "research release describing satellite analysis",
+      "published": "2026-08-14"
+    },
+    {
+      "id": "unep-2026-pugh",
+      "name": "Lewis Pugh, UN Patron of the Oceans, swims through the Strait of Hormuz",
+      "url": "https://www.unep.org/en/news-and-stories/story/lewis-pugh-un-patron-oceans-swims-through-strait-hormuz-highlight",
+      "publisher": "UN Environment Programme",
+      "source_class": "institutional ecosystem context and attributed interview",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "ap-2026-swim",
+      "name": "Endurance athlete swims in Strait of Hormuz to highlight Iran war's impact on wildlife",
+      "url": "https://apnews.com/article/e772be52a06d75699594a7396ec78f25",
+      "publisher": "Associated Press",
+      "source_class": "journalism; witness account",
+      "published": "2026-11-21"
+    },
+    {
+      "id": "guardian-2026-correction",
+      "name": "Briton swims in Strait of Hormuz to highlight environmental cost of war",
+      "url": "https://www.theguardian.com/world/2026/nov/22/briton-lewis-pugh-swims-strait-of-hormuz-environment-war",
+      "publisher": "The Guardian",
+      "source_class": "journalism; corrected route framing",
+      "published": "2026-11-22",
+      "note": "Article amended 23 November to clarify Pugh swam a 9.3-mile section, not the length of the Strait."
+    },
+    {
+      "id": "greenpeace-map",
+      "name": "Environmental threats and damages around the Strait of Hormuz",
+      "url": "https://maps.greenpeace.org/maps/gpde/hormuz-strait-2026/?lang=en",
+      "publisher": "Greenpeace",
+      "source_class": "independent compilation with AIS and satellite imagery",
+      "snapshot": "2026-11-19"
+    }
+  ]
+}

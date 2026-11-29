@@ -333,6 +333,59 @@
       "limitations": [
         "Eyewitness reporting is not a population estimate or proof of spill exposure."
       ]
+    },
+    {
+      "id": "human-impacts-seafarers-imo-2026-11-11",
+      "kind": "official_incident_summary",
+      "statement": "IMO reported more than 130 attacks on internationally trading commercial vessels and at least 25 seafarer deaths by 11 November 2026; its incident information spans the wider Gulf region.",
+      "time": "as of 2026-11-11",
+      "place": "Persian Gulf, Strait of Hormuz, and Gulf of Oman regional waters",
+      "location_precision": "Regional; not Strait-only",
+      "source_ids": [
+        "imo-2026-press",
+        "imo-incidents"
+      ],
+      "limitations": [
+        "Reported counts are date-specific and may be updated.",
+        "Regional incident totals should not be presented as a Strait-only total."
+      ]
+    },
+    {
+      "id": "people-environment-pathways-unep-2026",
+      "kind": "institutional_risk_statement",
+      "statement": "UNEP identifies health and environmental risks from oil-fire smoke, contamination of soil and water, marine spills affecting coastal communities, and threats to desalination-dependent communities in the wider conflict region.",
+      "time": "2026",
+      "place": "Middle East conflict region",
+      "location_precision": "Regional risk statement; not an exposure measurement at the August 2026 satellite slick sites",
+      "source_ids": [
+        "unep-2026-conflict-environment"
+      ],
+      "limitations": [
+        "Does not quantify individual exposure or health outcomes at a particular site.",
+        "Do not infer that the August 2026 slicks caused the described oil-fire or land-contamination effects."
+      ]
+    },
+    {
+      "id": "wildlife-gallery-photo-geography",
+      "kind": "image_provenance",
+      "statement": "The page's wildlife gallery uses several licensed species-reference images photographed outside the Gulf; it labels their capture locations and does not treat them as evidence of animal presence at the swim or spill sites. Gulf-specific fish and satellite reef imagery are identified separately.",
+      "time": "accessed 2026-11-29",
+      "place": "Multiple locations",
+      "location_precision": "Per-image caption",
+      "source_ids": [
+        "unep-2026-conflict-environment",
+        "img-dugong-vardhanjp",
+        "img-humpback-dolphin-mike-prince",
+        "img-bottlenose-dolphin-mike-prince",
+        "img-hawksbill-noaa",
+        "img-green-turtle-noaa",
+        "img-doublebar-bream",
+        "img-osprey-usfws",
+        "img-gulf-reef-nasa"
+      ],
+      "limitations": [
+        "Photo provenance is not evidence of local species presence or event impact."
+      ]
     }
   ],
   "sources": [
@@ -492,6 +545,78 @@
       "publisher": "Marine Pollution Bulletin",
       "source_class": "peer-reviewed field study",
       "published": "2011"
+    },
+    {
+      "id": "unep-2026-conflict-environment",
+      "name": "UNEP statement: environmental damage arising from conflict in the Middle East",
+      "url": "https://www.unep.org/en/news-and-stories/statements/unep-statement-environmental-damage-arising-conflict-middle-east",
+      "publisher": "UN Environment Programme",
+      "source_class": "regional conflict environmental-risk statement",
+      "published": "2026"
+    },
+    {
+      "id": "img-dugong-vardhanjp",
+      "name": "Dugong in Ritchies archipelago, Neil Island, Andaman",
+      "url": "https://commons.wikimedia.org/wiki/File:Dugong_in_Ritchies_archipelago_Neil_Island_Andaman.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_class": "photograph; species reference outside Gulf; CC BY-SA 4.0",
+      "author": "Vardhanjp"
+    },
+    {
+      "id": "img-humpback-dolphin-mike-prince",
+      "name": "Indo-Pacific humpback dolphin off Kerala",
+      "url": "https://commons.wikimedia.org/wiki/File:Indo-Pacific_Hump-backed_Dolphin_(5868854015).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_class": "photograph; species reference outside Gulf; CC BY 2.0",
+      "author": "Mike Prince"
+    },
+    {
+      "id": "img-bottlenose-dolphin-mike-prince",
+      "name": "Indo-Pacific bottlenose dolphin off Kerala",
+      "url": "https://commons.wikimedia.org/wiki/File:Indo-Pacific_Bottlenose_Dolphin_(5799715419).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_class": "photograph; species reference outside Gulf; CC BY 2.0",
+      "author": "Mike Prince"
+    },
+    {
+      "id": "img-hawksbill-noaa",
+      "name": "Hawksbill sea turtle",
+      "url": "https://commons.wikimedia.org/wiki/File:Hawksbill_sea_turtle_-_NOAA.jpg",
+      "publisher": "NOAA via Wikimedia Commons",
+      "source_class": "photograph; species reference; U.S. public domain",
+      "author": "NOAA"
+    },
+    {
+      "id": "img-green-turtle-noaa",
+      "name": "Green turtle research and conservation in Southern California",
+      "url": "https://www.fisheries.noaa.gov/west-coast/science-data/green-turtle-research-and-conservation-southern-california",
+      "publisher": "NOAA Fisheries",
+      "source_class": "official species photograph; species reference outside Gulf",
+      "author": "Ralph Pace"
+    },
+    {
+      "id": "img-doublebar-bream",
+      "name": "Double-bar bream on Abu Dhabi reef",
+      "url": "https://commons.wikimedia.org/wiki/File:Acanthopagrus_bifasciatus_UAE_Arabian_gulf.png",
+      "publisher": "Wikimedia Commons",
+      "source_class": "photograph; Arabian Gulf; CC BY-SA 4.0",
+      "author": "Abdullah Raji"
+    },
+    {
+      "id": "img-osprey-usfws",
+      "name": "Osprey at Eastern Neck National Wildlife Refuge",
+      "url": "https://www.fws.gov/media/osprey",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "source_class": "official photograph; species reference outside Gulf; U.S. public domain",
+      "author": "Charlie Lister"
+    },
+    {
+      "id": "img-gulf-reef-nasa",
+      "name": "Coral Reefs in the Persian Gulf",
+      "url": "https://commons.wikimedia.org/wiki/File:Coral_Reefs_in_the_Persian_Gulf.jpg",
+      "publisher": "NASA Earth Observatory / Landsat 7 / USGS",
+      "source_class": "satellite image; UAE Gulf reef context; public domain",
+      "published": "2002"
     }
   ]
 }

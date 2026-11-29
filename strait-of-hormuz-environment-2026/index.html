@@ -125,15 +125,15 @@ footer{border-top:1px solid var(--line);padding:1.2rem 0;color:var(--muted);font
 <div class="map-controls" role="group" aria-label="Map evidence layers">
 <label><input type="checkbox" id="layer-swim" checked> Reported swim area</label>
 <label><input type="checkbox" id="layer-incidents" checked> Incident references</label>
-<label><input type="checkbox" id="layer-spills" checked> Satellite spill study sites</label>
+<label><input type="checkbox" id="layer-spills" checked> Satellite spill study sites</label>\n<label><input type="checkbox" id="layer-ecology" checked> Ecological places</label>
 </div>
-<div id="map" role="application" aria-label="Interactive map of the Persian Gulf, Strait of Hormuz, Gulf of Oman, Musandam, Qeshm, Hengam, and Hallaniyat"></div>
+<div id="map" role="application" aria-label="Interactive map of the Persian Gulf, Strait of Hormuz, Gulf of Oman, Musandam, Qeshm, Hengam, Hallaniyat, and ecological reference sites"></div>
 <div class="map-key" aria-label="Map legend">
 <span><i class="swatch" style="background:#315d72"></i>Named swim anchor</span>
 <span><i class="swatch" style="background:#b15b36"></i>Satellite study site</span>
-<span><i class="swatch" style="background:#a47b2b"></i>Incident location described relative to Khasab</span>
+<span><i class="swatch" style="background:#a47b2b"></i>Incident location described relative to Khasab</span>\n<span><i class="swatch" style="background:#527f81"></i>Ecological place reference</span>
 </div>
-<p class="map-description" id="map-status" aria-live="polite">Map layers shown: reported swim area, incident references, and satellite spill study sites.</p>
+<p class="map-description" id="map-status" aria-live="polite">Map layers shown: reported swim area, incident references, satellite spill study sites, and ecological places.</p>
 </div>
 <p class="small">Basemap © OpenStreetMap contributors. Geographic markers are approximate reading aids. The spill circles encode the reported areas as equal-area circles centered on approximate study sites; they do not reproduce satellite slick outlines. The IMO points are grouped at Khasab because the source gives distances and directions from the town rather than coordinates for each incident. The swim anchors are not a route.</p>
 <div class="table-scroll">
@@ -345,7 +345,7 @@ footer{border-top:1px solid var(--line);padding:1.2rem 0;color:var(--muted);font
 
   const swim = L.layerGroup();
   const incidents = L.layerGroup();
-  const spills = L.layerGroup();
+  const spills = L.layerGroup();\n  const ecology = L.layerGroup();
 
   const musandam = [26.22,56.32];
   const cape = [26.57,56.61];
@@ -368,11 +368,24 @@ footer{border-top:1px solid var(--line);padding:1.2rem 0;color:var(--muted);font
     .bindPopup('<strong>Hallaniyat Islands study area · approximate anchor</strong><br>UNU-INWEH mapped ≈300 km² of slick in imagery acquired 7 August 2026. A separate event from Qeshm/Hengam. Circle is an equal-area encoding only; the observed outline and centroid are not reproduced.')
     .addTo(spills);
 
-  const layers = {swim,incidents,spills};
+  L.circleMarker([26.25,56.32],{radius:8,color:'#315d72',weight:2,fillColor:'#527f81',fillOpacity:.9})
+    .bindPopup('<strong>Musandam inlets · dolphin habitat context</strong><br>Regional sources describe Indo-Pacific humpback and bottlenose dolphins in shallow inlets. This is a named-region reference, not an animal sighting or habitat boundary.')
+    .addTo(ecology);
+  L.circleMarker([26.65,55.90],{radius:8,color:'#315d72',weight:2,fillColor:'#527f81',fillOpacity:.9})
+    .bindPopup('<strong>Qeshm / Hengam · mangrove and turtle context</strong><br>Regional sources identify the Hara mangrove ecosystem and hawksbill turtle nesting records around Qeshm-area islands. Approximate reference point only.')
+    .addTo(ecology);
+  L.circleMarker([27.02,56.43],{radius:8,color:'#315d72',weight:2,fillColor:'#527f81',fillOpacity:.9})
+    .bindPopup('<strong>Larak / Hormuz islands · reef and turtle context</strong><br>Regional records include coral communities and hawksbill nesting islands. This marker does not map nesting beaches or reef extent.')
+    .addTo(ecology);
+  L.circleMarker([25.66,50.67],{radius:8,color:'#315d72',weight:2,fillColor:'#527f81',fillOpacity:.9})
+    .bindPopup('<strong>Hawar Island, Bahrain · dugong and seagrass comparison site</strong><br>Field research mapped year-round dugong aggregations over extensive seagrass meadows. This is a Gulf-wide comparison site, not a Strait location.')
+    .addTo(ecology);
+
+  const layers = {swim,incidents,spills,ecology};
   const checks = [
     ['layer-swim',swim,'reported swim area'],
     ['layer-incidents',incidents,'incident references'],
-    ['layer-spills',spills,'satellite spill study sites']
+    ['layer-spills',spills,'satellite spill study sites'],\n    ['layer-ecology',ecology,'ecological places']
   ];
   checks.forEach(([id,layer]) => {
     const box = document.getElementById(id);

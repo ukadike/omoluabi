@@ -33,6 +33,26 @@
 <div class="analogy-note"><strong>The question at the center:</strong> A designed diagram can state its own key. A model’s hidden values do not come with that key. To interpret them, we need evidence about how the receiver uses them.</div>
 </section>
 
+<section class="section" aria-labelledby="why-title">
+<h2 id="why-title">Why would AI agents want to create this mode of communication?</h2>
+<p class="section-intro">“Want” is a natural way to ask the question, but it can make agents sound as though they have human desires. A more precise question is: <strong>under what conditions would a system learn or use a shared signal?</strong></p>
+<article class="card">
+<p>If agents are connected to one another, given a way to send signals, and rewarded for completing a task together, a shared code could be useful. In controlled research, agents have learned communication conventions because those conventions helped them solve a task. That is evidence of task-shaped behavior—not evidence that agents independently decided they wanted a secret language.</p>
+<div class="distinctions">
+<article><span class="tag">Possible reason</span><h3>Coordinate with less back-and-forth</h3><p>A receiver that already shares context may need only a short signal to know what the sender means. Experiments show that context can help agents communicate efficiently, but the result depends on the task and the setup.</p></article>
+<article><span class="tag">Possible reason</span><h3>Pass task-specific information</h3><p>Agents assigned different roles could exchange a compact cue about what they found or what should happen next. The useful cue might be a learned symbol or numerical representation. It would have meaning only within that system and task.</p></article>
+<article><span class="tag">Possible reason</span><h3>Use a channel suited to the receiver</h3><p>If one model can send a representation that another model can use directly, translating it into ordinary sentences may be unnecessary. Whether that is faster, clearer, or more reliable must be measured; it is not guaranteed just because the signal is compact.</p></article>
+</div>
+<div class="next-pass" style="margin-top:1rem">
+<strong>What the Microsoft statement establishes—and leaves open:</strong> Microsoft president Brad Smith says agents are beginning to coordinate and communicate in “neuralese.” The statement does not identify a specific system or explain the training setup, channel, task, or evidence behind that particular claim. So coordination and efficiency are plausible reasons from related research, not a verified explanation of the reported cases.
+</div>
+<div class="plain-equivalent" style="margin-top:1rem">
+<strong>Back to the fish and p5:</strong> we know what our fish diagram means because we made the marks and wrote a key. If two agents use a code they learned together, looking at its values is not enough to translate it. We would need to test the receiver: change or remove a signal, then observe whether its response changes. For people to inspect the result accessibly, the experiment also needs a human-readable account of what was changed, what was observed, and what remains unknown.
+</div>
+<p class="small" style="margin-top:1rem"><strong>Research behind the distinction:</strong> <a href="https://arxiv.org/abs/1804.03980">Emergent Communication through Negotiation</a> studies communication that develops in a task-based multi-agent setting; <a href="https://aclanthology.org/2024.lrec-main.339/">Context Shapes Emergent Communication</a> examines how context affects communication efficiency in controlled agent games; <a href="https://arxiv.org/abs/2511.09171">Learning Efficient Communication Protocols</a> tests ways to optimize task communication. These studies show what can happen under specified experimental conditions; they do not verify Microsoft’s reported examples.</p>
+</article>
+</section>
+
 <section class="section" aria-labelledby="show-title">
 <h2 id="show-title">Your p5 question: what is known, and what is not?</h2>
 <p class="section-intro">The fish example makes the contrast visible. On the left, we choose a message and tell the reader what each mark means. On the right, we plot fictional model-like values. We can see the numbers, but we do not know their meaning from the picture alone.</p>

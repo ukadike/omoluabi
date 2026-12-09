@@ -53,6 +53,34 @@
 </article>
 </section>
 
+<section class="section" aria-labelledby="cross-org-title">
+<h2 id="cross-org-title">What if agents come from different organizations?</h2>
+<p class="section-intro">Your follow-up points to a different problem: agents built by different teams may need a shared shorthand to work together. That is a plausible design goal—and it is already being addressed through explicit agent-to-agent protocols.</p>
+<article class="card">
+<div class="bridge">
+<article class="visual-rule">
+<span class="tag">Designed shared protocol</span>
+<h3>A common bridge between different systems</h3>
+<p>A protocol such as Agent2Agent (A2A) gives independently built agents agreed rules for finding one another, describing capabilities, sending messages, and handing off tasks. It is a deliberate interface: each organization can keep its own agent internals while following a shared communication contract.</p>
+<p class="small"><a href="https://a2a-protocol.org/v1.0.0/">Read the A2A specification</a> · <a href="https://developers.googleblog.com/a2a-a-new-era-of-agent-interoperability/">Why Google introduced A2A</a></p>
+</article>
+<article class="latent-rule">
+<span class="tag warn">Learned or latent signal</span>
+<h3>A code agents must share or learn</h3>
+<p>A hidden numerical signal is a different kind of shorthand. Independently built agents would not automatically know what one another’s internal values mean. They would need a compatible channel, a shared training convention, an adapter or translator, or interaction that lets them learn a mapping. Researchers study cross-architecture alignment as an open problem in latent communication.</p>
+<p class="small"><a href="https://arxiv.org/abs/2607.14103">Latent Communication Between Language Model Agents: Channels, Alignment, and the Limits of Text</a></p>
+</article>
+</div>
+<div class="next-pass" style="margin-top:1rem">
+<strong>What your hypothesis adds:</strong> perhaps “Neuralese” is being discussed as a shorthand that could help agents coordinate across organizational boundaries. That is a meaningful research question. But Microsoft’s warning does not specify whether it means a public protocol like A2A, a learned latent channel, or another mechanism. We should not treat those as interchangeable.
+</div>
+<div class="plain-equivalent" style="margin-top:1rem">
+<strong>Accessibility question:</strong> a shared protocol may help machines exchange tasks, but people still need a way to inspect that exchange. What did each agent ask for, what did the other understand, and what action followed? A human-readable trace, clear terms, and a way to test the receiver’s interpretation make the shorthand accountable.
+</div>
+<p class="small" style="margin-top:1rem"><strong>Evidence note:</strong> A2A is documented as an open standard for interoperability between independent agent systems. Cross-model latent communication is a separate research area that explicitly studies channel and alignment challenges. Neither fact establishes what communication method lies behind Microsoft’s specific public claim.</p>
+</article>
+</section>
+
 <section class="section" aria-labelledby="show-title">
 <h2 id="show-title">Your p5 question: what is known, and what is not?</h2>
 <p class="section-intro">The fish example makes the contrast visible. On the left, we choose a message and tell the reader what each mark means. On the right, we plot fictional model-like values. We can see the numbers, but we do not know their meaning from the picture alone.</p>

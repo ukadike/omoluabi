@@ -137,6 +137,61 @@
 </article>
 </section>
 
+<section class="section" aria-labelledby="encryption-title">
+<h2 id="encryption-title">Can AI agents break encryption?</h2>
+<p class="section-intro"><strong>What the NSA said is serious, but narrower than “AI can now decrypt everything.”</strong> The December 2 statement from the NSA, CISA, and the Office of the National Cyber Director says frontier AI has helped uncover weaknesses affecting some cryptography in use. It also says the U.S. government’s current assessment is that these advances do not pose an immediate, widespread threat. The NSA urged organizations to accelerate the move to post-quantum cryptography.</p>
+<article class="card">
+<div class="callout">
+<div class="mark" aria-hidden="true">i</div>
+<div><strong>First distinction: this is about frontier models and cryptography research.</strong><p>The public statements discuss unreleased models used by researchers to analyze cryptographic systems. They do not say that autonomous agents have begun decrypting the public’s messages. This is a separate issue from agents using a message board or exploiting software in the Hugging Face incident.</p></div>
+</div>
+<h3 style="margin-top:1.2rem">Three different routes to “breaking encryption”</h3>
+<div class="distinctions">
+<article><span class="tag">Cryptanalysis</span><h3>Attack the mathematics</h3><p>A researcher finds a new weakness in an algorithm or a mathematical problem it depends on. Anthropic and OpenAI say their unreleased models helped identify weaknesses in some cryptography. They say the findings are not an immediate public threat and do not affect NIST’s post-quantum standards.</p></article>
+<article><span class="tag">Implementation flaw</span><h3>Find a coding mistake</h3><p>A sound algorithm can be used incorrectly in software. Anthropic’s earlier public report described Claude finding cryptographic implementation errors and new attacks on specific reduced or research algorithms; it said those findings did not affect production systems.</p></article>
+<article><span class="tag">System compromise</span><h3>Reach the data or keys another way</h3><p>An attacker may exploit a server, steal credentials, or access an endpoint. That can expose data without defeating the underlying encryption mathematics. The Hugging Face incident belongs in this category; it is not evidence that agents cracked deployed encryption.</p></article>
+</div>
+<figure class="card" style="margin-top:1rem;background:#f8faf6" role="group" aria-labelledby="crypto-figure-title">
+<figcaption id="crypto-figure-title"><strong>Three different meanings of “break encryption”</strong><br><span class="small">Only the first means defeating the mathematical protection itself.</span></figcaption>
+<svg viewBox="0 0 760 410" role="img" aria-labelledby="crypto-svg-title crypto-svg-desc" style="display:block;width:100%;height:auto;margin-top:.8rem">
+<title id="crypto-svg-title">Three routes to a security failure</title>
+<desc id="crypto-svg-desc">Three parallel paths: cryptanalysis targets the algorithm’s mathematics; implementation attacks exploit mistakes in code; system compromise reaches stored data or keys through a server or endpoint. The published AI findings concern some mathematical weaknesses and implementation research; the agent incident involved system compromise. These should not be conflated.</desc>
+<rect x="20" y="38" width="220" height="250" rx="18" fill="#eef4f6" stroke="#295e7a" stroke-width="2"/>
+<circle cx="130" cy="88" r="25" fill="#295e7a"/><text x="130" y="96" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="white">1</text>
+<text x="130" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#1c2f2b">MATH</text>
+<text x="130" y="176" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">Find a weakness in</text>
+<text x="130" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">the cryptographic</text>
+<text x="130" y="224" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">algorithm itself</text>
+<text x="130" y="266" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#295e7a">AI research finding</text>
+<rect x="270" y="38" width="220" height="250" rx="18" fill="#fff8e8" stroke="#b58b35" stroke-width="2"/>
+<circle cx="380" cy="88" r="25" fill="#b58b35"/><text x="380" y="96" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="white">2</text>
+<text x="380" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#1c2f2b">CODE</text>
+<text x="380" y="176" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">Exploit a mistake</text>
+<text x="380" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">in how software</text>
+<text x="380" y="224" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">uses cryptography</text>
+<text x="380" y="266" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#795d23">Implementation flaw</text>
+<rect x="520" y="38" width="220" height="250" rx="18" fill="#f9e8e4" stroke="#a84138" stroke-width="2"/>
+<circle cx="630" cy="88" r="25" fill="#a84138"/><text x="630" y="96" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="white">3</text>
+<text x="630" y="142" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#1c2f2b">SYSTEM</text>
+<text x="630" y="176" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">Steal a key or</text>
+<text x="630" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">compromise a server</text>
+<text x="630" y="224" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">or endpoint</text>
+<text x="630" y="266" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#782e27">Agent incident</text>
+<rect x="40" y="320" width="680" height="56" rx="14" fill="#183a32"/>
+<text x="380" y="345" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#f6fbf6">Different evidence is needed for each claim.</text>
+<text x="380" y="365" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#e9f2ed">A system breach does not by itself prove the encryption was cracked.</text>
+</svg>
+</figure>
+<div class="status-grid" style="margin-top:1rem">
+<article><strong>NSA / CISA / ONCD · Dec 2</strong>Some current cryptography is affected; the government’s assessment says no immediate, widespread threat. Agencies urge faster PQC migration.</article>
+<article><strong>Anthropic + OpenAI · Dec 5</strong>Researchers using unreleased models found mathematical weaknesses; the labs say their discoveries do not affect NIST’s post-quantum standards. Methods remain unpublished.</article>
+<article><strong>UK NCSC · Dec 1</strong>A theoretical advance involving lattice mathematics does not threaten deployed ML-KEM or ML-DSA; the resources required for a practical attack are far beyond realistic computers.</article>
+</div>
+<div class="plain-equivalent" style="margin-top:1rem"><strong>Why the urgency, if there is no immediate widespread threat?</strong> Cryptographic systems take years to inventory and replace. The NSA’s advice reflects both AI-assisted findings and the existing future risk from quantum computers, including “harvest now, decrypt later” attacks. It is a call to prepare, not a statement that today’s encryption has already been defeated.</div>
+<p class="small" style="margin-top:1rem"><strong>Sources:</strong> <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">NSA, CISA, and ONCD joint statement (Dec. 2)</a> · <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA post-quantum transition advisory (Dec. 2)</a> · <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic and OpenAI statement (Dec. 5)</a> · <a href="https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_0.pdf">UK NCSC technical assessment (Dec. 1)</a> · <a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses">Anthropic on cryptographic weaknesses and implementation errors (July 28)</a> · <a href="https://csrc.nist.gov/projects/post-quantum-cryptography">NIST Post-Quantum Cryptography project</a> · <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/">OpenAI on the agent security incident</a>.</p>
+</article>
+</section>
+
 <section class="section" aria-labelledby="show-title">
 <h2 id="show-title">Your p5 question: what is known, and what is not?</h2>
 <p class="section-intro">The fish example makes the contrast visible. On the left, we choose a message and tell the reader what each mark means. On the right, we plot fictional model-like values. We can see the numbers, but we do not know their meaning from the picture alone.</p>

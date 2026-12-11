@@ -192,6 +192,69 @@
 </article>
 </section>
 
+<section class="section" aria-labelledby="two-systems-title">
+<h2 id="two-systems-title">Two systems, two diagrams</h2>
+<p class="section-intro">The diagrams below answer two different questions. Neuralese concerns how AI systems can pass numerical signals. Quantum computing concerns a possible future way to attack some cryptography. The research reviewed here does not show quantum communication inside Neuralese.</p>
+<div class="bridge">
+<article class="card">
+<h3>1 · How an agent signal travels</h3>
+<figure role="group" aria-labelledby="neuralese-flow-title">
+<figcaption id="neuralese-flow-title" class="small">A classical AI-to-AI signal path</figcaption>
+<svg viewBox="0 0 760 240" role="img" aria-labelledby="neuralese-flow-svg-title neuralese-flow-svg-desc" style="display:block;width:100%;height:auto;margin-top:.7rem">
+<title id="neuralese-flow-svg-title">AI agent signal through ordinary software</title>
+<desc id="neuralese-flow-svg-desc">One AI agent produces numerical values. The values travel through a conventional software channel to a receiving AI agent. This diagram does not include quantum hardware or a quantum communication channel.</desc>
+<defs><marker id="neuralese-flow-arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#416b5b"/></marker></defs>
+<rect x="20" y="60" width="175" height="100" rx="18" fill="#eef4f6" stroke="#295e7a" stroke-width="2"/>
+<text x="108" y="102" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#1c2f2b">SENDING</text>
+<text x="108" y="129" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">AI agent</text>
+<path d="M199 110 L268 110" stroke="#416b5b" stroke-width="3" marker-end="url(#neuralese-flow-arrow)"/>
+<rect x="278" y="60" width="205" height="100" rx="18" fill="#e7eee8" stroke="#7b9788" stroke-width="2"/>
+<text x="380" y="99" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#1c2f2b">SIGNAL</text>
+<text x="380" y="127" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#344943">numerical values</text>
+<text x="380" y="148" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#536760">classical data</text>
+<path d="M487 110 L556 110" stroke="#416b5b" stroke-width="3" marker-end="url(#neuralese-flow-arrow)"/>
+<rect x="566" y="60" width="175" height="100" rx="18" fill="#eef4f6" stroke="#295e7a" stroke-width="2"/>
+<text x="654" y="102" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#1c2f2b">RECEIVING</text>
+<text x="654" y="129" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#344943">AI agent</text>
+<rect x="111" y="190" width="538" height="35" rx="12" fill="#183a32"/>
+<text x="380" y="213" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#f6fbf6">Ordinary software channel · no quantum step shown</text>
+</svg>
+</figure>
+<p class="small">This is a simplified picture of numerical or latent communication. The receiver’s interpretation still has to be established by testing what it does with the signal.</p>
+</article>
+<article class="card">
+<h3>2 · Where quantum enters encryption</h3>
+<figure role="group" aria-labelledby="quantum-flow-title">
+<figcaption id="quantum-flow-title" class="small">A separate cryptography risk and response path</figcaption>
+<svg viewBox="0 0 760 300" role="img" aria-labelledby="quantum-flow-svg-title quantum-flow-svg-desc" style="display:block;width:100%;height:auto;margin-top:.7rem">
+<title id="quantum-flow-svg-title">Potential quantum threat and cryptographic migration</title>
+<desc id="quantum-flow-svg-desc">A sufficiently capable future quantum computer could threaten some existing cryptographic systems. Organizations are migrating to post-quantum cryptography designed to resist attacks from quantum computers. This is separate from how agents exchange Neuralese signals.</desc>
+<defs><marker id="quantum-flow-arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#416b5b"/></marker></defs>
+<rect x="28" y="75" width="205" height="122" rx="18" fill="#fff8e8" stroke="#b58b35" stroke-width="2"/>
+<text x="130" y="111" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#503b12">FUTURE-CAPABLE</text>
+<text x="130" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#503b12">QUANTUM</text>
+<text x="130" y="166" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#604d26">computer</text>
+<path d="M237 136 L301 136" stroke="#416b5b" stroke-width="3" marker-end="url(#quantum-flow-arrow)"/>
+<rect x="311" y="75" width="205" height="122" rx="18" fill="#f9e8e4" stroke="#a84138" stroke-width="2"/>
+<text x="414" y="111" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#782e27">POSSIBLE THREAT</text>
+<text x="414" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#6e3a34">to some current</text>
+<text x="414" y="164" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#6e3a34">cryptographic systems</text>
+<path d="M520 136 L584 136" stroke="#416b5b" stroke-width="3" marker-end="url(#quantum-flow-arrow)"/>
+<rect x="594" y="75" width="145" height="122" rx="18" fill="#e7eee8" stroke="#7b9788" stroke-width="2"/>
+<text x="666" y="111" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#1c2f2b">POST-</text>
+<text x="666" y="136" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#1c2f2b">QUANTUM</text>
+<text x="666" y="164" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#344943">cryptography</text>
+<rect x="55" y="230" width="650" height="46" rx="14" fill="#183a32"/>
+<text x="380" y="259" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#f6fbf6">This is about protecting cryptography—not how agents talk to one another.</text>
+</svg>
+</figure>
+<p class="small">“Post-quantum” means designed to withstand attacks from quantum computers. It does not mean the communication itself uses quantum signals. Current AI-assisted cryptography findings and a future quantum-computer threat are related security concerns, but they are not the same event.</p>
+</article>
+</div>
+<div class="plain-equivalent"><strong>How to read the pair:</strong> the first diagram follows a message from one AI system to another; the second follows a possible threat to cryptography and a defensive response. They belong beside each other in this investigation because they raise related governance questions, but there is no evidence that quantum computing powers the Neuralese channel.</div>
+<p class="small" style="margin-top:1rem"><strong>Research references:</strong> <a href="https://aclanthology.org/P17-1022/">“Translating Neuralese” (ACL, 2017)</a> describes agents coordinating through a differentiable channel and unstructured real-valued vectors. The <a href="https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_0.pdf">UK NCSC assessment</a> discusses a theoretical quantum attack and post-quantum cryptography. The research does not connect the two channels.</p>
+</section>
+
 <section class="section" aria-labelledby="show-title">
 <h2 id="show-title">Your p5 question: what is known, and what is not?</h2>
 <p class="section-intro">The fish example makes the contrast visible. On the left, we choose a message and tell the reader what each mark means. On the right, we plot fictional model-like values. We can see the numbers, but we do not know their meaning from the picture alone.</p>

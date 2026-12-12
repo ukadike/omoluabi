@@ -19,7 +19,7 @@
 <section class="hero">
 <p class="eyebrow">A beginner-friendly workshop · No coding required</p>
 <h1>Can two agents learn a signal?</h1>
-<p class="lede">A fish-card game opens a larger question: how can two systems develop a useful shorthand, and what evidence would show that a receiver understood it?</p>
+<p class="lede">A fish-card game opens a bigger question: could a compact shorthand travel across different agents, perhaps becoming a shared or universal code? We use the game to learn how signals work—and to ask what evidence universality would require.</p>
 <div class="meta"><span class="pill">60 minutes</span><span class="pill">Beginner level</span><span class="pill">Pairs or small groups</span><span class="pill">Accessible by design</span></div>
 <p><button class="button" type="button" onclick="window.print()">Print this teaching guide</button></p>
 <figure class="card">
@@ -31,7 +31,7 @@
 <section class="section" aria-labelledby="start-title">
 <div class="notice">
 <h2 id="start-title">Important distinction before teaching</h2>
-<p><strong>There is no single standard “Neuralese” vocabulary for people to memorize.</strong> The word is used around research on machine-to-machine messages and learned communication. This workshop teaches a related idea through a human signal game. It is a classroom simulation, not an AI experiment and not a demonstration that deployed agents secretly communicate.</p>
+<p><strong>Could Neuralese become a shared shorthand across agents—even a universal code?</strong> That is the big question this class opens. The research examples we can teach from are designed or learned in particular tasks and systems; they do not establish one universal code. The fish game is a classroom simulation of local signal learning, not an AI experiment and not evidence that deployed agents secretly communicate.</p>
 </div>
 </section>
 
@@ -41,7 +41,7 @@
 <article class="card"><h3>1. Name the parts</h3><p>A sender sends a signal through a channel to a receiver, while both work on a task.</p></article>
 <article class="card"><h3>2. Separate codes</h3><p>A human-designed diagram can include a legend. A learned signal may only make sense to systems that learned it together.</p></article>
 <article class="card"><h3>3. Test meaning</h3><p>Look at what the receiver does. Change or remove a signal and check whether the response changes as predicted.</p></article>
-<article class="card"><h3>4. State the limits</h3><p>A successful classroom game shows a convention can work in that game. It does not establish what any AI system does.</p></article>
+<article class="card"><h3>4. Ask whether it travels</h3><p>Test whether a signal works for a new receiver or task. A local convention is not yet a shared or universal code.</p></article>
 </div>
 </section>
 
@@ -54,11 +54,12 @@
 <tbody>
 <tr><td class="time">0–5 min</td><td>Welcome and set the boundary</td><td>“Today we’ll try a signal game. This is a model of one communication problem, not a lesson in a universal AI language.”</td></tr>
 <tr><td class="time">5–12 min</td><td>Introduce sender, signal, receiver, task</td><td>Show the fish illustration. Ask what it helps us picture, and what it cannot prove.</td></tr>
-<tr><td class="time">12–27 min</td><td>Play the Fish Signal Lab</td><td>Pairs play 12–16 rounds with no speaking during a round. Reveal the target after each guess.</td></tr>
-<tr><td class="time">27–37 min</td><td>Compare notes and scores</td><td>“What do you think the signals came to mean? What did you observe that makes you think so?”</td></tr>
-<tr><td class="time">37–47 min</td><td>Change, remove, or swap a signal</td><td>“What did the receiver do when we changed the signal? Was that the response you expected?”</td></tr>
-<tr><td class="time">47–55 min</td><td>Connect to p5 and visual encoding</td><td>Have learners draw a message with a key, then cover the key. What remains visible? What becomes ambiguous?</td></tr>
-<tr><td class="time">55–60 min</td><td>Exit ticket</td><td>Ask learners to finish: “A signal seems meaningful in this game because…” and “This activity does not prove…”</td></tr>
+<tr><td class="time">12–25 min</td><td>Play the Fish Signal Lab</td><td>Pairs play 12–16 rounds with no speaking during a round. Reveal the target after each guess.</td></tr>
+<tr><td class="time">25–33 min</td><td>Compare notes and scores</td><td>“What do you think the signals came to mean? What did you observe that makes you think so?”</td></tr>
+<tr><td class="time">33–43 min</td><td>Change, remove, or swap a signal</td><td>“What did the receiver do when we changed the signal? Was that the response you expected?”</td></tr>
+<tr><td class="time">43–53 min</td><td>Try a transfer test with a new receiver</td><td>“Can a new pair use this code without training? What would help it travel?”</td></tr>
+<tr><td class="time">53–58 min</td><td>Connect to p5 and visual encoding</td><td>Have learners draw a message with a key, then cover the key. What remains visible? What becomes ambiguous?</td></tr>
+<tr><td class="time">58–60 min</td><td>Exit ticket</td><td>Ask learners to finish: “A signal seems meaningful in this game because…” and “A universal code would need to work across…”</td></tr>
 </tbody>
 </table>
 </div>
@@ -136,6 +137,14 @@
 <p>These checks make the class more than “guess what the symbol means.” They ask what evidence supports an interpretation. Even a changed response does not prove that a signal has one simple word-like definition; it shows the receiver’s behavior depends on that signal under the tested conditions.</p>
 </section>
 
+<section class="section" aria-labelledby="travel-title">
+<h2 id="travel-title">Could the shorthand travel?</h2>
+<p>A pair may learn a code that works only because those two people shared practice and feedback. To explore your larger question about a shared or universal Neuralese code, try a small transfer test:</p>
+<ol><li>After one pair learns its signals, invite a new receiver who did not take part in training.</li><li>Let the original sender use the same signals for a few fish targets. Record the new receiver’s choices before giving feedback.</li><li>Then let the new receiver learn through feedback. Record whether performance improves and whether the pair adopts the same signal patterns as the first pair.</li><li>Repeat with a different target set or task. Ask whether the code transferred immediately, had to be learned again, or needed an agreed key.</li></ol>
+<div class="callout"><strong>How to interpret it:</strong> immediate success suggests the signal was already legible to that receiver in this setup. Success only after practice suggests the receiver learned the convention. Neither result establishes a universal code. For AI systems, universality would require much broader testing across receivers, tasks, architectures, and contexts—and a precise definition of what “universal” means.</div>
+<p>One route is an explicit shared protocol with published rules; another is a learned signal that different agents can align on. Those are different designs. The question for class is: what would have to be shared, translated, or learned for the shorthand to travel?</p>
+</section>
+
 <section class="section" aria-labelledby="p5-title">
 <h2 id="p5-title">Bridge to p5: a diagram with a key</h2>
 <p>Invite learners to encode a tiny message in a drawing—for example, “the striped fish is near the coral.” Let them choose position, shape, size, or a repeated mark, then write a key that tells another person how to read it.</p>
@@ -173,7 +182,7 @@
 
 <section class="section" aria-labelledby="pitch-title">
 <h2 id="pitch-title">A short description for a class proposal</h2>
-<p class="pitch">“I’m developing an accessible, no-code workshop on Neuralese and emergent agent communication. Students play a sender–receiver signal game, then test how changing a signal changes the receiver’s choices. We connect the activity to p5 and visual encoding, and distinguish a human-designed diagram with a key from learned machine signals whose meaning must be investigated. No programming or prior AI knowledge is required.”</p>
+<p class="pitch">“I’m developing an accessible, no-code workshop on Neuralese as a possible shared shorthand across agents. Students play a sender–receiver signal game, test how changing a signal changes the receiver’s choices, and try passing a learned code to a new receiver. We connect the activity to p5 and visual encoding, then ask what it would take for machine signals to work across tasks and systems. A universal code is the research question—not an established result. No programming or prior AI knowledge is required.”</p>
 <p class="small muted">This describes a proposed introductory workshop. It does not claim that the classroom game reproduces an AI model’s internal communication channel.</p>
 </section>
 

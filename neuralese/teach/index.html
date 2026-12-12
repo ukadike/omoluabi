@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#183a32">
+<title>Can Two Agents Learn a Signal? | Omoluabi Teaching Lab</title>
+<meta name="description" content="A no-code, accessible beginner workshop on Neuralese, emergent communication, signal games, and testing what a receiver understands.">
+<style>
+:root{--ink:#1c2f2b;--muted:#536760;--paper:#f5f4ed;--panel:#fffefa;--green:#1c5949;--mint:#dcefe5;--blue:#295e7a;--gold:#e1ac45;--coral:#a84138;--line:#d6dfd9;--shadow:0 15px 44px #16352b12}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#145b49;text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid #c17d00;outline-offset:3px}.wrap{width:min(1000px,calc(100% - 36px));margin:auto}.skip{position:absolute;top:-100px;left:1rem;background:white;padding:.75rem;z-index:5}.skip:focus{top:1rem}.top{background:#183a32;color:#f6fbf6;padding:.75rem 0}.top .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.9rem}.top a{color:white}.brand{font-weight:800;letter-spacing:.06em}.hero{padding:3rem 0 1.7rem}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.75rem;font-weight:800;color:var(--green)}h1,h2,h3,p{margin-top:0}h1{font:500 clamp(2.6rem,7vw,4.8rem)/1 Georgia,serif;letter-spacing:-.04em;max-width:850px;margin:.7rem 0 1rem}h2{font:500 clamp(1.8rem,4vw,2.5rem)/1.1 Georgia,serif;letter-spacing:-.025em;margin-bottom:.6rem}h3{font-size:1.08rem;line-height:1.3;margin-bottom:.45rem}.lede{max-width:760px;font-size:1.18rem;color:#344943}.meta{display:flex;gap:.55rem;flex-wrap:wrap;margin:1rem 0}.pill{border:1px solid var(--line);background:white;border-radius:99px;padding:.28rem .7rem;font-size:.9rem}.section{padding:1rem 0 2rem}.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(1rem,3vw,1.55rem);box-shadow:var(--shadow);margin:1rem 0}.notice{border-left:5px solid var(--gold);background:#fff8e8;padding:1rem 1.2rem;border-radius:0 14px 14px 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:white}caption{text-align:left;font-weight:750;padding:.7rem 0}th,td{border:1px solid var(--line);padding:.65rem;text-align:left;vertical-align:top}th{background:#edf3ef}.steps li{margin:.55rem 0}.time{font-weight:800;color:var(--green);white-space:nowrap}.fish{font-size:1.6rem}.signal{font:700 1.7rem/1 Georgia,serif;color:#145b49}.callout{background:#eef4f6;border-left:4px solid var(--blue);padding:1rem;border-radius:0 12px 12px 0}.pitch{font:1.12rem/1.6 Georgia,serif;background:#183a32;color:white;padding:1.3rem;border-radius:16px}.pitch strong{color:#ffe3a1}.small{font-size:.92rem}.button{background:#145b49;color:white;border:0;border-radius:10px;padding:.7rem 1rem;font:inherit;font-weight:750;cursor:pointer}.hero-image{width:100%;height:auto;display:block;border-radius:16px}.sources li{margin:.7rem 0}footer{border-top:1px solid var(--line);padding:1.5rem 0 3rem;color:var(--muted)}@media print{body{background:white;font-size:11pt}.top,.button,.skip{display:none}.wrap{width:100%}.card{box-shadow:none;break-inside:avoid}.section{padding:.3rem 0 1rem}a{color:inherit;text-decoration:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the workshop</a>
+<header class="top"><div class="wrap"><span class="brand">OMOLUABI · TEACHING LAB</span><a href="../">Back to the Neuralese investigation</a></div></header>
+<main id="main" class="wrap">
+<section class="hero">
+<p class="eyebrow">A beginner-friendly workshop · No coding required</p>
+<h1>Can two agents learn a signal?</h1>
+<p class="lede">A fish-card game opens a larger question: how can two systems develop a useful shorthand, and what evidence would show that a receiver understood it?</p>
+<div class="meta"><span class="pill">60 minutes</span><span class="pill">Beginner level</span><span class="pill">Pairs or small groups</span><span class="pill">Accessible by design</span></div>
+<p><button class="button" type="button" onclick="window.print()">Print this teaching guide</button></p>
+<figure class="card">
+<img class="hero-image" src="../fish-signals-quantum-security.webp" alt="Two-part illustration: underwater, one fish sends a patterned luminous signal to another while a Black woman diver observes; in a separate panel, a quantum computer appears above an older cracked lock and a newer lock protected by a shield.">
+<figcaption class="small muted">The fish are an analogy for a sender, a signal, and a receiver. AI agents exchange data through software, not water. The quantum scene is a separate cryptography topic.</figcaption>
+</figure>
+</section>
+
+<section class="section" aria-labelledby="start-title">
+<div class="notice">
+<h2 id="start-title">Important distinction before teaching</h2>
+<p><strong>There is no single standard “Neuralese” vocabulary for people to memorize.</strong> The word is used around research on machine-to-machine messages and learned communication. This workshop teaches a related idea through a human signal game. It is a classroom simulation, not an AI experiment and not a demonstration that deployed agents secretly communicate.</p>
+</div>
+</section>
+
+<section class="section" aria-labelledby="outcomes-title">
+<h2 id="outcomes-title">What learners should leave knowing</h2>
+<div class="grid">
+<article class="card"><h3>1. Name the parts</h3><p>A sender sends a signal through a channel to a receiver, while both work on a task.</p></article>
+<article class="card"><h3>2. Separate codes</h3><p>A human-designed diagram can include a legend. A learned signal may only make sense to systems that learned it together.</p></article>
+<article class="card"><h3>3. Test meaning</h3><p>Look at what the receiver does. Change or remove a signal and check whether the response changes as predicted.</p></article>
+<article class="card"><h3>4. State the limits</h3><p>A successful classroom game shows a convention can work in that game. It does not establish what any AI system does.</p></article>
+</div>
+</section>
+
+<section class="section" aria-labelledby="plan-title">
+<h2 id="plan-title">60-minute teaching plan</h2>
+<div class="table-wrap">
+<table>
+<caption>Suggested pacing; shorten or extend for your group</caption>
+<thead><tr><th scope="col">Time</th><th scope="col">Activity</th><th scope="col">Facilitator prompt</th></tr></thead>
+<tbody>
+<tr><td class="time">0–5 min</td><td>Welcome and set the boundary</td><td>“Today we’ll try a signal game. This is a model of one communication problem, not a lesson in a universal AI language.”</td></tr>
+<tr><td class="time">5–12 min</td><td>Introduce sender, signal, receiver, task</td><td>Show the fish illustration. Ask what it helps us picture, and what it cannot prove.</td></tr>
+<tr><td class="time">12–27 min</td><td>Play the Fish Signal Lab</td><td>Pairs play 12–16 rounds with no speaking during a round. Reveal the target after each guess.</td></tr>
+<tr><td class="time">27–37 min</td><td>Compare notes and scores</td><td>“What do you think the signals came to mean? What did you observe that makes you think so?”</td></tr>
+<tr><td class="time">37–47 min</td><td>Change, remove, or swap a signal</td><td>“What did the receiver do when we changed the signal? Was that the response you expected?”</td></tr>
+<tr><td class="time">47–55 min</td><td>Connect to p5 and visual encoding</td><td>Have learners draw a message with a key, then cover the key. What remains visible? What becomes ambiguous?</td></tr>
+<tr><td class="time">55–60 min</td><td>Exit ticket</td><td>Ask learners to finish: “A signal seems meaningful in this game because…” and “This activity does not prove…”</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="section" aria-labelledby="materials-title">
+<h2 id="materials-title">Prepare the activity</h2>
+<div class="grid">
+<article class="card"><h3>Materials</h3><ul><li>Four fish cards, described below</li><li>Four signal cards, described below</li><li>Paper or a shared digital score sheet</li><li>Optional: large-print, tactile, or screen-reader-ready versions</li></ul></article>
+<article class="card"><h3>Group size</h3><p>Works with one pair, or a room of pairs. For a larger group, ask observers to track signal choices and receiver responses without deciding what a signal “really means.”</p></article>
+<article class="card"><h3>Roles</h3><p><strong>Sender:</strong> privately sees the target fish and chooses one signal. <strong>Receiver:</strong> sees the four choices and picks the fish they think the sender saw. The sender may not speak, point to the answer, or add another cue during a round.</p></article>
+<article class="card"><h3>Feedback</h3><p>After the receiver chooses, reveal the target. Feedback lets the pair adjust their signals over repeated rounds. The convention they develop belongs to this pair and task.</p></article>
+</div>
+</section>
+
+<section class="section" aria-labelledby="fish-cards-title">
+<h2 id="fish-cards-title">Fish cards and signal cards</h2>
+<p class="muted">These are text-first card descriptions. Draw them, print them, or make tactile versions. Do not rely on color alone.</p>
+<div class="table-wrap">
+<table>
+<caption>Fish choices</caption>
+<thead><tr><th scope="col">Card</th><th scope="col">Description</th></tr></thead>
+<tbody>
+<tr><th scope="row">A</th><td><span class="fish" aria-hidden="true">🐟</span> Blue, striped, left of the coral</td></tr>
+<tr><th scope="row">B</th><td><span class="fish" aria-hidden="true">🐠</span> Blue, spotted, right of the coral</td></tr>
+<tr><th scope="row">C</th><td><span class="fish" aria-hidden="true">🐟</span> Orange, striped, right of a rock</td></tr>
+<tr><th scope="row">D</th><td><span class="fish" aria-hidden="true">🐠</span> Orange, spotted, left of a rock</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Signal choices — leave their meanings blank</caption>
+<thead><tr><th scope="col">Signal card</th><th scope="col">Mark</th><th scope="col">Meaning at the start</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td class="signal" aria-label="wavy line">≈</td><td>Unknown</td></tr>
+<tr><th scope="row">2</th><td class="signal" aria-label="circle">○</td><td>Unknown</td></tr>
+<tr><th scope="row">3</th><td class="signal" aria-label="triangle">△</td><td>Unknown</td></tr>
+<tr><th scope="row">4</th><td class="signal" aria-label="two dots">••</td><td>Unknown</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="section" aria-labelledby="play-title">
+<h2 id="play-title">Run the Fish Signal Lab</h2>
+<ol class="steps">
+<li>Give the receiver the four fish choices. Keep the sender’s target card private.</li>
+<li>Draw or shuffle target cards so the sender gets a mix. The sender chooses one signal card and shows it.</li>
+<li>The receiver chooses one fish. Reveal the target and mark correct or not yet.</li>
+<li>Repeat for 12–16 rounds. The pair may learn from the feedback, but cannot explain the code in words during play.</li>
+<li>At the end, ask the pair what they think each signal did. Compare their explanations with the round-by-round record.</li>
+</ol>
+<div class="table-wrap">
+<table>
+<caption>Score and observation sheet — one row per round</caption>
+<thead><tr><th scope="col">Round</th><th scope="col">Target</th><th scope="col">Signal sent</th><th scope="col">Receiver’s choice</th><th scope="col">Correct?</th><th scope="col">Observation</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><th scope="row">2</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><th scope="row">3</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><th scope="row">4</th><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><th scope="row">5–16</th><td colspan="5">Continue on paper or repeat this section when printing.</td></tr>
+</tbody>
+</table>
+</div>
+<p class="callout"><strong>About the score:</strong> with four choices, random guessing has a 1-in-4 chance of being right on any round. A short classroom activity is for noticing patterns and asking questions; it is not enough data to make a scientific claim about communication ability.</p>
+</section>
+
+<section class="section" aria-labelledby="test-title">
+<h2 id="test-title">The crucial step: test your interpretation</h2>
+<div class="grid">
+<article class="card"><h3>Swap one signal</h3><p>Replace one mark with a different mark. Does the receiver’s choice change? Record what happened before explaining it.</p></article>
+<article class="card"><h3>Remove one signal</h3><p>Withhold a cue the pair used. Does accuracy or the receiver’s strategy change? Consider whether another clue could explain the result.</p></article>
+<article class="card"><h3>Try a new combination</h3><p>Change a fish’s pattern or position. Can the pair handle a combination that was not practiced? If not, the learned convention may be narrow.</p></article>
+</div>
+<p>These checks make the class more than “guess what the symbol means.” They ask what evidence supports an interpretation. Even a changed response does not prove that a signal has one simple word-like definition; it shows the receiver’s behavior depends on that signal under the tested conditions.</p>
+</section>
+
+<section class="section" aria-labelledby="p5-title">
+<h2 id="p5-title">Bridge to p5: a diagram with a key</h2>
+<p>Invite learners to encode a tiny message in a drawing—for example, “the striped fish is near the coral.” Let them choose position, shape, size, or a repeated mark, then write a key that tells another person how to read it.</p>
+<ol><li>Make the drawing and its legend.</li><li>Ask a partner to decode the message using the legend.</li><li>Cover the legend and ask what can still be known from the picture alone.</li><li>Compare this human-authored diagram with the game’s learned convention: which rules were stated, and which had to be inferred from interaction?</li></ol>
+<p class="callout">In p5, the artist chooses coordinates and drawing rules. A plot can display a model’s numerical values, but the picture alone does not decode them. Researchers need a validated interpretation or evidence from tests of the receiver.</p>
+</section>
+
+<section class="section" aria-labelledby="access-title">
+<h2 id="access-title">Accessibility is part of the experiment</h2>
+<p>Access needs differ, so offer equivalent ways to participate. Do not make sight, color perception, speech, hearing, fine motor control, or speed a hidden requirement for success.</p>
+<div class="grid">
+<article class="card"><h3>Make the cards readable</h3><p>Use large type, strong contrast, words plus shapes, and a plain-text list. Never encode a distinction with color alone. Offer tactile marks where useful.</p></article>
+<article class="card"><h3>Offer signal choices</h3><p>Participants can point, speak, use AAC, show a card, tap a switch, or ask a partner to move a card. Keep the communication rules consistent for the pair.</p></article>
+<article class="card"><h3>Make timing flexible</h3><p>Allow extra processing time, breaks, and a noncompetitive mode. Score accuracy only if participants want to; the main goal is to observe and discuss.</p></article>
+<article class="card"><h3>Provide a text equivalent</h3><p>Read every card aloud or provide descriptions in advance. For a screen-reader activity, label each fish and signal in a logical order.</p></article>
+</div>
+</section>
+
+<section class="section" aria-labelledby="script-title">
+<h2 id="script-title">Facilitator script and discussion</h2>
+<div class="card">
+<p><strong>Opening:</strong> “We’re going to build a tiny communication system. No one has a dictionary for the signals yet. The task and feedback may help a sender and receiver settle on a convention.”</p>
+<p><strong>After play:</strong> “What did you think the signal meant? What did the receiver actually do? What would you change to test your interpretation?”</p>
+<p><strong>Close:</strong> “Our game shows how two people can build a task-specific code with feedback. AI research has studied related sender–receiver setups, including numerical messages and hidden representations. This activity does not show that AI agents have a secret language or that an AI would learn the same code.”</p>
+</div>
+<h3>Questions for the room</h3>
+<ul>
+<li>Did the same signal always lead to the same choice? If not, what else mattered?</li>
+<li>Did the sender and receiver agree about what a signal meant?</li>
+<li>Could a new receiver understand the code without training?</li>
+<li>What would need to be logged for someone else to review the experiment?</li>
+<li>How could a person who does not see the picture get the same information?</li>
+</ul>
+</section>
+
+<section class="section" aria-labelledby="pitch-title">
+<h2 id="pitch-title">A short description for a class proposal</h2>
+<p class="pitch">“I’m developing an accessible, no-code workshop on Neuralese and emergent agent communication. Students play a sender–receiver signal game, then test how changing a signal changes the receiver’s choices. We connect the activity to p5 and visual encoding, and distinguish a human-designed diagram with a key from learned machine signals whose meaning must be investigated. No programming or prior AI knowledge is required.”</p>
+<p class="small muted">This describes a proposed introductory workshop. It does not claim that the classroom game reproduces an AI model’s internal communication channel.</p>
+</section>
+
+<section class="section" aria-labelledby="sources-title">
+<h2 id="sources-title">Research to read alongside the activity</h2>
+<ul class="sources">
+<li><a href="https://aclanthology.org/P17-1022/">Andreas, Dragan, and Klein, “Translating Neuralese” (ACL, 2017)</a>. Studies interpreting messages through their effect on a listener’s beliefs and choices; it does not supply a universal dictionary.</li>
+<li><a href="https://aclanthology.org/2020.acl-main.433/">“On the Spontaneous Emergence of Discrete and Compositional Signals” (ACL, 2020)</a>. Studies how communication signals can emerge in controlled signaling games between neural agents.</li>
+<li><a href="https://aclanthology.org/2024.lrec-main.339/">“Context Shapes Emergent Communication about Concepts at Different Levels of Abstraction” (LREC-COLING, 2024)</a>. Examines task context and efficiency in an agent-based reference game.</li>
+<li><a href="https://aclanthology.org/2026.acl-long.1248/">“Enabling Agents to Communicate Entirely in Latent Space” (ACL, 2026)</a>. Presents a designed latent sender–receiver setup. It is related to, but distinct from, the no-code human activity here.</li>
+</ul>
+<p class="small muted">These studies demonstrate controlled research settings. They are not evidence that Microsoft’s specific public claim about deployed agents has been independently established.</p>
+</section>
+</main>
+<footer><div class="wrap">Omoluabi · Evidence before interpretation · Teaching guide prepared by Adekemi Sijuwade</div></footer>
+</body>
+</html>

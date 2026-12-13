@@ -192,6 +192,72 @@
 </ul>
 </section>
 
+<section class="section" aria-labelledby="mechanics-title">
+<h2 id="mechanics-title">How a learned signal is made: a worked example</h2>
+<p>In many controlled emergent-communication studies, researchers do not hand the agents a dictionary. They give a sender and receiver a shared task, a communication channel, and a way to receive reward or feedback. The agents’ learned parameters gradually change as they succeed or fail. This is a designed experiment: the task, available messages, and training process shape what can emerge.</p>
+<div class="grid">
+<article class="card"><h3>1 · Sender gets an input</h3><p>A sender sees a target, such as a fish with <strong>blue scales</strong> and a <strong>striped tail</strong>. The sender’s network converts that input into internal numerical activations.</p></article>
+<article class="card"><h3>2 · Sender emits a message</h3><p>The message might be a short sequence of discrete symbols, or a vector of numbers passed through a latent channel. In the second case, the “message” may not be readable as words by a person.</p></article>
+<article class="card"><h3>3 · Receiver acts</h3><p>The receiver gets the message and a set of possible fish, then chooses one. The receiver is not consulting a human-written dictionary; its trained parameters connect message patterns to choices.</p></article>
+<article class="card"><h3>4 · Feedback changes learning</h3><p>If the receiver identifies the intended fish, the training objective rewards the pair; an error provides a weaker outcome or penalty. Across many examples, an optimization method updates the networks so successful choices become more likely.</p></article>
+</div>
+<div class="card">
+<h3>What “meaning” means in this experiment</h3>
+<p>Suppose a sender repeatedly uses <code>7</code> for “striped tail.” That alone does not prove that <code>7</code> means “striped tail.” Test it: hold the other features constant, change the tail pattern, and see whether the receiver’s choices change in the predicted way. The signal’s operational meaning is the difference it makes to the receiver’s inference or action under specified conditions.</p>
+<p>With a vector message such as <code>[0.12, -0.40, 0.83, …]</code>, each coordinate is a number in a learned representation. A coordinate does not come with an ordinary-language label. To investigate what information the vector carries, researchers vary inputs, inspect receiver behavior, compare representations, and test on examples the pair did not train on.</p>
+</div>
+</section>
+
+<section class="section" aria-labelledby="structure-title">
+<h2 id="structure-title">From a private convention to a reusable code</h2>
+<p>A pair can communicate successfully by memorizing a shortcut. That is useful for their task, but it is not yet evidence of a general language. A stronger experiment asks whether parts of a message track parts of the input and whether that pattern survives changes.</p>
+<table>
+<thead><tr><th>Test</th><th>What changes?</th><th>What a pass would support</th><th>What it would not prove</th></tr></thead>
+<tbody>
+<tr><td>Held-out examples</td><td>New combinations of familiar features</td><td>The pair learned a pattern beyond memorized training examples</td><td>That a new receiver understands it</td></tr>
+<tr><td>Signal ablation</td><td>Remove or scramble part of the message</td><td>The removed part may carry information needed for a choice</td><td>A one-to-one dictionary for that part</td></tr>
+<tr><td>New partner</td><td>Replace the trained receiver</td><td>The code is shared or learnable by another receiver under this setup</td><td>Universal compatibility across models</td></tr>
+<tr><td>New task or context</td><td>Change the goal or available alternatives</td><td>Some information transfers beyond the original game</td><td>General communication in the open world</td></tr>
+<tr><td>Different architecture or organization</td><td>Change model design, tokenizer, or training lineage</td><td>Evidence of cross-system transfer if independently replicated</td><td>A universal code across all AI agents</td></tr>
+</tbody>
+</table>
+<div class="card">
+<h3>Compositionality: can a message be built from reusable parts?</h3>
+<p>Imagine a classroom code where one mark signals <em>blue</em> and another signals <em>striped</em>. If a new combination—blue striped fish—can be understood from those parts, the code shows a kind of compositional structure. Researchers test this with carefully held-out combinations. A code can be accurate without being compositional, and a compositional-looking pattern can fail when the task or data changes. The measure and test set matter.</p>
+<p class="small muted">Research has found that message structure depends on design choices such as available vocabulary, message length, input representations, frequency, context, and evaluation data. “The agents invented a language” is therefore a claim that needs the experimental setup beside it.</p>
+</div>
+</section>
+
+<section class="section" aria-labelledby="experiment-title">
+<h2 id="experiment-title">A serious lab protocol learners can run</h2>
+<ol>
+<li><strong>Write the claim before the activity.</strong> Example: “The first signal position carries tail-pattern information.” Define what result would count against the claim.</li>
+<li><strong>Define the channel.</strong> Record whether messages are spoken, drawn, discrete tokens, or numerical vectors; note any limit on length or vocabulary.</li>
+<li><strong>Record the task and feedback.</strong> List what the sender sees, what the receiver sees, the available choices, and how success is scored.</li>
+<li><strong>Separate training from testing.</strong> Keep some examples aside. Do not use test outcomes to teach the pair the answer.</li>
+<li><strong>Change one condition at a time.</strong> Try a new feature combination, remove a signal, introduce noise, or replace the receiver. Write down exactly what changed.</li>
+<li><strong>Track more than the score.</strong> Keep a trial log with input, message, receiver choice, correct answer, feedback, and confidence/uncertainty. Summarize accuracy and recurring errors.</li>
+<li><strong>Replicate and report failures.</strong> Repeat with a fresh pair or seed when possible. Show which transfers worked, which failed, and what the experiment cannot conclude.</li>
+</ol>
+<p><strong>Interpretation rule:</strong> a high score on the original task supports successful coordination in that setup. A shared, reusable, cross-system language requires much stronger evidence.</p>
+</section>
+
+<section class="section" aria-labelledby="p5-title">
+<h2 id="p5-title">p5 studio: show the signal, the receiver, and the uncertainty</h2>
+<p>The p5 sketch should make a research claim visible without pretending to decode a hidden message. Give each trial an input, a signal, a receiver response, and a result. Let learners switch between a visual view and a plain-language record.</p>
+<div class="card">
+<h3>Canvas plan</h3>
+<ul>
+<li><strong>Left:</strong> the target fish and its features, each labelled with text and shape as well as color.</li>
+<li><strong>Center:</strong> the signal. For a symbolic channel, draw each token as a distinct shape. For a vector, use a fixed grid where each cell’s size or position maps to a coordinate value; include a numbered text table.</li>
+<li><strong>Right:</strong> the receiver’s selected fish, the expected selection, and whether they match.</li>
+<li><strong>Below:</strong> a trial history that marks training examples separately from held-out tests, plus a visible count of correct and incorrect choices.</li>
+<li><strong>Controls:</strong> pause, step through one trial, replay, increase text size, use high contrast, and reveal a screen-reader-friendly text description.</li>
+</ul>
+<p>For an example vector, a coordinate can be mapped to a bar extending left or right from zero. The chart shows numerical values, not the concepts those values supposedly encode. Only controlled comparisons can support an interpretation.</p>
+</div>
+</section>
+
 <section class="section" aria-labelledby="studio-title">
 <h2 id="studio-title">The deeper course: from local signal to shared code</h2>
 <p>The 60-minute Fish Signal Lab is the opening lesson. A fuller ITP studio can use six 90-minute sessions to move from a simple game toward your larger question: could machine-to-machine shorthand travel across different agents, tasks, or organizations?</p>

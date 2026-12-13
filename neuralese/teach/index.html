@@ -35,6 +35,18 @@
 </div>
 </section>
 
+<section class="section" aria-labelledby="terms-title">
+<h2 id="terms-title">Before teaching: four things people may call “AI language”</h2>
+<p>The word <em>Neuralese</em> can blur together different systems. Start by asking what the channel actually carries and how its receiver learned to use it.</p>
+<div class="grid">
+<article class="card"><h3>1. An explicit protocol</h3><p>People specify a shared message format and rules. Agents can use it to exchange tasks, but the code is designed and documented; it is not an emergent hidden language.</p></article>
+<article class="card"><h3>2. Learned discrete signals</h3><p>Agents learn symbols or sequences inside a task. A signal may work for the trained pair and fail with a new receiver that has not learned the convention.</p></article>
+<article class="card"><h3>3. Latent or continuous messages</h3><p>A sender passes numerical representations or hidden states that a trained receiver can use. The values are visible to an instrument, but their meaning is not automatically readable to a person.</p></article>
+<article class="card"><h3>4. One model’s internal reasoning</h3><p>A model may work with hidden representations inside itself. That raises questions about oversight, but it is not by itself a message sent from one agent to another.</p></article>
+</div>
+<p class="callout"><strong>Teaching question:</strong> “When someone says ‘the agents have a language,’ which of these do they mean? What evidence identifies the channel, the receiver, and the task?”</p>
+</section>
+
 <section class="section" aria-labelledby="outcomes-title">
 <h2 id="outcomes-title">What learners should leave knowing</h2>
 <div class="grid">
@@ -180,9 +192,38 @@
 </ul>
 </section>
 
+<section class="section" aria-labelledby="studio-title">
+<h2 id="studio-title">The deeper course: from local signal to shared code</h2>
+<p>The 60-minute Fish Signal Lab is the opening lesson. A fuller ITP studio can use six 90-minute sessions to move from a simple game toward your larger question: could machine-to-machine shorthand travel across different agents, tasks, or organizations?</p>
+<div class="grid">
+<article class="card"><h3>Session 1 · What counts as a signal?</h3><p><strong>Learn:</strong> distinguish explicit protocols, learned symbols, latent messages, and within-model reasoning.</p><p><strong>Do:</strong> sort example claims by channel, sender, receiver, task, and evidence. Draw a system map.</p><p><strong>Make:</strong> a shared glossary and a “what we still don’t know” board.</p></article>
+<article class="card"><h3>Session 2 · How do we test meaning?</h3><p><strong>Learn:</strong> a message is meaningful to a receiver when it reliably changes what the receiver infers or does under a task.</p><p><strong>Do:</strong> play the fish game, then swap, remove, and repeat signals while keeping a record.</p><p><strong>Make:</strong> a sender–channel–receiver trace with observations separated from interpretations.</p></article>
+<article class="card"><h3>Session 3 · What is real Neuralese research?</h3><p><strong>Learn:</strong> how controlled studies train agents to exchange messages, and why a trained signal is not automatically a public vocabulary.</p><p><strong>Do:</strong> read a paper abstract and methods excerpt; mark the task, representation, training setup, receiver, and limits.</p><p><strong>Make:</strong> a plain-language evidence card for one study.</p></article>
+<article class="card"><h3>Session 4 · Does the code travel?</h3><p><strong>Learn:</strong> transfer to a new receiver is a stronger test than success with the original pair.</p><p><strong>Do:</strong> compare a trained receiver, an untrained receiver, and a new task. Ask whether signals transfer immediately or require alignment.</p><p><strong>Make:</strong> a transfer table; report failed transfers as findings, too.</p></article>
+<article class="card"><h3>Session 5 · What would “universal” require?</h3><p><strong>Learn:</strong> “universal” needs a testable definition. A code might work across new partners but fail across tasks or architectures.</p><p><strong>Do:</strong> build a ladder of tests: new partner, new context, new task, different model design, independent organization.</p><p><strong>Make:</strong> a claim card naming the scope that the evidence does—and does not—support.</p></article>
+<article class="card"><h3>Session 6 · Can people inspect the signal?</h3><p><strong>Learn:</strong> machine usability, human interpretability, and accessibility are related but different requirements.</p><p><strong>Do:</strong> map a signal with p5 or a paper diagram, then design text, sound, or tactile ways to inspect the same relationship.</p><p><strong>Make:</strong> an accessible “signal audit” prototype and a short public explanation.</p></article>
+</div>
+</section>
+
+<section class="section" aria-labelledby="capstone-title">
+<h2 id="capstone-title">Capstone: a claim that can be tested</h2>
+<div class="card">
+<p>Teams choose one proposed shorthand and write a testable question, such as: <strong>“Can a receiver that did not train with this sender use the same signal on a new task?”</strong></p>
+<ol>
+<li><strong>Specify the system:</strong> name sender, receiver, message format, task, training, and context.</li>
+<li><strong>State the prediction:</strong> say what the receiver should do if the signal carries the proposed information.</li>
+<li><strong>Change one thing:</strong> swap, remove, or transfer a signal while recording other conditions.</li>
+<li><strong>Compare outcomes:</strong> measure receiver choices, error patterns, and whether it generalizes to new examples.</li>
+<li><strong>Report the boundary:</strong> say which receivers and tasks passed, which failed, and what was not tested.</li>
+<li><strong>Make it inspectable:</strong> provide a visual, a text explanation, and an accessible equivalent without claiming the drawing decodes hidden values by itself.</li>
+</ol>
+<p class="small muted">A classroom prototype can teach research design and communication limits. It cannot establish universal Neuralese across real AI systems unless those systems and channels are actually tested.</p>
+</div>
+</section>
+
 <section class="section" aria-labelledby="pitch-title">
 <h2 id="pitch-title">A short description for a class proposal</h2>
-<p class="pitch">“I’m developing an accessible, no-code workshop on Neuralese as a possible shared shorthand across agents. Students play a sender–receiver signal game, test how changing a signal changes the receiver’s choices, and try passing a learned code to a new receiver. We connect the activity to p5 and visual encoding, then ask what it would take for machine signals to work across tasks and systems. A universal code is the research question—not an established result. No programming or prior AI knowledge is required.”</p>
+<p class="pitch">“I’m developing an accessible teaching pathway for Neuralese and the question of a shared machine code. Learners begin with a no-code sender–receiver game, then study real agent-communication research, test whether signals transfer to new receivers and tasks, and build p5 visualizations that make the evidence and its limits inspectable. The course treats universal Neuralese as an open research question and connects machine communication to accessibility, interpretation, and governance.”</p>
 <p class="small muted">This describes a proposed introductory workshop. It does not claim that the classroom game reproduces an AI model’s internal communication channel.</p>
 </section>
 

@@ -9,13 +9,13 @@
   --color-paper: #efece2;
   --color-ink: #1a1a1a;
   --color-line: #d0cdc6;
-  --color-muted: #626262;
+  --color-muted: #6f6f6f;
   --color-soft: #f9f9f7;
   --color-white: #ffffff;
 
   /* TYPOGRAPHY - FONTS */
-  --font-display: Georgia, 'Garamond', serif;
-  --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-display: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: Georgia, 'Garamond', serif;
   --font-mono: 'Courier Prime', 'Courier New', monospace;
 
   /* TYPOGRAPHY - SIZES */

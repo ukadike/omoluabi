@@ -42,3 +42,7 @@ The web engine never bypasses the governance pipeline. It surfaces consent, sour
 ## Source
 
 Synthesizes `09_web_engine/WEB_ENGINE_MVP.md` and the Web Engine Principle from `01_directives/CLAUDE_CODE_MASTER_DIRECTIVE.md`.
+
+## Experimental Neuralese communication mode
+
+[Neuralese laboratory](../neuralese/module/) is a standalone, local browser prototype for learned numerical signal capture, controlled interpretation and reviewed JSON export. [Architecture](../architecture/neuralese-modality.md) and [schema](../schemas/machine-signal.schema.json) define the boundary. Production evidence intake and release are planned and must use the existing consent and human publication gates; the laboratory is not connected to Supabase.

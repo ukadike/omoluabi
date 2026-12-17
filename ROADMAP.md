@@ -31,3 +31,10 @@ All directories from the original packet have been scaffolded with documentation
 ## Source
 
 This roadmap synthesizes a public-repository scaffolding packet delivered by Kemi on 2026-06-26 (`CLAUDE_CODE_MASTER_DIRECTIVE.md` and `REPOSITORY_STRUCTURE.md`).
+
+## Neuralese communication modality
+
+- [Done] Controlled browser-based two-agent numerical signal experiment, interpretation controls and human-approved local JSON export (`neuralese/module/`).
+- [Done] Experimental machine-signal schema and [architecture contract](architecture/neuralese-modality.md), distinct from the stable media schema.
+- [Research] Compatible model adapters, independent evaluation, human accessibility and journalist usability studies.
+- [Planned] Device firmware integration, encrypted evidence storage, production editorial intake and audited human-governed release. No external model capture or transmission yet.

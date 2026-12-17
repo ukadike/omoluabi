@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neuralese communication module | Omoluabi</title>
+<meta name="description" content="A controlled, local experiment in learned numerical communication between two agents.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="ui.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to experiment</a>
+<header><nav aria-label="Navigation"><a href="../../">Omoluabi</a><a href="../">Neuralese research</a></nav></header>
+<main id="main">
+<p class="kicker">Experimental communication mode</p>
+<h1>Neuralese</h1>
+<p class="lede">An instrument for observing machine-to-machine signals alongside the tools that help people document a story.</p>
+<p>These two small software agents learn to exchange a numerical signal. A sender receives a synthetic observation category; a receiver sees only the signal and tries to identify the category. This is a local, controlled experiment—not a decoder for arbitrary AI systems.</p>
+<form id="experiment">
+<label for="category">Synthetic observation</label>
+<select id="category"><option value="0">Text note</option><option value="1">Photograph</option><option value="2">Audio clip</option><option value="3">Location reading</option></select>
+<label for="seed">Experiment seed (0–4294967295)</label>
+<input type="number" id="seed" value="42" min="0" max="4294967295" step="1" required>
+<button type="submit">Train agents and capture signal</button>
+</form>
+<p role="status" id="status">No signal captured yet.</p>
+<noscript><p>This experiment requires JavaScript. <a href="../">Read the research explanation instead.</a></p></noscript>
+<section aria-labelledby="result-title" id="results" hidden>
+<h2 id="result-title">Captured signal</h2>
+<div class="path" aria-label="Communication path">
+<div><h3>Sender</h3><p id="sender"></p></div>
+<div><h3>Numerical channel</h3><p id="signal" class="vector"></p></div>
+<div><h3>Receiver</h3><p id="receiver"></p></div>
+</div>
+<table><caption>Interpretation tests across all four known classes</caption>
+<thead><tr><th scope="col">Condition</th><th scope="col">Correct classification</th></tr></thead>
+<tbody><tr><th scope="row">Intact signal</th><td id="intact"></td></tr>
+<tr><th scope="row">Signal removed</th><td id="ablated"></td></tr>
+<tr><th scope="row">Signals swapped</th><td id="swapped"></td></tr></tbody></table>
+<p id="explanation"></p>
+<p class="note">The test uses the same four categories used in training. A successful result shows only that this receiver uses the learned channel in the toy task; it does not prove generalization, a secret language, or factual accuracy.</p>
+<h2>Review and release</h2>
+<p>The record stays private in this browser session. Review the raw signal, provenance and tests before authorizing a local JSON download. Nothing is transmitted to another system or published.</p>
+<details><summary>Inspect full private record (JSON)</summary><pre id="record" tabindex="0"></pre></details>
+<label class="check"><input type="checkbox" id="approve"> I approve this exact synthetic record for local export.</label>
+<button id="download" type="button" disabled>Download reviewed record</button>
+<p role="status" id="release-status"></p>
+</section>
+<section aria-labelledby="integration"><h2 id="integration">From experiment to field instrument</h2>
+<p>The planned device and editorial workspace will use source-authorized adapters to receive and preserve compatible signals, review evidence supporting interpretations, and release only through human-governed channels. Hardware capture and external-agent interoperability are not implemented in this prototype.</p>
+<a href="https://github.com/ukadike/omoluabi/blob/main/architecture/neuralese-modality.md">Read the architecture and governance contract</a>
+</section>
+</main>
+</body></html>

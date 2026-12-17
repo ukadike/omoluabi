@@ -1,0 +1,380 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Omoluabi Experimental Machine Signal v0.1",
+  "description": "Local synthetic experiment record only; not production evidence or external agent interchange.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "modality": {
+      "const": "neuralese"
+    },
+    "source_status": {
+      "const": "synthetic"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "experiment": {
+          "const": "omoluabi-latent-lab/0.1"
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4294967295
+        },
+        "epochs": {
+          "const": 500
+        },
+        "sender": {
+          "const": "toy-encoder"
+        },
+        "receiver": {
+          "const": "toy-decoder"
+        },
+        "channel": {
+          "type": "string",
+          "minLength": 1
+        },
+        "training_scope": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "experiment",
+        "seed",
+        "epochs",
+        "sender",
+        "receiver",
+        "channel",
+        "training_scope"
+      ],
+      "additionalProperties": false
+    },
+    "signal": {
+      "type": "object",
+      "properties": {
+        "encoding": {
+          "const": "float64"
+        },
+        "shape": {
+          "const": [
+            2
+          ]
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "encoding",
+        "shape",
+        "values"
+      ],
+      "additionalProperties": false
+    },
+    "interpretation": {
+      "type": "object",
+      "properties": {
+        "expected": {
+          "enum": [
+            "Text note",
+            "Photograph",
+            "Audio clip",
+            "Location reading"
+          ]
+        },
+        "predicted": {
+          "enum": [
+            "Text note",
+            "Photograph",
+            "Audio clip",
+            "Location reading"
+          ]
+        },
+        "model_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "status": {
+          "enum": [
+            "matched_known_input",
+            "did_not_match"
+          ]
+        },
+        "limitation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "expected",
+        "predicted",
+        "model_score",
+        "status",
+        "limitation"
+      ],
+      "additionalProperties": false
+    },
+    "tests": {
+      "type": "object",
+      "properties": {
+        "original": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "enum": [
+                "Text note",
+                "Photograph",
+                "Audio clip",
+                "Location reading"
+              ]
+            },
+            "model_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "label",
+            "model_score"
+          ],
+          "additionalProperties": false
+        },
+        "ablated": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "enum": [
+                "Text note",
+                "Photograph",
+                "Audio clip",
+                "Location reading"
+              ]
+            },
+            "model_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "label",
+            "model_score"
+          ],
+          "additionalProperties": false
+        },
+        "swapped": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "enum": [
+                "Text note",
+                "Photograph",
+                "Audio clip",
+                "Location reading"
+              ]
+            },
+            "model_score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "label",
+            "model_score"
+          ],
+          "additionalProperties": false
+        },
+        "swapped_input": {
+          "enum": [
+            "Text note",
+            "Photograph",
+            "Audio clip",
+            "Location reading"
+          ]
+        },
+        "all_classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "expected": {
+                "enum": [
+                  "Text note",
+                  "Photograph",
+                  "Audio clip",
+                  "Location reading"
+                ]
+              },
+              "intact": {
+                "enum": [
+                  "Text note",
+                  "Photograph",
+                  "Audio clip",
+                  "Location reading"
+                ]
+              },
+              "ablated": {
+                "enum": [
+                  "Text note",
+                  "Photograph",
+                  "Audio clip",
+                  "Location reading"
+                ]
+              },
+              "swapped": {
+                "enum": [
+                  "Text note",
+                  "Photograph",
+                  "Audio clip",
+                  "Location reading"
+                ]
+              }
+            },
+            "required": [
+              "expected",
+              "intact",
+              "ablated",
+              "swapped"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "intact_accuracy": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "ablated_accuracy": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "swapped_accuracy": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "original",
+        "ablated",
+        "swapped",
+        "swapped_input",
+        "all_classes",
+        "intact_accuracy",
+        "ablated_accuracy",
+        "swapped_accuracy"
+      ],
+      "additionalProperties": false
+    },
+    "consent": {
+      "type": "object",
+      "properties": {
+        "scope": {
+          "const": "synthetic_local_experiment"
+        },
+        "real_source_data": {
+          "const": false
+        }
+      },
+      "required": [
+        "scope",
+        "real_source_data"
+      ],
+      "additionalProperties": false
+    },
+    "release": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "private"
+            },
+            "scope": {
+              "const": "local_json_only"
+            }
+          },
+          "required": [
+            "status",
+            "scope"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "approved_local_export"
+            },
+            "scope": {
+              "const": "local_json_only"
+            },
+            "approved_at": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          "required": [
+            "status",
+            "scope",
+            "approved_at"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "accessibility": {
+      "type": "object",
+      "properties": {
+        "text_summary": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "text_summary"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "modality",
+    "source_status",
+    "id",
+    "captured_at",
+    "provenance",
+    "signal",
+    "interpretation",
+    "tests",
+    "consent",
+    "release",
+    "accessibility"
+  ],
+  "additionalProperties": false
+}

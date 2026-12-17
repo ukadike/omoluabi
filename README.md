@@ -49,6 +49,10 @@ Observation → Consent → Source → Risk → Accessibility → Human Review �
 
 Omoluabi now applies the [Small Systems Lab Universal Schema Card](standards/SSL_SCHEMA_CARD.md), the [SSL Universal Media Schema Card](standards/media/SSL_MEDIA_SCHEMA_CARD.md), and the versioned [SSL rules](rules/ssl-rules.v1.json). The UFO Connection is the first browser implementation: governed records, image/video/audio/slideshow media, visible rule outcomes, optional p5 analysis, and human review kept separate from automated checks.
 
+## Experimental communication modality: Neuralese
+
+Alongside the conventional field capture modes, Omoluabi now has a [controlled Neuralese laboratory](neuralese/module/) for learning, receiving, inspecting and testing numerical machine-to-machine signals. The [architecture and governance contract](architecture/neuralese-modality.md) describes the planned device and editorial integration. The prototype runs locally, uses synthetic inputs and permits only human-approved JSON export. It is not a general AI-language decoder; the separate [research investigation](neuralese/) continues.
+
 ## Demonstrations
 
 - [`israel-palestine-influence-2026/`](israel-palestine-influence-2026/) — integrated Omoluabi investigation on federal assistance, modeled state attribution, lobbying, campaign finance, outside spending, 2026 candidates, source provenance, and the 15-layer reasoning pass.

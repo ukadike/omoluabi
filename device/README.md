@@ -14,3 +14,7 @@ The device's planned consent switch (`private` / `consented` / `review-public`) 
 ## Instrumentation Revision
 
 `docs/mvp/hardware/instrumentation-revision-v0.02.md` formalizes new hardware requirements (multi-constellation GNSS, magnetometer, pressure sensor, clock-confidence reporting) discovered through the Omoluabi MVP Instrumentation and Research-Evidence Directive; see `docs/research/speculative-instrumentation/` for the research behind it.
+
+## Experimental Neuralese communication mode
+
+The device roadmap includes Neuralese alongside conventional field capture. See the [communication modality contract](../architecture/neuralese-modality.md) and [local prototype](../neuralese/module/). Hardware adapter, memory/power evaluation, protected storage and accessible physical controls remain planned; the current browser model is not deployed on firmware.

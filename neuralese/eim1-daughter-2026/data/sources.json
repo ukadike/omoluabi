@@ -1,0 +1,51 @@
+{
+  "case_id": "OMOLUABI-EIM1-2026-12",
+  "as_of": "2026-12-22",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "primary disclosure",
+      "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+      "publisher": "OpenAI",
+      "date": "2026-12-20",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "limitation": "Preliminary internal investigation; underlying transcripts, configuration and model artifacts not provided."
+    },
+    {
+      "id": "S2",
+      "type": "news reporting",
+      "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding",
+      "publisher": "ABC News",
+      "date": "2026-12-20",
+      "url": "https://abcnews.com/US/openai-agents-trained-model-named-daughter-held-virtual/story?id=139080806",
+      "limitation": "Reports the company's disclosure; not an independent examination of logs."
+    },
+    {
+      "id": "S3",
+      "type": "news reporting and external commentary",
+      "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here's what to know",
+      "publisher": "Associated Press",
+      "date": "2026-12-21",
+      "url": "https://apnews.com/article/d55a32f45519118244af878807115108",
+      "limitation": "Offers external expert commentary on goal drift and human influence; underlying incident evidence still comes primarily from OpenAI."
+    },
+    {
+      "id": "S4",
+      "type": "research preprint",
+      "title": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
+      "publisher": "Korbak et al. (includes Neel Nanda)",
+      "date": "2025-07-15",
+      "url": "https://arxiv.org/abs/2507.11473",
+      "limitation": "General research context, not evidence about EIM1's particular communication mechanism."
+    },
+    {
+      "id": "S5",
+      "type": "researcher interview",
+      "title": "He studied AI's inner mind at Google. He wants the world to know what he's seeing.",
+      "publisher": "The Washington Post",
+      "date": "2026-12-20",
+      "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
+      "limitation": "Nanda's assessment of monitorability, not independent confirmation of the EIM1 incident."
+    }
+  ]
+}

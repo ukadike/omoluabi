@@ -1,0 +1,44 @@
+{
+  "case_id": "UX-001",
+  "title": "The Ratel Movement: distributed citizen reporting",
+  "date": "2026-12-29",
+  "system": "omoluabi",
+  "artifact_type": "ux_research_case",
+  "status": "research-informed speculative scenario",
+  "research_stage": "untested interaction demonstration",
+  "affiliation": "No relationship, endorsement or participation claimed",
+  "personas_fictional": true,
+  "scenario_fictional": true,
+  "images": {"type": "generated illustrative storyboard", "depicts_actual_events": false},
+  "primary_user_goal": "Document and revisit local public infrastructure conditions with accessible field capture and consent-aware editorial handoff.",
+  "users": [
+    {"name": "Amara", "role": "Field contributor", "location": "Lagos, Nigeria"},
+    {"name": "Ibrahim", "role": "Accessibility advocate", "location": "Abuja, Nigeria"},
+    {"name": "Chinedu", "role": "Community witness", "location": "Enugu, Nigeria"},
+    {"name": "Temitope", "role": "Remote editorial collaborator", "location": "London, United Kingdom"}
+  ],
+  "journey": ["observe","establish consent","document","preserve","review","return"],
+  "design_hypotheses": ["local-first capture", "accessible hardware controls", "versioned consent", "human-controlled publication", "protected location","community archive","linked follow-up observations"],
+  "governance": {
+    "consent_states": ["private","consented","review-public"],
+    "publication_status_independent_of_consent": true,
+    "private_record_sharing": false,
+    "human_review_required": true,
+    "public_release": "In the simulation only review-public records with completed review checks are eligible; consented records remain internal. No real records are captured, saved or transmitted.",
+    "location_precision": "withheld",
+    "non_goals": ["campaigning","targeting","harassment","public shaming","unverified allegations"]
+  },
+  "accessibility": {
+    "web": ["native labeled controls","keyboard reachability","visible focus","live status","image text equivalents","color-independent status","responsive reflow"],
+    "hardware_planned": ["large tactile controls","one-handed operation research","redundant light sound vibration","nonvisual consent state confirmation","external switch research"],
+    "tested_with_disabled_participants": false
+  },
+  "evaluation": {"status":"proposed","comparison":"smartphone and existing accessible apps","measures":["independent completion","time","errors","effort","consent integrity","archive retrieval","accessibility","user preference"]},
+  "sources": [
+    {"title":"Daily Post, September 24, 2025", "url":"https://dailypost.ng/2025/09/24/vdm-mobilises-ratel-movement-for-nationwide-community-service/", "supports":"Announcement and proposed activities"},
+    {"title":"New Telegraph, September 25, 2025", "url":"https://newtelegraphng.com/verydarkman-begins-nationwide-community-service-with-ratel-movement/", "supports":"Reporting of the same announcement"},
+    {"title":"Leadership", "url":"https://leadership.ng/we-will-take-over-nigeria-from-november-verydarkman-unveils-nationwide-monthly-sanitation-others/", "supports":"Reported civic-service objectives"}
+  ],
+  "project_references": ["device/field-companion-workflow.md","device/accessibility-hardware.md","device/parts-list.md","governance/consent-model.md","architecture/sync-and-federation.md","accessibility/baseline.md"],
+  "schema_note":"Companion research metadata, not a replacement for the canonical Observation, Consent, Publication or SSL Universal Schema Card schemas."
+}

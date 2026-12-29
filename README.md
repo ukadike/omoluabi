@@ -53,6 +53,12 @@ Omoluabi now applies the [Small Systems Lab Universal Schema Card](standards/SSL
 
 Alongside the conventional field capture modes, Omoluabi now has a [controlled Neuralese laboratory](neuralese/module/) for learning, receiving, inspecting and testing numerical machine-to-machine signals. The [architecture and governance contract](architecture/neuralese-modality.md) describes the planned device and editorial integration. The prototype runs locally, uses synthetic inputs and permits only human-approved JSON export. It is not a general AI-language decoder; the separate [research investigation](neuralese/) continues.
 
+## User experience research
+
+- [UX research index](ux-research/) — repeatable, accessibility-centered case-study methodology and proposed research scenarios.
+- [UX–001: The Ratel Movement — distributed citizen reporting](ux-research/ratel-movement/) — illustrated fictional user journey, planned physical-device interaction, permission-aware browser simulation, sources, co-design and comparative testing protocol. Not an affiliation, field study or deployed hardware.
+- [Reusable case template](ux-research/CASE-TEMPLATE.md) and [research case card](ux-research/ratel-movement/case-card.json).
+
 ## Demonstrations
 
 - [`israel-palestine-influence-2026/`](israel-palestine-influence-2026/) — integrated Omoluabi investigation on federal assistance, modeled state attribution, lobbying, campaign finance, outside spending, 2026 candidates, source provenance, and the 15-layer reasoning pass.

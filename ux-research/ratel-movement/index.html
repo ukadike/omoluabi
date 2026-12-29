@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UX–001: The Ratel Movement — Omoluabi</title>
+<meta name="description" content="An illustrated, research-informed user experience scenario for Omoluabi's proposed accessible field device and community publishing workflow.">
+<link rel="stylesheet" href="../../variables.css"><link rel="stylesheet" href="../../site.css"><link rel="stylesheet" href="../ux.css">
+<script src="simulation.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="ux-header"><div class="wrap">
+<nav aria-label="Project navigation"><ul class="ux-nav"><li><a href="../../">Omoluabi home</a></li><li><a href="../">UX research index</a></li><li><a href="../../sitemap/">Site map</a></li></ul></nav>
+<p class="kicker">UX–001 · Field Companion · December 29, 2026</p>
+<h1>The Ratel Movement: distributed citizen reporting</h1>
+<p class="lede">A community's story should not disappear when the social media cycle moves on.</p>
+<p>Imagine community activists in different Nigerian states and the diaspora using Omoluabi to document public-interest issues, preserve local testimony and review stories together.</p>
+<div class="note"><strong>Research-informed, speculative UX case.</strong> The users, events and interactions below are fictional. No affiliation, participation, endorsement or field testing by the Ratel Movement or VeryDarkMan is claimed. The illustrative images are generated, not evidence of real events.</div>
+<nav aria-label="Case study sections"><ul class="ux-nav"><li><a href="#context">Context</a></li><li><a href="#personas">Personas</a></li><li><a href="#journey">Journey</a></li><li><a href="#prototype">Device simulation</a></li><li><a href="#research">Testing</a></li><li><a href="#sources">Sources</a></li></ul></nav>
+</div></header>
+<main id="main" class="wrap ux-main" tabindex="-1">
+<section id="context" aria-labelledby="context-h"><h2 id="context-h">The real-world context</h2>
+<p>In September 2025, Nigerian social-media activist VeryDarkMan (Martin Vincent Otse) announced a Ratel Movement community-service initiative, reported by Daily Post and New Telegraph. The announced activities included cleaning public spaces, clearing blocked drainage and rehabilitating schools. Leadership reported that the initiative intended to reach communities across Nigeria. <a href="#sources">See the source ledger.</a></p>
+<p>These reports describe an announced initiative, not evidence of the movement's actual editorial arrangements, membership in particular countries, or technology needs. We use the civic-service example to frame a public-interest design question.</p>
+<div class="ux-card"><h3>Design question</h3><p>How might geographically distributed civic contributors document local conditions using affordable, accessible hardware, then preserve and share verified records with human editorial oversight rather than relying entirely on a single account or platform?</p><p><strong>Desired outcome:</strong> A community-owned, consent-aware record that remains understandable, accessible and revisitable after public attention shifts. Not a campaigning, targeting or mobilization system.</p></div>
+</section>
+<section id="personas" aria-labelledby="personas-h"><h2 id="personas-h">Who might use it?</h2><p>Fictional personas for participatory design. Locations and roles are hypotheses, not a membership directory. Access needs cannot be inferred from identity alone.</p>
+<div class="ux-grid"><article class="ux-card"><span class="status-label">Lagos · Field contributor</span><h3>Amara</h3><p>27, documents environmental and public infrastructure issues. Needs reliable capture offline, an obvious consent state and a way to revisit an earlier observation.</p></article>
+<article class="ux-card"><span class="status-label">Abuja · Accessibility advocate</span><h3>Ibrahim</h3><p>32, wheelchair user with limited hand dexterity. Needs accessible placement, large low-force controls, one-handed or external-switch operation and confirmation of capture.</p></article>
+<article class="ux-card"><span class="status-label">Enugu · Community witness</span><h3>Chinedu</h3><p>24, collects oral histories and local testimony, including Igbo-language accounts. Needs an offline workflow, language metadata and the ability to retain the original voice separately from translations.</p></article>
+<article class="ux-card"><span class="status-label">London · Remote editor</span><h3>Temitope</h3><p>38, diaspora volunteer editor. Needs access only to permitted submissions, clear source and risk states, accessible transcripts and a way to request clarification without taking control of the local archive.</p></article></div>
+</section>
+<section id="journey" aria-labelledby="journey-h"><h2 id="journey-h">Amara's journey: from observation to community record</h2>
+<p class="lede">After heavy rain, Amara notices recurring flooding on a fictional residential street in Lagos. She wants to understand the conditions, not single out a person for blame.</p>
+<p>All six panels are illustrative generated scenes, not images of actual Ratel members or the finalized device. The text beneath each image is the equivalent journey description.</p>
+<ol class="story">
+<li><div class="scene s1" role="img" aria-label="A fictional Nigerian reporter observes a flooded neighborhood from dry pavement."></div><div class="story-copy"><h3>Observe</h3><p>Amara identifies a blocked drainage area. Staying on safe ground, she prepares the device offline.</p><p class="need"><strong>Device:</strong> Rapid Capture, clear battery and storage state, no connection required.</p></div></li>
+<li><div class="scene s2" role="img" aria-label="Amara explains the proposed recording to an older resident before capturing testimony."></div><div class="story-copy"><h3>Establish consent</h3><p>She explains what is being recorded, who may see it and that the resident may decline. She sets the consent switch only after permission and confirms its state.</p><p class="need"><strong>Device:</strong> three-position switch and nonvisual confirmation; no recording of a person without permission.</p></div></li>
+<li><div class="scene s3" role="img" aria-label="Amara uses a handheld device to photograph drainage infrastructure."></div><div class="story-copy"><h3>Document</h3><p>She captures an infrastructure photo and a separate permitted testimony. The planned record keeps human observation distinct from claims, timestamps with confidence and a privacy-protected location.</p><p class="need"><strong>Device:</strong> capture and mark/flag controls, separate records, provenance and location uncertainty.</p></div></li>
+<li><div class="scene s4" role="img" aria-label="The field reporter reviews the device and a notebook at a desk."></div><div class="story-copy"><h3>Preserve</h3><p>Amara saves locally, then checks the case when connectivity returns. Private evidence stays on her device; only permitted records are queued for review.</p><p class="need"><strong>Device/web:</strong> durable local storage, recoverable queue, clear retry and failure states (planned).</p></div></li>
+<li><div class="scene s5" role="img" aria-label="A fictional diaspora editor reviews permitted documentary material on a laptop."></div><div class="story-copy"><h3>Review together</h3><p>Temitope and a local editor distinguish an observed blockage from unverified causes. They request clarification, redact identifiers and exact coordinates, prepare accessible text and human-review the approved shareable record.</p><p class="need"><strong>Web:</strong> source ladder, risk, accessibility, separate human publication decision.</p></div></li>
+<li><div class="scene s6" role="img" aria-label="Amara revisits the neighborhood while volunteers clear litter on dry pavement."></div><div class="story-copy"><h3>Return</h3><p>Thirty days later, Amara revisits the same area. She records what changed or did not change and links the new observation to the earlier case without overwriting it.</p><p class="need"><strong>Archive:</strong> linked observations, dated revisions, corrections and consent recheck.</p></div></li>
+</ol>
+<div class="note"><strong>Returnability:</strong> Publication is not the end of a story. A later observation must be able to challenge, extend or correct the first record.</div>
+</section>
+<section aria-labelledby="architecture-h"><h2 id="architecture-h">A distributed workflow, not a central inbox</h2>
+<ol class="flow"><li><strong>Local field contributors</strong>Lagos, Abuja, Enugu and other hypothetical locations capture and retain records on their own devices.</li><li><strong>Permission boundary</strong>Private evidence stays local. Only authorized records enter review when connectivity allows.</li><li><strong>Local and diaspora editors</strong>Collaborators verify, translate, check risks and prepare accessible materials; local editorial responsibility remains visible.</li><li><strong>Community publication and archive</strong>Human-approved public-safe fields can be shared across independently controlled publishing nodes.</li></ol>
+<p>The federation architecture is research-stage. Actual sync, access permissions, conflict handling, backup and recovery still require engineering and participant tests. The project must not expose a contributor's precise location or raw materials through federation.</p>
+</section>
+<section id="prototype" aria-labelledby="prototype-h"><h2 id="prototype-h">Try the proposed field device</h2>
+<p>Use the fictional field session below. Capture an infrastructure photo, select consent for an interview, save offline, reconnect and decide whether the records can enter editorial review. Nothing is actually recorded, stored or transmitted; this is an in-memory browser simulation. Reset clears it.</p>
+<noscript><div class="note">JavaScript is required for the interactive simulation. The six-step journey above is its text equivalent: observe, confirm consent, capture, preserve, review and return.</div></noscript>
+<div class="prototype">
+<div class="device-shell" aria-label="Omoluabi simulated physical controls">
+<p class="status-label">OMOLUABI · FIELD COMPANION</p><h3>Field session</h3>
+<div class="device-screen" aria-label="Simulated device status">
+<p><strong>CASE LAG–001</strong></p><p id="connection">Connection: Offline</p><p id="mode">Switch: Private</p><p id="capture-state">Consent for interviews: Not acknowledged</p>
+<dl class="screen-stats"><div><dt>Photos</dt><dd id="photos">0</dd></div><div><dt>Testimonies</dt><dd id="testimonies">0</dd></div><div><dt>Flags</dt><dd id="flags">0</dd></div><div><dt>Queued</dt><dd id="queued">0</dd></div></dl><p id="device-state">No observations yet.</p>
+</div>
+<fieldset class="consent"><legend>Consent switch</legend>
+<label class="choice"><input type="radio" name="consent" value="private" checked><span><strong>Private</strong> — local only; never enters shared review.</span></label>
+<label class="choice"><input type="radio" name="consent" value="consented"><span><strong>Consented</strong> — permitted sharing for review; public release is not assumed.</span></label>
+<label class="choice"><input type="radio" name="consent" value="review-public"><span><strong>Review-public</strong> — subject permits consideration for public release; review still required.</span></label>
+</fieldset>
+<label class="choice"><input type="checkbox" id="ack"><span>I have explained the selected use and the fictional resident explicitly agrees to recording on those terms.</span></label>
+<small>Changing the switch resets acknowledgement for the next interview; existing records retain their own consent. The simulated site photo contains no identifiable people or private addresses.</small>
+<div class="controls"><button id="photo" type="button">Capture site photo</button><button id="audio" type="button" disabled>Record testimony</button><button id="flag" type="button">Mark / flag observation</button><button id="save" type="button" disabled>Save locally</button><button id="return" type="button" disabled>Return after 30 days</button></div>
+<label class="choice"><input type="checkbox" id="online"><span>Connection available</span></label>
+<p class="status-label">Hardware requirements: tactile controls; light, sound and vibration status redundancy; large accessible labels. Actual hardware feedback is not simulated.</p>
+<details class="local-details"><summary>Local case record (on this device)</summary><p id="case-summary">No simulated records.</p><ul id="records"></ul></details>
+</div>
+<div class="editor">
+<h3>Editorial workspace</h3><p>No direct-to-public button exists on the field device. The editor only receives saved, permitted records.</p>
+<button class="primary" id="submit" type="button" disabled>Submit permitted records for review</button>
+<p id="review-summary">0 records in review. 0 approved in simulation.</p>
+<fieldset><legend>Human review checks</legend>
+<label class="choice"><input type="checkbox" id="source-check" disabled><span>Separate observations from allegations; verify sources and seek a response where relevant.</span></label>
+<label class="choice"><input type="checkbox" id="risk-check" disabled><span>Review consent and risk; remove unnecessary identifiers and protected location data.</span></label>
+<label class="choice"><input type="checkbox" id="access-check" disabled><span>Prepare captions, transcripts, alt text and checked translations as needed.</span></label>
+</fieldset>
+<button id="hold" type="button" disabled>Hold for clarification</button>
+<button id="approve" type="button" disabled>Approve eligible records for simulated public release</button>
+<p id="publication">Publication status: private. No real publication will occur.</p>
+<h3>Received records</h3><p>Only submitted, permitted observations appear here.</p><ul id="editor-records"></ul>
+<button id="reset" type="button">Reset simulation</button>
+<div class="log"><p role="status" aria-live="polite" aria-atomic="true" id="feedback">Ready. Try capturing a site photo, or acknowledge consent and record a fictional testimony.</p></div>
+</div>
+</div>
+<p>Control labels and status text are available to screen readers; keyboard and standard browser switches can activate the native controls. No interaction depends on color, audio or a timed task. This implementation is a design demonstration, not a claim of hardware accessibility certification.</p>
+</section>
+<section aria-labelledby="spec-h"><h2 id="spec-h">What this case asks of the physical device</h2>
+<p>The current repository documents a planned Arduino UNO Q / Nicla Vision device, display, record and mark/flag buttons, consent switch and redundant status outputs. The Mozilla submission also considers Raspberry Pi and Arduino-compatible platforms; hardware selection and enclosure remain open engineering decisions. The storyboard depicts only a generic concept.</p>
+<div class="ux-grid two">
+<article class="ux-card"><h3>Field capture</h3><p>Rapid Capture and Deep Documentation; record, tag and queue offline. Include original media provenance, timestamp source/confidence, protected or unknown location, and distinct witness accounts.</p><p><a href="../../device/field-companion-workflow.md">Field Companion workflow</a></p></article>
+<article class="ux-card"><h3>Accessible physical interaction</h3><p>Large tactile controls, low-force and one-handed alternatives, nonvisual confirmation, optional audio, vibration and visual feedback; evaluate enclosure grip and external switch support with users.</p><p><a href="../../device/accessibility-hardware.md">Device accessibility requirements</a></p></article>
+<article class="ux-card"><h3>Consent is not publication</h3><p>Retain a versioned consent record; the switch does not change publication status. Private records cannot enter shared review. Reconfirm permissions for new recordings or changed uses.</p><p><a href="../../governance/consent-model.md">Consent model</a></p></article>
+<article class="ux-card"><h3>Editorial and archive continuity</h3><p>Use the web engine for human review, source qualification, translations, accessible outputs and follow-ups. Preserve originals in protected storage; publish only appropriate excerpts and approved fields.</p><p><a href="../../architecture/sync-and-federation.md">Sync and federation research</a></p></article></div>
+</section>
+<section aria-labelledby="failure-h"><h2 id="failure-h">Alternative and failure paths</h2><div class="ux-grid two">
+<article class="ux-card"><h3>Connectivity or power fails</h3><p>Keep locally saved material recoverable; communicate whether the save actually succeeded. Resume sync without duplicates. Never mark an interrupted transfer complete.</p></article>
+<article class="ux-card"><h3>Consent changes or is refused</h3><p>Do not capture without permission. Restrict an existing record immediately, log the consent change, remove affected public material where possible and explain limits of recalling distributed copies.</p></article>
+<article class="ux-card"><h3>Evidence conflicts or contains harm</h3><p>Hold publication, avoid identifying or accusing people on insufficient evidence, separate observations from inferences, invite a response, record corrections and avoid harassment or exposure of sources.</p></article>
+<article class="ux-card"><h3>Access barrier or unsafe environment</h3><p>Offer equivalent nonvisual, nonaudio and motor-accessible controls. Stop when field conditions are unsafe. Do not make independent documentation dependent on the completion of a physical task.</p></article></div>
+</section>
+<section id="research" aria-labelledby="research-h"><h2 id="research-h">Research and evaluation plan</h2>
+<p><strong>Hypothesis:</strong> A dedicated physical device paired with an accessible web engine may reduce friction in certain community reporting tasks compared with a smartphone and existing apps. Do not assume that advantage. Test with volunteers, independent reporters and disabled creators across language, connectivity and access needs, without requiring affiliation with a particular movement.</p>
+<p>Proposed moderated co-design and comparative tasks using fictional records, with informed consent, paid participation, accommodations, and the right to withdraw. Begin with small formative sessions and revise before wider testing; no sample or results claimed.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Research questions and evaluation criteria"><table><caption>Proposed measures; no results yet.</caption><thead><tr><th scope="col">Task / research question</th><th scope="col">Observe and measure</th></tr></thead><tbody>
+<tr><th scope="row">Capture and consent without sight</th><td>Independent capture and correct consent confirmation using nonvisual feedback; error recovery and assistance needed.</td></tr>
+<tr><th scope="row">Deaf or hard-of-hearing use</th><td>Complete capture, consent and review with no audio cue; verify visual/haptic equivalents and transcript availability.</td></tr>
+<tr><th scope="row">Motor and cognitive accessibility</th><td>One-handed or switch operation, low-force controls, clear task instructions, no forced timing, completion and reported effort.</td></tr>
+<tr><th scope="row">Offline and interrupted sync</th><td>Successfully save and recover records after simulated power/connectivity interruption; count failures and duplicate transfers.</td></tr>
+<tr><th scope="row">Language and provenance</th><td>Retain original-language audio with reviewed translation; mark missing or uncertain timestamp/location explicitly; test retrieval accuracy.</td></tr>
+<tr><th scope="row">Consent and editorial integrity</th><td>Zero private-record disclosures in test scenarios; correct eligibility decisions and ability to hold, correct or withdraw.</td></tr>
+<tr><th scope="row">Return and archive</th><td>Locate earlier case, create separate dated observation, preserve original record and identify what changed.</td></tr>
+<tr><th scope="row">Compare to smartphone workflow</th><td>Counterbalance using a phone with accessible camera, recorder, offline notes and sharing tools versus Omoluabi; measure task completion, time, errors, effort, accessibility and user preference.</td></tr>
+</tbody></table></div>
+<p>Publish anonymized findings, limitations, traceable requirement changes and reproducible prototype materials only with appropriate permission. Avoid measuring public engagement or political influence as success criteria.</p>
+</section>
+<section aria-labelledby="mozilla-h"><h2 id="mozilla-h">Relevance to the Mozilla fellowship research</h2>
+<p>This case supports the submitted Omoluabi research agenda: affordable accessible field tools, user control of information, local-first preservation, independent publishing, inspectable rules, and co-design with creators in the Global South and diaspora. It gives concrete questions for the proposed Q1 user research and Q2–Q3 prototyping and testing, with a path toward Q4 open releases. It is supplemental research, not an update to a submitted fellowship form or evidence that Mozilla has funded or endorsed the project.</p>
+<p><a href="case-card.json">Download the research case card (JSON)</a> · <a href="../CASE-TEMPLATE.md">Reusable UX research template</a></p>
+</section>
+<section id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Source ledger and research boundaries</h2>
+<ol><li><a href="https://dailypost.ng/2025/09/24/vdm-mobilises-ratel-movement-for-nationwide-community-service/">Daily Post, September 24, 2025: VDM mobilises Ratel Movement for nationwide community service</a> — reports the announcement and proposed sanitation and school activities.</li><li><a href="https://newtelegraphng.com/verydarkman-begins-nationwide-community-service-with-ratel-movement/">New Telegraph, September 25, 2025: VeryDarkMan Begins Nationwide Community Service With Ratel Movement</a> — independently published reporting of the same social-media announcement, not independent confirmation of implementation.</li><li><a href="https://leadership.ng/we-will-take-over-nigeria-from-november-verydarkman-unveils-nationwide-monthly-sanitation-others/">Leadership: VeryDarkMan announces nationwide monthly sanitation</a> — describes the stated community-service objectives and broader geographic ambition.</li></ol>
+<p>All consulted reporting describes the announcement, not interviews with prospective Omoluabi users. No claim is made about the effectiveness of the movement, its structure or the existence of specific diaspora chapters. The generated illustrations do not depict actual participants or incidents.</p>
+<p>Project sources: <a href="../../device/parts-list.md">MVP parts list</a>; <a href="../../device/field-companion-workflow.md">Field Companion workflow</a>; <a href="../../governance/consent-model.md">consent model</a>; <a href="../../accessibility/baseline.md">accessibility baseline</a>; <a href="../../architecture/sync-and-federation.md">federation research</a>.</p>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><p>Omoluabi · Small Systems Lab · Adekemi Sijuwade-Ukadike</p><p><a href="../">UX research index</a> · <a href="../../">Project home</a> · <a href="https://github.com/ukadike/omoluabi/issues">Questions or corrections on GitHub</a></p></div></footer>
+</body></html>

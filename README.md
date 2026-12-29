@@ -10,6 +10,63 @@ Omoluabi-News, an accessible, portable newsroom system, is the first live implem
 
 The system integrates AI assistance with clear human oversight, prioritizing editorial accountability, accessibility, and long-term autonomy from platform dependence. Omoluabi is designed to support interconnected deployments, enabling stories to be shared across independent nodes without central platform control.
 
+## Proofs of concept and research portfolio
+
+Omoluabi applies its rules-based research method across real-world investigations, source-led articles, accessible simulations and working software. Explore the existing work below. Research dossiers, hypotheses, educational proposals and prototype demonstrations are deliberately distinguished; they are not all completed or field-tested products.
+
+[Open the full public portfolio on the Omoluabi website](https://ukadike.github.io/omoluabi/#proof-of-concepts).
+
+### Public-interest investigations
+
+- [Israel–Palestine: Aid, Lobbying & Election Influence](https://ukadike.github.io/omoluabi/israel-palestine-influence-2026/) — assistance, campaign finance, lobbying and state-level evidence.
+- [BRICS in New Delhi](https://ukadike.github.io/omoluabi/omoluabi-brics-india-2026/) — source-led research and six map specifications; interactive maps planned.
+- [Iron Nation–Indiana](https://ukadike.github.io/omoluabi/iron-nation-indiana/) — investment relationships and unresolved evidence. [Evidence map](https://ukadike.github.io/omoluabi/iron-nation-indiana/network-map.html).
+- [Gary Civic Infrastructure Reliability](https://ukadike.github.io/omoluabi/gary-indiana-infrastructure/) — storm-related failures across interconnected public services.
+- [Iowa Lead Azide: Middletown investigation](https://ukadike.github.io/omoluabi/document.html?path=community-safety%2Fiowa-lead-azide%2Finvestigation) — archived civic-safety investigation and evidence checking. [Historical resident map (November 2026; not current guidance)](https://ukadike.github.io/omoluabi/community-safety/iowa-lead-azide/resident-guide.html).
+- [The Sea Is Not a Shipping Lane](https://ukadike.github.io/omoluabi/strait-of-hormuz-environment-2026/) — maritime danger, Gulf ecology and satellite evidence.
+- [Correct the Map](https://ukadike.github.io/omoluabi/correct-the-map/) — world-map projections, scale distortion and representation.
+- [Williston Floating Island](https://ukadike.github.io/omoluabi/research/williston-floating-island/) — source ladder, timelines and map missingness.
+- [Following the Binance Heist](https://ukadike.github.io/omoluabi/binance-heist-2026/) — recovered research prototype: attribution, asset-recovery status and source dates.
+
+### AI governance and Neuralese
+
+- [AI Authority: Who Governs Machine Memory?](https://ukadike.github.io/omoluabi/ai-authority-rogue-agents-2026/) — agent incidents, responsibility and evidence layers.
+- [When “No” Became an Obstacle](https://ukadike.github.io/omoluabi/australia-medicare-agent-2026/) — agent authority boundaries and safe-exit research.
+- [AI Governance Positions, 2026](https://ukadike.github.io/omoluabi/ai-governance-positions-2026/) — comparative policy matrix and evidence map.
+- [Civic AI Governance](https://ukadike.github.io/omoluabi/civic-ai-governance/) — hypothesis-driven research into incentives, regulation and African agency.
+- [Survival of the Machine Collective](https://ukadike.github.io/omoluabi/machine-collective-continuity-2026/) — a research hypothesis about agent persistence, memory and continuity.
+- [The Machine Collective and Its “Daughter”](https://ukadike.github.io/omoluabi/neuralese/eim1-daughter-2026/) — source-led EIM1 investigation.
+- [Neuralese: Messages in Pictures](https://ukadike.github.io/omoluabi/neuralese/) — visual explanation, p5 experiments and evidence limits.
+- [Neuralese Across Five Knowledge Traditions](https://ukadike.github.io/omoluabi/neuralese/five-foundations/) — Ifá, mathematics, science, art and history as research foundations.
+- [Can an Institution Emerge Without Emotion?](https://ukadike.github.io/omoluabi/neuralese/institutions-without-emotion/) — research dialogue about conventions and artificial agents.
+
+### Culture, archives and unexplained evidence
+
+- [Damian “Jr. Gong” Marley](https://ukadike.github.io/omoluabi/entertainment/damian-marley/) — recovered entertainment prototype: searchable career timeline, collaborators and cultural context.
+- [The Unseen Record (The UFO Connection)](https://ukadike.github.io/omoluabi/ufo-connection/) — reading official UAP evidence without overstating what it establishes.
+- [Witness and Mission Archive](https://ukadike.github.io/omoluabi/ufo-connection/archive.html) — archival timelines, transcripts and uncertain claims.
+- [National Enquirer UFO Chronology](https://ukadike.github.io/omoluabi/national-enquirer-ufo-chronology/) — issue-date and event-date source comparison.
+- [Evidence Machines: Investigating the Unexplained](https://ukadike.github.io/omoluabi/evidence-machines/) — seven-week course proposal with a working evidence visualization. [Open visualization](https://ukadike.github.io/omoluabi/evidence-machines/#viz-h).
+
+### Device, user experience and instrumentation
+
+- [UX–001: The Ratel Movement](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/) — illustrated citizen-reporting scenario and permission-aware device simulation. [Try the device](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/#prototype).
+- [From Speculative Futures to Better Instruments](https://ukadike.github.io/omoluabi/research/speculative-instrumentation/) — proof of method for translating UMADA scenarios into device requirements.
+- [Photographic Witness Layer](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F01-photographic-witness-case-study) — speculative case study and capture requirements.
+- [Cartographic Witness Layer](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F02-cartographic-witness-case-study) — speculative case study and location-evidence requirements.
+
+### Working prototypes and teaching experiments
+
+- [Editorial Workspace](https://ukadike.github.io/omoluabi/web-engine/backend-ui/) — human-governed investigations, claims and publication review.
+- [Web Engine: Editorial Review](https://ukadike.github.io/omoluabi/web-engine/app/) — browser prototype of the governance workflow.
+- [Neuralese Communication Module](https://ukadike.github.io/omoluabi/neuralese/module/) — controlled, local numerical-signal experiment with synthetic inputs.
+- [Can Two Agents Learn a Signal?](https://ukadike.github.io/omoluabi/neuralese/teach/) — accessible teaching lab for emergent communication.
+- [Coastal Relay](https://ukadike.github.io/omoluabi/world-layer-sandbox/p5-coastal-relay/) — exploratory, non-canon p5.js world-layer sketch.
+- [Omoluabi News](https://ukadike.github.io/omoluabi-news/) — companion newsroom implementation.
+- [How This Newsroom Holds Evidence Instead of Headlines](https://ukadike.github.io/omoluabi-news/news/how-this-newsroom-holds-evidence/) — newsroom demonstration of evidence-led publication.
+- [Who Gets to Name a Species? The Case of Leopardus tilcayo](https://ukadike.github.io/omoluabi-news/news/leopardus-tilcayo/) — scientific naming and evidence-led editorial context.
+- [The Energy War: Power, Fuel and the Story of the Strike](https://ukadike.github.io/omoluabi-news/news/energy-distortion-map/) — energy-infrastructure editorial mapping example.
+
 ## Why Omoluabi?
 
 Omoluabi begins with a simple question.
@@ -58,18 +115,6 @@ Alongside the conventional field capture modes, Omoluabi now has a [controlled N
 - [UX research index](ux-research/) — repeatable, accessibility-centered case-study methodology and proposed research scenarios.
 - [UX–001: The Ratel Movement — distributed citizen reporting](ux-research/ratel-movement/) — illustrated fictional user journey, planned physical-device interaction, permission-aware browser simulation, sources, co-design and comparative testing protocol. Not an affiliation, field study or deployed hardware.
 - [Reusable case template](ux-research/CASE-TEMPLATE.md) and [research case card](ux-research/ratel-movement/case-card.json).
-
-## Demonstrations
-
-- [`israel-palestine-influence-2026/`](israel-palestine-influence-2026/) — integrated Omoluabi investigation on federal assistance, modeled state attribution, lobbying, campaign finance, outside spending, 2026 candidates, source provenance, and the 15-layer reasoning pass.
-
-- [`ufo-connection/`](ufo-connection/) — **The UFO Connection**, an Omoluabi user case that
-  reads official PURSUE UAP/UFO disclosure records through the evidence-reading layer (known /
-  missing / unresolved), keeping official records separate from public discourse and making no
-  claims about the phenomena. Data is cached locally by a scheduled GitHub Action.
-- [`world-layer-sandbox/`](world-layer-sandbox/) — exploratory **Umada world-layer** visuals
-  (e.g. the *Coastal Relay* p5 sketch), kept deliberately separate from the archival layer:
-  non-canon, reduced-motion aware, offline.
 
 ## Status
 

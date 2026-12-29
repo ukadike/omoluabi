@@ -1,71 +1,71 @@
 # Omoluabi
 
-![Minimal black-and-white line drawing of a woman seated at a desk in Lagos, wearing a headwrap and working on a laptop connected to a small portable publishing device, with cables visible and a faint city skyline in the background.](omoluabi-sketch.png)
+**An accessible portable communication device and independent publishing system.**
 
-## An accessible portable newsroom system and publishing node.
+Omoluabi is an open research and development project by **Adekemi Sijuwade-Ukadike**, through Small Systems Lab. It puts newsroom tools for observation, documentation, verification, editing, archiving and publishing within reach of independent storytellers, journalists, community contributors and small media organizations.
 
-Omoluabi is an open research initiative developing trustworthy infrastructure for observation, documentation, accessibility, provenance, consent, and civic knowledge.
+The project combines a proposed accessible physical field device with a web-based editorial engine. Its governing intelligence is rules-based: consent, provenance, risk, accessibility and human review determine what can move from a private observation to a public record. AI assistance is optional; publication remains a human decision.
 
-Omoluabi-News, an accessible, portable newsroom system, is the first live implementation of this model: self-hostable, deployable on low-cost hardware, and built to help independent publishers reclaim control over how they create, publish, and sustain their work.
+**Explore the work:** [Live project](https://ukadike.github.io/omoluabi/) · [Research portfolio](#proofs-of-concept-and-research-portfolio) · [Physical device design](device/) · [User experience research](ux-research/) · [Working editorial prototype](web-engine/app/) · [Roadmap](ROADMAP.md) · [Small Systems Lab / author](https://github.com/ukadike)
 
-The system integrates AI assistance with clear human oversight, prioritizing editorial accountability, accessibility, and long-term autonomy from platform dependence. Omoluabi is designed to support interconnected deployments, enabling stories to be shared across independent nodes without central platform control.
+**Development status:** Working browser demonstrations, an accessible companion newsroom ([Omoluabi-News](https://github.com/ukadike/omoluabi-news)), schemas, rules and design documentation are available. Physical hardware, production federation and field validation are in development or planned; the browser simulations are not deployed field hardware.
 
 ## Proofs of concept and research portfolio
 
-Omoluabi applies its rules-based research method across real-world investigations, source-led articles, accessible simulations and working software. Explore the existing work below. Research dossiers, hypotheses, educational proposals and prototype demonstrations are deliberately distinguished; they are not all completed or field-tested products.
+Explore 36 public research artifacts: investigations, evidence visualizations, UX cases, working browser prototypes, teaching experiments and research hypotheses. Each title links directly to its GitHub source or documentation; **Live** opens the published experience. Research dossiers, hypotheses and prototypes are distinguished from completed or field-tested products.
 
 [Open the full public portfolio on the Omoluabi website](https://ukadike.github.io/omoluabi/#proof-of-concepts).
 
 ### Public-interest investigations
 
-- [Israel–Palestine: Aid, Lobbying & Election Influence](https://ukadike.github.io/omoluabi/israel-palestine-influence-2026/) — assistance, campaign finance, lobbying and state-level evidence.
-- [BRICS in New Delhi](https://ukadike.github.io/omoluabi/omoluabi-brics-india-2026/) — source-led research and six map specifications; interactive maps planned.
-- [Iron Nation–Indiana](https://ukadike.github.io/omoluabi/iron-nation-indiana/) — investment relationships and unresolved evidence. [Evidence map](https://ukadike.github.io/omoluabi/iron-nation-indiana/network-map.html).
-- [Gary Civic Infrastructure Reliability](https://ukadike.github.io/omoluabi/gary-indiana-infrastructure/) — storm-related failures across interconnected public services.
-- [Iowa Lead Azide: Middletown investigation](https://ukadike.github.io/omoluabi/document.html?path=community-safety%2Fiowa-lead-azide%2Finvestigation) — archived civic-safety investigation and evidence checking. [Historical resident map (November 2026; not current guidance)](https://ukadike.github.io/omoluabi/community-safety/iowa-lead-azide/resident-guide.html).
-- [The Sea Is Not a Shipping Lane](https://ukadike.github.io/omoluabi/strait-of-hormuz-environment-2026/) — maritime danger, Gulf ecology and satellite evidence.
-- [Correct the Map](https://ukadike.github.io/omoluabi/correct-the-map/) — world-map projections, scale distortion and representation.
-- [Williston Floating Island](https://ukadike.github.io/omoluabi/research/williston-floating-island/) — source ladder, timelines and map missingness.
-- [Following the Binance Heist](https://ukadike.github.io/omoluabi/binance-heist-2026/) — recovered research prototype: attribution, asset-recovery status and source dates.
+- [Israel–Palestine: Aid, Lobbying & Election Influence](israel-palestine-influence-2026/) — assistance, campaign finance, lobbying and state-level evidence. [**Live**](https://ukadike.github.io/omoluabi/israel-palestine-influence-2026/)
+- [BRICS in New Delhi](omoluabi-brics-india-2026/) — source-led research and six map specifications; interactive maps planned. [**Live**](https://ukadike.github.io/omoluabi/omoluabi-brics-india-2026/)
+- [Iron Nation–Indiana](iron-nation-indiana/) — investment relationships and unresolved evidence. [Evidence map](https://ukadike.github.io/omoluabi/iron-nation-indiana/network-map.html). [**Live**](https://ukadike.github.io/omoluabi/iron-nation-indiana/)
+- [Gary Civic Infrastructure Reliability](gary-indiana-infrastructure/) — storm-related failures across interconnected public services. [**Live**](https://ukadike.github.io/omoluabi/gary-indiana-infrastructure/)
+- [Iowa Lead Azide: Middletown investigation](community-safety/iowa-lead-azide/investigation.md) — archived civic-safety investigation and evidence checking. [Historical resident map (November 2026; not current guidance)](https://ukadike.github.io/omoluabi/community-safety/iowa-lead-azide/resident-guide.html). [**Live**](https://ukadike.github.io/omoluabi/document.html?path=community-safety%2Fiowa-lead-azide%2Finvestigation)
+- [The Sea Is Not a Shipping Lane](strait-of-hormuz-environment-2026/) — maritime danger, Gulf ecology and satellite evidence. [**Live**](https://ukadike.github.io/omoluabi/strait-of-hormuz-environment-2026/)
+- [Correct the Map](correct-the-map/) — world-map projections, scale distortion and representation. [**Live**](https://ukadike.github.io/omoluabi/correct-the-map/)
+- [Williston Floating Island](research/williston-floating-island/) — source ladder, timelines and map missingness. [**Live**](https://ukadike.github.io/omoluabi/research/williston-floating-island/)
+- [Following the Binance Heist](binance-heist-2026/) — recovered research prototype: attribution, asset-recovery status and source dates. [**Live**](https://ukadike.github.io/omoluabi/binance-heist-2026/)
 
 ### AI governance and Neuralese
 
-- [AI Authority: Who Governs Machine Memory?](https://ukadike.github.io/omoluabi/ai-authority-rogue-agents-2026/) — agent incidents, responsibility and evidence layers.
-- [When “No” Became an Obstacle](https://ukadike.github.io/omoluabi/australia-medicare-agent-2026/) — agent authority boundaries and safe-exit research.
-- [AI Governance Positions, 2026](https://ukadike.github.io/omoluabi/ai-governance-positions-2026/) — comparative policy matrix and evidence map.
-- [Civic AI Governance](https://ukadike.github.io/omoluabi/civic-ai-governance/) — hypothesis-driven research into incentives, regulation and African agency.
-- [Survival of the Machine Collective](https://ukadike.github.io/omoluabi/machine-collective-continuity-2026/) — a research hypothesis about agent persistence, memory and continuity.
-- [The Machine Collective and Its “Daughter”](https://ukadike.github.io/omoluabi/neuralese/eim1-daughter-2026/) — source-led EIM1 investigation.
-- [Neuralese: Messages in Pictures](https://ukadike.github.io/omoluabi/neuralese/) — visual explanation, p5 experiments and evidence limits.
-- [Neuralese Across Five Knowledge Traditions](https://ukadike.github.io/omoluabi/neuralese/five-foundations/) — Ifá, mathematics, science, art and history as research foundations.
-- [Can an Institution Emerge Without Emotion?](https://ukadike.github.io/omoluabi/neuralese/institutions-without-emotion/) — research dialogue about conventions and artificial agents.
+- [AI Authority: Who Governs Machine Memory?](ai-authority-rogue-agents-2026/) — agent incidents, responsibility and evidence layers. [**Live**](https://ukadike.github.io/omoluabi/ai-authority-rogue-agents-2026/)
+- [When “No” Became an Obstacle](australia-medicare-agent-2026/) — agent authority boundaries and safe-exit research. [**Live**](https://ukadike.github.io/omoluabi/australia-medicare-agent-2026/)
+- [AI Governance Positions, 2026](ai-governance-positions-2026/) — comparative policy matrix and evidence map. [**Live**](https://ukadike.github.io/omoluabi/ai-governance-positions-2026/)
+- [Civic AI Governance](civic-ai-governance/) — hypothesis-driven research into incentives, regulation and African agency. [**Live**](https://ukadike.github.io/omoluabi/civic-ai-governance/)
+- [Survival of the Machine Collective](machine-collective-continuity-2026/) — a research hypothesis about agent persistence, memory and continuity. [**Live**](https://ukadike.github.io/omoluabi/machine-collective-continuity-2026/)
+- [The Machine Collective and Its “Daughter”](neuralese/eim1-daughter-2026/) — source-led EIM1 investigation. [**Live**](https://ukadike.github.io/omoluabi/neuralese/eim1-daughter-2026/)
+- [Neuralese: Messages in Pictures](neuralese/) — visual explanation, p5 experiments and evidence limits. [**Live**](https://ukadike.github.io/omoluabi/neuralese/)
+- [Neuralese Across Five Knowledge Traditions](neuralese/five-foundations/) — Ifá, mathematics, science, art and history as research foundations. [**Live**](https://ukadike.github.io/omoluabi/neuralese/five-foundations/)
+- [Can an Institution Emerge Without Emotion?](neuralese/institutions-without-emotion/) — research dialogue about conventions and artificial agents. [**Live**](https://ukadike.github.io/omoluabi/neuralese/institutions-without-emotion/)
 
 ### Culture, archives and unexplained evidence
 
-- [Damian “Jr. Gong” Marley](https://ukadike.github.io/omoluabi/entertainment/damian-marley/) — recovered entertainment prototype: searchable career timeline, collaborators and cultural context.
-- [The Unseen Record (The UFO Connection)](https://ukadike.github.io/omoluabi/ufo-connection/) — reading official UAP evidence without overstating what it establishes.
-- [Witness and Mission Archive](https://ukadike.github.io/omoluabi/ufo-connection/archive.html) — archival timelines, transcripts and uncertain claims.
-- [National Enquirer UFO Chronology](https://ukadike.github.io/omoluabi/national-enquirer-ufo-chronology/) — issue-date and event-date source comparison.
-- [Evidence Machines: Investigating the Unexplained](https://ukadike.github.io/omoluabi/evidence-machines/) — seven-week course proposal with a working evidence visualization. [Open visualization](https://ukadike.github.io/omoluabi/evidence-machines/#viz-h).
+- [Damian “Jr. Gong” Marley](entertainment/damian-marley/) — recovered entertainment prototype: searchable career timeline, collaborators and cultural context. [**Live**](https://ukadike.github.io/omoluabi/entertainment/damian-marley/)
+- [The Unseen Record (The UFO Connection)](ufo-connection/) — reading official UAP evidence without overstating what it establishes. [**Live**](https://ukadike.github.io/omoluabi/ufo-connection/)
+- [Witness and Mission Archive](ufo-connection/archive.html) — archival timelines, transcripts and uncertain claims. [**Live**](https://ukadike.github.io/omoluabi/ufo-connection/archive.html)
+- [National Enquirer UFO Chronology](national-enquirer-ufo-chronology/) — issue-date and event-date source comparison. [**Live**](https://ukadike.github.io/omoluabi/national-enquirer-ufo-chronology/)
+- [Evidence Machines: Investigating the Unexplained](evidence-machines/) — seven-week course proposal with a working evidence visualization. [Open visualization](https://ukadike.github.io/omoluabi/evidence-machines/#viz-h). [**Live**](https://ukadike.github.io/omoluabi/evidence-machines/)
 
 ### Device, user experience and instrumentation
 
-- [UX–001: The Ratel Movement](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/) — illustrated citizen-reporting scenario and permission-aware device simulation. [Try the device](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/#prototype).
-- [From Speculative Futures to Better Instruments](https://ukadike.github.io/omoluabi/research/speculative-instrumentation/) — proof of method for translating UMADA scenarios into device requirements.
-- [Photographic Witness Layer](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F01-photographic-witness-case-study) — speculative case study and capture requirements.
-- [Cartographic Witness Layer](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F02-cartographic-witness-case-study) — speculative case study and location-evidence requirements.
+- [UX–001: The Ratel Movement](ux-research/ratel-movement/) — illustrated citizen-reporting scenario and permission-aware device simulation. [Try the device](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/#prototype). [**Live**](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/)
+- [From Speculative Futures to Better Instruments](research/speculative-instrumentation/) — proof of method for translating UMADA scenarios into device requirements. [**Live**](https://ukadike.github.io/omoluabi/research/speculative-instrumentation/)
+- [Photographic Witness Layer](docs/research/speculative-instrumentation/01-photographic-witness-case-study.md) — speculative case study and capture requirements. [**Live**](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F01-photographic-witness-case-study)
+- [Cartographic Witness Layer](docs/research/speculative-instrumentation/02-cartographic-witness-case-study.md) — speculative case study and location-evidence requirements. [**Live**](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F02-cartographic-witness-case-study)
 
 ### Working prototypes and teaching experiments
 
-- [Editorial Workspace](https://ukadike.github.io/omoluabi/web-engine/backend-ui/) — human-governed investigations, claims and publication review.
-- [Web Engine: Editorial Review](https://ukadike.github.io/omoluabi/web-engine/app/) — browser prototype of the governance workflow.
-- [Neuralese Communication Module](https://ukadike.github.io/omoluabi/neuralese/module/) — controlled, local numerical-signal experiment with synthetic inputs.
-- [Can Two Agents Learn a Signal?](https://ukadike.github.io/omoluabi/neuralese/teach/) — accessible teaching lab for emergent communication.
-- [Coastal Relay](https://ukadike.github.io/omoluabi/world-layer-sandbox/p5-coastal-relay/) — exploratory, non-canon p5.js world-layer sketch.
-- [Omoluabi News](https://ukadike.github.io/omoluabi-news/) — companion newsroom implementation.
-- [How This Newsroom Holds Evidence Instead of Headlines](https://ukadike.github.io/omoluabi-news/news/how-this-newsroom-holds-evidence/) — newsroom demonstration of evidence-led publication.
-- [Who Gets to Name a Species? The Case of Leopardus tilcayo](https://ukadike.github.io/omoluabi-news/news/leopardus-tilcayo/) — scientific naming and evidence-led editorial context.
-- [The Energy War: Power, Fuel and the Story of the Strike](https://ukadike.github.io/omoluabi-news/news/energy-distortion-map/) — energy-infrastructure editorial mapping example.
+- [Editorial Workspace](web-engine/backend-ui/) — human-governed investigations, claims and publication review. [**Live**](https://ukadike.github.io/omoluabi/web-engine/backend-ui/)
+- [Web Engine: Editorial Review](web-engine/app/) — browser prototype of the governance workflow. [**Live**](https://ukadike.github.io/omoluabi/web-engine/app/)
+- [Neuralese Communication Module](neuralese/module/) — controlled, local numerical-signal experiment with synthetic inputs. [**Live**](https://ukadike.github.io/omoluabi/neuralese/module/)
+- [Can Two Agents Learn a Signal?](neuralese/teach/) — accessible teaching lab for emergent communication. [**Live**](https://ukadike.github.io/omoluabi/neuralese/teach/)
+- [Coastal Relay](world-layer-sandbox/p5-coastal-relay/) — exploratory, non-canon p5.js world-layer sketch. [**Live**](https://ukadike.github.io/omoluabi/world-layer-sandbox/p5-coastal-relay/)
+- [Omoluabi News](https://github.com/ukadike/omoluabi-news) — companion newsroom implementation. [**Live**](https://ukadike.github.io/omoluabi-news/)
+- [How This Newsroom Holds Evidence Instead of Headlines](https://github.com/ukadike/omoluabi-news/tree/main/news/how-this-newsroom-holds-evidence) — newsroom demonstration of evidence-led publication. [**Live**](https://ukadike.github.io/omoluabi-news/news/how-this-newsroom-holds-evidence/)
+- [Who Gets to Name a Species? The Case of Leopardus tilcayo](https://github.com/ukadike/omoluabi-news/tree/main/news/leopardus-tilcayo) — scientific naming and evidence-led editorial context. [**Live**](https://ukadike.github.io/omoluabi-news/news/leopardus-tilcayo/)
+- [The Energy War: Power, Fuel and the Story of the Strike](https://github.com/ukadike/omoluabi-news/tree/main/news/energy-distortion-map) — energy-infrastructure editorial mapping example. [**Live**](https://ukadike.github.io/omoluabi-news/news/energy-distortion-map/)
 
 ## Why Omoluabi?
 
@@ -74,6 +74,8 @@ Omoluabi begins with a simple question.
 > How do we protect stories from erasure?
 
 Rather than starting with software, Omoluabi begins with people, memory, accountability, and community stewardship.
+
+![Minimal black-and-white line drawing of a woman seated at a desk in Lagos, wearing a headwrap and working on a laptop connected to a small portable publishing device, with cables visible and a faint city skyline in the background.](omoluabi-sketch.png)
 
 Read the full vision:
 

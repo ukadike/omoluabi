@@ -2,7 +2,7 @@
 
 [Live UX research index](https://ukadike.github.io/omoluabi/ux-research/) · [Reusable case-study template](CASE-TEMPLATE.md) · [Device design](../device/)
 
-Who uses Omoluabi, what are they trying to do, and what must the physical field device and web engine make possible? Each case separates researched context, fictional personas, design hypotheses and actual findings.
+Who might use Omoluabi? What are they trying to do, and what gets in their way? I start with situations people may encounter. These imagined cases help me decide what to build and what to test with people, including disabled people.
 
 ## Published cases
 

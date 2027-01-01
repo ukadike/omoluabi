@@ -1,0 +1,73 @@
+{
+  "case_id": "UX-007",
+  "title": "Communication under duress: abduction and involuntary confinement",
+  "date": "2027-01-01",
+  "system": "omoluabi",
+  "artifact_type": "ux_research_case",
+  "status": "speculative scenario; untested",
+  "scenario_fictional": true,
+  "personas_fictional": true,
+  "location": "Nigeria (fictional scenario, no precise location)",
+  "primary_user_goal": "Enable trusted welfare assessment without requiring unsafe interaction by the captive.",
+  "design_hypotheses": [
+    "accessible non-speech input",
+    "external consent-based check-ins",
+    "privacy-preserving emergency records",
+    "rules-based uncertainty states",
+    "human assessment"
+  ],
+  "privacy": {
+    "public_release": false,
+    "covert_recording_default": false,
+    "location_sharing": "prior explicit authorization only; timestamped and uncertain",
+    "human_review_required": true
+  },
+  "states": [
+    "expected contact",
+    "unreachable",
+    "welfare concern",
+    "distress reported",
+    "unresolved",
+    "resolved"
+  ],
+  "evaluation": {
+    "status": "proposed",
+    "tested_with_disabled_participants": false,
+    "methods": [
+      "synthetic tabletop simulation",
+      "compensated accessibility co-design",
+      "qualified security and emergency-response review",
+      "comparison with existing tools"
+    ],
+    "measures": [
+      "accessibility",
+      "false and missed alerts",
+      "message delivery status",
+      "consent integrity",
+      "data protection"
+    ]
+  },
+  "images": {
+    "type": "original conceptual vector diagram",
+    "depicts_actual_events": false
+  },
+  "sources": [
+    {
+      "title": "CPJ: Basic preparedness — risk assessment",
+      "url": "https://cpj.org/2018/09/basic-preparedness-risk-assessment/",
+      "supports": "Advance risk and check-in planning for journalists"
+    },
+    {
+      "title": "CPJ Risk Assessment Template",
+      "url": "https://cpj.org/wp-content/uploads/2020/08/CPJ-Emergencies_Risk-Assessment-Template-2.pdf",
+      "supports": "Risk assessment and contingency planning"
+    }
+  ],
+  "non_goals": [
+    "automatic kidnapping detection",
+    "automatic rescue",
+    "covert surveillance",
+    "public emergency disclosure"
+  ],
+  "schema_note": "Companion research metadata; not the canonical SSL schema."
+}

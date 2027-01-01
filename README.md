@@ -55,7 +55,7 @@ This is where I share the research behind Omoluabi. Some projects began with a s
 ### Device, user experience and instrumentation
 
 - [UX–001: The Ratel Movement](ux-research/ratel-movement/) — Imagine a community reporter in Lagos documenting local concerns with Omoluabi. Try the browser simulation and explore how the reporter asks for permission before sharing. [Try the device](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/#prototype). [**Live**](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/)
-- [UX–007: Communication under duress](ux-research/communication-under-duress/) — speculative Nigerian abduction scenario; accessible emergency communication, private welfare review and safeguards. [**Live**](https://ukadike.github.io/omoluabi/ux-research/communication-under-duress/)
+- [UX–007: Communication under duress](ux-research/communication-under-duress/) — If someone is kidnapped in Nigeria while carrying Omoluabi, how could the device help without putting that person's life at greater risk? A proposed, untested design study. [**Live**](https://ukadike.github.io/omoluabi/ux-research/communication-under-duress/)
 - [From Speculative Futures to Better Instruments](research/speculative-instrumentation/) — I use situations from UMADA to ask what real instruments ought to be able to do. [**Live**](https://ukadike.github.io/omoluabi/research/speculative-instrumentation/)
 - [Photographic Witness Layer](docs/research/speculative-instrumentation/01-photographic-witness-case-study.md) — What must a device preserve about a photograph for someone else to understand and verify it? A proposed design study. [**Live**](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F01-photographic-witness-case-study)
 - [Cartographic Witness Layer](docs/research/speculative-instrumentation/02-cartographic-witness-case-study.md) — How can a map help tell a witness's story without revealing information that could put them at risk? A proposed design study. [**Live**](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F02-cartographic-witness-case-study)
@@ -119,14 +119,18 @@ Alongside the conventional field capture modes, Omoluabi now has a [controlled N
 
 ## User experience research
 
-- [UX research index](ux-research/) — repeatable, accessibility-centered case-study methodology and proposed research scenarios.
-- [UX–001: The Ratel Movement — distributed citizen reporting](ux-research/ratel-movement/) — illustrated fictional user journey, planned physical-device interaction, permission-aware browser simulation, sources, co-design and comparative testing protocol. Not an affiliation, field study or deployed hardware.
-- [UX–007: Communication under duress](ux-research/communication-under-duress/) — illustrated speculative abduction scenario and safety-first research requirements; not deployed emergency infrastructure.
+- [UX research index](ux-research/) — How I explore the different people who might use Omoluabi and what they need from the device.
+- [UX–001: The Ratel Movement — distributed citizen reporting](ux-research/ratel-movement/) — An imagined community reporting story in Lagos with a browser demonstration. This is independent research, not a field study or deployed device.
+- [UX–007: Communication under duress](ux-research/communication-under-duress/) — An imagined kidnapping scenario in Nigeria that asks how Omoluabi could help a person in danger. The emergency features are not yet tested.
 - [Reusable case template](ux-research/CASE-TEMPLATE.md) and [research case card](ux-research/ratel-movement/case-card.json).
 
 ## Status
 
 The browser demonstrations and research are available now. The physical device, production publishing network and field testing are still in development or planned. See `ROADMAP.md` for details.
+
+## Editorial style
+
+[Public-facing writing guide](EDITORIAL-STYLE.md) — how to write about Omoluabi in clear, human language.
 
 ## License
 

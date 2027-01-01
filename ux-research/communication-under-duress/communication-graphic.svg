@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" role="img" aria-labelledby="title desc">
+<title id="title">Communication under duress: a conceptual field device and trusted support network</title><desc id="desc">A schematic portable device and a prearranged check-in both feed into a private welfare review by a trusted person. Public publishing is separate.</desc>
+<rect width="840" height="380" fill="#f1f2eb"/><g font-family="system-ui,sans-serif" fill="#20382c">
+<text x="36" y="43" font-size="19" font-weight="700">Communication under duress</text>
+<path d="M38 65H802" stroke="#9baca0"/>
+<rect x="58" y="100" width="153" height="208" rx="23" fill="#29372f" stroke="#142820" stroke-width="3"/>
+<rect x="79" y="122" width="111" height="57" rx="5" fill="#dce8d5"/><path d="M91 144h70m-70 12h47" stroke="#64806a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="104" cy="210" r="14" fill="#f4f2e7"/><circle cx="165" cy="210" r="14" fill="#f4f2e7"/>
+<rect x="86" y="241" width="97" height="35" rx="7" fill="#f4f2e7"/><text x="134" y="265" font-size="13" font-weight="700" text-anchor="middle">TACTILE</text>
+<text x="134" y="335" font-size="16" text-anchor="middle" font-weight="600">Field device concept</text>
+<path d="M216 208H285" stroke="#557562" stroke-width="3" stroke-dasharray="7 6"/><path d="M279 200l12 8-12 8" fill="none" stroke="#557562" stroke-width="3"/>
+<rect x="288" y="105" width="228" height="74" rx="10" fill="#fff" stroke="#64806a" stroke-width="2"/>
+<text x="402" y="134" font-size="17" text-anchor="middle" font-weight="700">Agreed check-in</text><text x="402" y="156" font-size="14" text-anchor="middle">External welfare plan</text>
+<rect x="288" y="200" width="228" height="74" rx="10" fill="#fff" stroke="#64806a" stroke-width="2"/>
+<text x="402" y="229" font-size="17" text-anchor="middle" font-weight="700">Distress information</text><text x="402" y="252" font-size="14" text-anchor="middle">Only if safe and available</text>
+<path d="M518 142H549V190H577M518 237H549V190" fill="none" stroke="#557562" stroke-width="3"/><path d="M571 182l12 8-12 8" fill="none" stroke="#557562" stroke-width="3"/>
+<rect x="582" y="131" width="218" height="118" rx="12" fill="#29493a"/>
+<g fill="#fff" text-anchor="middle"><text x="691" y="165" font-size="17" font-weight="700">Trusted contact</text><text x="691" y="190" font-size="15">Private welfare review</text><text x="691" y="214" font-size="14">Human judgment</text></g>
+<path d="M582 282H800" stroke="#a2ada4" stroke-width="2"/><text x="691" y="307" font-size="15" text-anchor="middle" font-weight="600">No public location feed</text><text x="691" y="329" font-size="14" text-anchor="middle">Separate from publishing</text>
+</g></svg>

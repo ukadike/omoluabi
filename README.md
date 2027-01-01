@@ -12,7 +12,7 @@ The project combines a proposed accessible physical field device with a web-base
 
 ## Proofs of concept and research portfolio
 
-Explore 36 public research artifacts: investigations, evidence visualizations, UX cases, working browser prototypes, teaching experiments and research hypotheses. Each title links directly to its GitHub source or documentation; **Live** opens the published experience. Research dossiers, hypotheses and prototypes are distinguished from completed or field-tested products.
+Explore public research artifacts: investigations, evidence visualizations, UX cases, working browser prototypes, teaching experiments and research hypotheses. Each title links directly to its GitHub source or documentation; **Live** opens the published experience. Research dossiers, hypotheses and prototypes are distinguished from completed or field-tested products.
 
 [Open the full public portfolio on the Omoluabi website](https://ukadike.github.io/omoluabi/#proof-of-concepts).
 
@@ -51,6 +51,7 @@ Explore 36 public research artifacts: investigations, evidence visualizations, U
 ### Device, user experience and instrumentation
 
 - [UX–001: The Ratel Movement](ux-research/ratel-movement/) — illustrated citizen-reporting scenario and permission-aware device simulation. [Try the device](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/#prototype). [**Live**](https://ukadike.github.io/omoluabi/ux-research/ratel-movement/)
+- [UX–007: Communication under duress](ux-research/communication-under-duress/) — speculative Nigerian abduction scenario; accessible emergency communication, private welfare review and safeguards. [**Live**](https://ukadike.github.io/omoluabi/ux-research/communication-under-duress/)
 - [From Speculative Futures to Better Instruments](research/speculative-instrumentation/) — proof of method for translating UMADA scenarios into device requirements. [**Live**](https://ukadike.github.io/omoluabi/research/speculative-instrumentation/)
 - [Photographic Witness Layer](docs/research/speculative-instrumentation/01-photographic-witness-case-study.md) — speculative case study and capture requirements. [**Live**](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F01-photographic-witness-case-study)
 - [Cartographic Witness Layer](docs/research/speculative-instrumentation/02-cartographic-witness-case-study.md) — speculative case study and location-evidence requirements. [**Live**](https://ukadike.github.io/omoluabi/document.html?path=docs%2Fresearch%2Fspeculative-instrumentation%2F02-cartographic-witness-case-study)
@@ -116,6 +117,7 @@ Alongside the conventional field capture modes, Omoluabi now has a [controlled N
 
 - [UX research index](ux-research/) — repeatable, accessibility-centered case-study methodology and proposed research scenarios.
 - [UX–001: The Ratel Movement — distributed citizen reporting](ux-research/ratel-movement/) — illustrated fictional user journey, planned physical-device interaction, permission-aware browser simulation, sources, co-design and comparative testing protocol. Not an affiliation, field study or deployed hardware.
+- [UX–007: Communication under duress](ux-research/communication-under-duress/) — illustrated speculative abduction scenario and safety-first research requirements; not deployed emergency infrastructure.
 - [Reusable case template](ux-research/CASE-TEMPLATE.md) and [research case card](ux-research/ratel-movement/case-card.json).
 
 ## Status

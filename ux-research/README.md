@@ -4,9 +4,10 @@
 
 Who uses Omoluabi, what are they trying to do, and what must the physical field device and web engine make possible? Each case separates researched context, fictional personas, design hypotheses and actual findings.
 
-## Published case
+## Published cases
 
 - [**UX–001: The Ratel Movement — distributed citizen reporting**](ratel-movement/) — illustrated scenario, device and editorial workflow, working browser simulation, research questions and evaluation protocol. No affiliation or participant testing claimed.
+- [**UX–007: Communication under duress**](communication-under-duress/) — illustrated, speculative Nigerian abduction scenario exploring accessible emergency communication and private welfare review. Untested; not operational safety guidance.
 
 ## Proposed next studies
 

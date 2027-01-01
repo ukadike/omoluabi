@@ -6,10 +6,10 @@
 
 ![Conceptual tactile device and externally agreed check-in feed into private welfare review by a trusted contact; publishing remains separate.](communication-graphic.svg)
 
-## Scenario and research question
-A fictional civilian travelling between Nigerian states is abducted. Their phone is unavailable; speech and movement are constrained, network access is uncertain, and their captors may not recognize the Omoluabi field device. How might trusted people assess their welfare when the freedom to communicate is restricted?
+## What if someone carrying Omoluabi is kidnapped?
+Given the insecurity in Nigeria, I have been thinking about extreme situations in which the device might be useful. Imagine a traveller is kidnapped. Their phone is taken away. They cannot speak freely, and the kidnappers may not recognize Omoluabi. What could the device do to help without putting the person's life in greater danger?
 
-**Research status:** proposed, speculative, untested. Not a historical incident, emergency service or operational safety advice. Hardware and communication capabilities have not been field validated.
+This is an imagined case study, not an actual incident or safety advice. The emergency features have not been built or tested in the field.
 
 ## Proposed requirements
 - Consent-based external check-ins and a designated, authorized human contact.
